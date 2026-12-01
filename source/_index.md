@@ -85,31 +85,6 @@ community health.
 
 </div> <!-- End Row 2 -->
 
-<!-- Row 3 -->
-<div class="row">
-  <div class="col-md-4">
-
-  <!-- Placeholder -->
-
-  </div>
-  <div class="col-md-4">
-
-#### Diversity and Inclusion
-
-[![DE&I](/images/dei-fp.webp)](https://diversity.apache.org/)
-
-  </div>
-
-  <!-- placeholder -->
-  <div class="col-md-4">
-
-  <!-- Placeholder -->
-
-  </div>
-  <!-- End placeholder -->
-
-</div> <!-- End Row Three -->
-
 </community-front-page>
 
 <div>
