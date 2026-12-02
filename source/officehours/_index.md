@@ -11,7 +11,7 @@ ComDev holds 'office hours', informal gatherings to report on progress, problems
 ## Meeting summaries
 
 **2026**
-25 November
-02 December
-09 December
-16 December
+- 25 November
+- 02 December
+- 09 December
+- 16 December
