@@ -1,6 +1,6 @@
 ---
 title: ComDev office hours
-url: /officehours/
+url: /officehours/_index.html
 tags: ["officehours"]
 ---
 
