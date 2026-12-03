@@ -15,6 +15,7 @@ Currently, office hours are on **Wednesdays at 1400 UTC**, on the `comdev` chann
 ## Meeting summaries
 
 **2026**
+- [18 November](26-11-18.html)
 - [25 November](26-11-25.html)
 - [02 December](26-12-02.html)
 - 09 December
