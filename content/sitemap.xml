@@ -2,23 +2,35 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://community.apache.org/blog/2026_12_birthdays.html</loc>
+    <lastmod>2026-12-07T15:08:35-05:00</lastmod>
+  </url><url>
+    <loc>https://community.apache.org/blog/2026_11_releases.html</loc>
+    <lastmod>2026-12-07T15:08:35-05:00</lastmod>
+  </url><url>
+    <loc>https://community.apache.org/tags/blog.html</loc>
+    <lastmod>2026-12-07T15:08:35-05:00</lastmod>
+  </url><url>
+    <loc>https://community.apache.org/blog/2026_11_committers.html</loc>
+    <lastmod>2026-12-07T15:08:35-05:00</lastmod>
+  </url><url>
+    <loc>https://community.apache.org/blog/2026_11_pmc_members.html</loc>
+    <lastmod>2026-12-07T15:08:35-05:00</lastmod>
+  </url><url>
+    <loc>https://community.apache.org/tags/index.html</loc>
+    <lastmod>2026-12-07T15:08:35-05:00</lastmod>
+  </url><url>
     <loc>https://community.apache.org/blog/2026_11_birthdays.html</loc>
     <lastmod>2026-11-13T12:53:04-05:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/blog/2026_10_releases.html</loc>
     <lastmod>2026-11-13T12:53:04-05:00</lastmod>
   </url><url>
-    <loc>https://community.apache.org/tags/blog.html</loc>
-    <lastmod>2026-11-25T08:54:13-04:00</lastmod>
-  </url><url>
     <loc>https://community.apache.org/blog/2026_10_committers.html</loc>
     <lastmod>2026-11-13T12:53:04-05:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/blog/2026_10_pmc_members.html</loc>
     <lastmod>2026-11-13T12:53:04-05:00</lastmod>
-  </url><url>
-    <loc>https://community.apache.org/tags/index.html</loc>
-    <lastmod>2026-12-03T13:32:04-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/blog/2026_10_birthdays.html</loc>
     <lastmod>2026-10-19T14:29:59-04:00</lastmod>
