@@ -16,10 +16,13 @@ each individual presentation for license details.
 Many Apache speakers post their slides to the [SlideShare website](//www.slideshare.net/search/slideshow?searchfrom=header&q=apache+software),
 and the [FeatherCast podcast](//feathercast.apache.org/) offers audio recordings of many talks and interviews.
 
-For those who prefer videos, our many volunteers have posted
- - [full videos of all ApacheCon NA 2013 presentations](https://www.youtube.com/user/TheApacheFoundation/playlists), and
- - [select ApacheCon NA 2014 presentations](https://www.youtube.com/playlist?list=PLU2OcwpQkYCzvGxZgVOunTs-3iEao6YJc).
- - [Sessions from ApacheCon 2019 and 2020](https://www.youtube.com/channel/UCLDJ_V9KUOdOFSbDvPfGBxw)
+For video recordings, browse the [ASF YouTube playlists](https://www.youtube.com/user/TheApacheFoundation/playlists)
+or the [ASF conference history](https://apachecon.com/history), which links to recordings by event.
+
+Older examples include:
+
+- [Selected ApacheCon NA 2014 presentations](https://www.youtube.com/playlist?list=PLU2OcwpQkYCzvGxZgVOunTs-3iEao6YJc)
+- [Sessions from ApacheCon 2019 and 2020](https://www.youtube.com/channel/UCLDJ_V9KUOdOFSbDvPfGBxw)
 
 Additional slides, videos and audio recordings can also be found through the
 [ApacheCon Past Conference Resources page](https://wiki.apache.org/apachecon/Past_Conference_Resources).
