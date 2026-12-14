@@ -26,6 +26,7 @@ Ways to contribute Documentation Translation and localization Design Event suppo
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
   <link href="/css/main.css" rel="stylesheet" media="screen">
   <link href="/css/bootstrap.min.css" rel="stylesheet" media="screen">
+  <link href="/_pagefind/pagefind-ui.css" rel="stylesheet">
   <style>
       .footer {
           text-align:center;
@@ -186,6 +187,7 @@ Ways to contribute Documentation Translation and localization Design Event suppo
     <div class="container">
       
       <hr>
+      <div id="search" style="max-width: 32rem; margin-bottom: 1rem;"></div>
        
 <ul class="tags-list">
   
@@ -483,5 +485,11 @@ Celebrate non-code contributions, and grant full project membership
 
   <script src="/js/jquery.min.js"></script>
   <script src="/js/bootstrap.min.js"></script>
+  <script src="/_pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    new PagefindUI({ element: "#search" });
+  });
+ </script>
 </body>
 </html>

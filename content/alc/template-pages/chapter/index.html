@@ -26,6 +26,7 @@ Slack (for quick chat) - Please create a Slack account using this invite link an
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
   <link href="/css/main.css" rel="stylesheet" media="screen">
   <link href="/css/bootstrap.min.css" rel="stylesheet" media="screen">
+  <link href="/_pagefind/pagefind-ui.css" rel="stylesheet">
   <style>
       .footer {
           text-align:center;
@@ -187,6 +188,7 @@ Slack (for quick chat) - Please create a Slack account using this invite link an
     <div class="container">
       
       <hr>
+      <div id="search" style="max-width: 32rem; margin-bottom: 1rem;"></div>
        
       
     <p>This wiki is used for ALC Indore Chapter.</p>
@@ -375,5 +377,11 @@ Slack (for quick chat) - Please create a Slack account using this invite link an
 
   <script src="/js/jquery.min.js"></script>
   <script src="/js/bootstrap.min.js"></script>
+  <script src="/_pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    new PagefindUI({ element: "#search" });
+  });
+ </script>
 </body>
 </html>

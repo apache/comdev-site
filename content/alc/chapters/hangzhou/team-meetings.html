@@ -28,6 +28,7 @@ Attendees: Nadia Bo Jiang, Willem Jiang, Yu Li, Richard Sikang Bian, Xin Wang, X
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
   <link href="/css/main.css" rel="stylesheet" media="screen">
   <link href="/css/bootstrap.min.css" rel="stylesheet" media="screen">
+  <link href="/_pagefind/pagefind-ui.css" rel="stylesheet">
   <style>
       .footer {
           text-align:center;
@@ -188,6 +189,7 @@ Attendees: Nadia Bo Jiang, Willem Jiang, Yu Li, Richard Sikang Bian, Xin Wang, X
     <div class="container">
       
       <hr>
+      <div id="search" style="max-width: 32rem; margin-bottom: 1rem;"></div>
        
       
 	
@@ -276,5 +278,11 @@ Conclusion: Do not hold a technology sharing meetup before CommunityOverCode Asi
 
   <script src="/js/jquery.min.js"></script>
   <script src="/js/bootstrap.min.js"></script>
+  <script src="/_pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    new PagefindUI({ element: "#search" });
+  });
+ </script>
 </body>
 </html>
