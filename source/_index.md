@@ -2,15 +2,6 @@
 title: ASF Community Development - Welcome
 ---
 
-<link href="/_pagefind/pagefind-ui.css" rel="stylesheet">
-<script src="/_pagefind/pagefind-ui.js"></script>
-<div id="search"></div>
-<script>
-    window.addEventListener('DOMContentLoaded', (event) => {
-        new PagefindUI({ element: "#search" });
-    });
-</script>
-
 <div class="homepage-hero">
     <img class="events-logo" src="/images/project-logos.webp" alt="Project Logos">
 
