@@ -36,6 +36,7 @@ Help the newcomer find an advocate within the community.
 This could be an experienced contributor who can answer
 questions, introduce them to other project members, and
 help their patch get reviewed.
+
 ## Find the source
 
 Show the contributor where the relevant repository and files are. Point them
@@ -53,6 +54,7 @@ Ask the contributor to describe what changed in a short, specific commit
 message. If the reason for the change is not obvious, they can explain it in
 the pull request description and link to the relevant issue. This helps
 reviewers understand the work without having to guess its purpose.
+
 For example, `Fix broken links in the installation guide`
 tells reviewers what changed and where. A message such as
 `Update documentation` gives them less information.
