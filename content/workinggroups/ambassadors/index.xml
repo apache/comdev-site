@@ -1,25 +1,29 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Working Groups on ASF Community Development</title>
-    <link>https://community.apache.org/workinggroups/ambassadors/</link>
-    <description>Recent content in Working Groups on ASF Community Development</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <atom:link href="https://community.apache.org/workinggroups/ambassadors/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title></title>
-      <link>https://community.apache.org/workinggroups/ambassadors/members.html</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://community.apache.org/workinggroups/ambassadors/members.html</guid>
-      <description>&lt;h1 id=&#34;membership&#34;&gt;Membership &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#membership&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h1&gt;&#xA;&lt;p&gt;The WG has not yet established any formal criteria for membership.&lt;/p&gt;&#xA;&lt;p&gt;The following people have expressed interest in participating in this&#xA;WG. (Please add your name, and, if desired, contact info, if you&amp;rsquo;re&#xA;interested.)&lt;/p&gt;&#xA;&lt;h2 id=&#34;members&#34;&gt;Members &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#members&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;MJ Foulks&lt;/li&gt;&#xA;&lt;li&gt;Rich Bowen - VP- ComDev - &lt;a href=&#34;mailto:rbowen@apache.org&#34;&gt;rbowen@apache.org&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Project Ambassadors proposal</title>
-      <link>https://community.apache.org/workinggroups/ambassadors/proposal.html</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://community.apache.org/workinggroups/ambassadors/proposal.html</guid>
-      <description>&lt;h1 id=&#34;project-ambassadors-proposal&#34;&gt;Project Ambassadors proposal &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#project-ambassadors-proposal&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h1&gt;&#xA;&lt;p&gt;&lt;em&gt;Identifying and supporting community champions within Apache projects&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-opportunity&#34;&gt;The opportunity &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#the-opportunity&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Most Apache projects have no designated &amp;ldquo;face&amp;rdquo; for community building. When someone outside a project wants to know how to engage — whether they&amp;rsquo;re a new contributor or an event organizer seeking speakers — there&amp;rsquo;s no clear point of contact beyond the generic &lt;code&gt;dev@&lt;/code&gt; mailing list. The people who actually do community work inside projects are invisible, unsupported, and unconnected to each other.&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Working Groups on ASF Community Development</title>
+		<link>https://community.apache.org/workinggroups/ambassadors/</link>
+		<description>Recent content in Working Groups on ASF Community Development</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<atom:link href="https://community.apache.org/workinggroups/ambassadors/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://community.apache.org/workinggroups/ambassadors/members.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/workinggroups/ambassadors/members.html</guid>
+				<description>&lt;h1 id=&#34;membership&#34;&gt;Membership &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#membership&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h1&gt;&#xA;&lt;p&gt;The WG has not yet established any formal criteria for membership.&lt;/p&gt;&#xA;&lt;p&gt;The following people have expressed interest in participating in this&#xA;WG. (Please add your name, and, if desired, contact info, if you&amp;rsquo;re&#xA;interested.)&lt;/p&gt;&#xA;&lt;h2 id=&#34;members&#34;&gt;Members &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#members&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;MJ Foulks&lt;/li&gt;&#xA;&lt;li&gt;Rich Bowen - VP- ComDev - &lt;a href=&#34;mailto:rbowen@apache.org&#34;&gt;rbowen@apache.org&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Project Ambassadors proposal</title>
+				<link>https://community.apache.org/workinggroups/ambassadors/proposal.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/workinggroups/ambassadors/proposal.html</guid>
+				<description>&lt;h1 id=&#34;project-ambassadors-proposal&#34;&gt;Project Ambassadors proposal &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#project-ambassadors-proposal&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h1&gt;&#xA;&lt;p&gt;&lt;em&gt;Identifying and supporting community champions within Apache projects&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-opportunity&#34;&gt;The opportunity &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#the-opportunity&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Most Apache projects have no designated &amp;ldquo;face&amp;rdquo; for community building. When someone outside a project wants to know how to engage — whether they&amp;rsquo;re a new contributor or an event organizer seeking speakers — there&amp;rsquo;s no clear point of contact beyond the generic &lt;code&gt;dev@&lt;/code&gt; mailing list. The people who actually do community work inside projects are invisible, unsupported, and unconnected to each other.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

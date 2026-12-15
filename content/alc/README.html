@@ -7,15 +7,15 @@
   <meta name="keywords" content="apache, apache community, community development, opensource">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" >
   <meta property="og:url" content="https://community.apache.org/alc/README.html">
-  <meta property="og:site_name" content="ASF Community Development">
-  <meta property="og:title" content="ASF Community Development">
-  <meta property="og:description" content="ALC section (/alc/) ¶ This directory implements the Apache Local Community (ALC) section of the ComDev website: a landing page with an interactive map of chapters, a single chapters page that lists every chapter inline, a “start a chapter” guide, and an organizer guide. Each chapter is one Markdown data file, but by default no standalone page is generated for it (see “Chapter page model” below).
+	<meta property="og:site_name" content="ASF Community Development">
+	<meta property="og:title" content="ASF Community Development">
+	<meta property="og:description" content="ALC section (/alc/) ¶ This directory implements the Apache Local Community (ALC) section of the ComDev website: a landing page with an interactive map of chapters, a single chapters page that lists every chapter inline, a “start a chapter” guide, and an organizer guide. Each chapter is one Markdown data file, but by default no standalone page is generated for it (see “Chapter page model” below).
 What each file is ¶ source/alc/ ├── _index.md Landing page. Intro, embedded map &#43; chapter │ list (via shortcodes), how to get involved, │ contact. URL: /alc/ ├── start-a-chapter.md How to establish a chapter &#43; the program rules │ (one-per-city, metro exceptions, CoC, quarterly │ reports, 3-month inactivity dissolution, no │ press releases). Includes the front-matter │ template for adding a chapter. ├── organizers.md Practical guide for chapter organizers (running │ events, finding speakers, reporting, resources). └── chapters/ ├── _index.md Chapter list page. URL: /alc/chapters/ └── &lt;city&gt;.md One file per chapter (the data model). Front matter drives the map &#43; list; body is the blurb shown inline on the chapters page. Headless by default — no standalone page (see below). Supporting layout files (in layouts/shortcodes/):">
-  <meta property="og:locale" content="en">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="alc">
-    <meta property="article:modified_time" content="2026-10-19T11:55:41-04:00">
-    <meta property="og:image" content="https://community.apache.org/images/project-logos.webp">
+	<meta property="og:locale" content="en">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="alc">
+		<meta property="article:modified_time" content="2026-10-19T11:55:41-04:00">
+		<meta property="og:image" content="https://community.apache.org/images/project-logos.webp">
 
 
   <title>Apache Community Development - </title>
@@ -240,7 +240,7 @@ Instead every chapter is rendered inline on the single <code>/alc/chapters/</cod
 page, and links out to its wiki page for organizers, events, and reports.</p>
 <p>This uses Hugo&rsquo;s build options (the &ldquo;glossary&rdquo; pattern). <code>chapters/_index.md</code>
 carries a cascade:</p>
-<div class="highlight"><pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#008000;font-weight:bold">cascade</span>:<span style="color:#bbb">
+<div class="highlight"><pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#008000;font-weight:bold">cascade</span>:<span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span>- <span style="color:#008000;font-weight:bold">build</span>:<span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#008000;font-weight:bold">list</span>:<span style="color:#bbb"> </span>local     <span style="color:#bbb"> </span><span style="color:#080;font-style:italic"># keep chapters in LOCAL page collections (.Pages)</span><span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#008000;font-weight:bold">render</span>:<span style="color:#bbb"> </span>never   <span style="color:#bbb"> </span><span style="color:#080;font-style:italic"># but don&#39;t render a standalone page for each</span><span style="color:#bbb">
@@ -303,21 +303,21 @@ tiles remain external, which is unavoidable for a slippy map.</p>
 <code>static/vendor/leaflet/&lt;version&gt;/</code>. The CSS references its images by
 relative path, so keep the <code>images/</code> subfolder alongside <code>leaflet.css</code>.</p>
 <h2 id="chapter-front-matter">Chapter front matter <a class="headerlink" title="Permalink" href="#chapter-front-matter">&para;</a></h2>
-<div class="highlight"><pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#00f;font-weight:bold">---</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb"></span><span style="color:#008000;font-weight:bold">title</span>:<span style="color:#bbb"> </span>ALC CityName<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb"></span><span style="color:#008000;font-weight:bold">city</span>:<span style="color:#bbb"> </span>CityName<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb"></span><span style="color:#008000;font-weight:bold">country</span>:<span style="color:#bbb"> </span>Country<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb"></span><span style="color:#008000;font-weight:bold">lat</span>:<span style="color:#bbb"> </span><span style="color:#666">00.0000</span><span style="color:#bbb">          </span><span style="color:#080;font-style:italic"># decimal degrees; drives the map</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb"></span><span style="color:#008000;font-weight:bold">lon</span>:<span style="color:#bbb"> </span><span style="color:#666">00.0000</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb"></span><span style="color:#008000;font-weight:bold">status</span>:<span style="color:#bbb"> </span>active       <span style="color:#bbb"> </span><span style="color:#080;font-style:italic"># active | proposed | dissolved</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb"></span><span style="color:#008000;font-weight:bold">started</span>:<span style="color:#bbb"> </span><span style="color:#666">2026</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb"></span><span style="color:#008000;font-weight:bold">last_activity</span>:<span style="color:#bbb"> </span>2026-01-01<span style="color:#bbb">   </span><span style="color:#080;font-style:italic"># YYYY-MM-DD; &gt;1 yr old ⇒ flagged &#34;dormant&#34;</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb"></span><span style="color:#008000;font-weight:bold">links</span>:<span style="color:#bbb">
+<div class="highlight"><pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#00f;font-weight:bold">---</span><span style="color:#bbb">
+</span></span></span><span style="display:flex;"><span><span style="color:#008000;font-weight:bold">title</span>:<span style="color:#bbb"> </span>ALC CityName<span style="color:#bbb">
+</span></span></span><span style="display:flex;"><span><span style="color:#008000;font-weight:bold">city</span>:<span style="color:#bbb"> </span>CityName<span style="color:#bbb">
+</span></span></span><span style="display:flex;"><span><span style="color:#008000;font-weight:bold">country</span>:<span style="color:#bbb"> </span>Country<span style="color:#bbb">
+</span></span></span><span style="display:flex;"><span><span style="color:#008000;font-weight:bold">lat</span>:<span style="color:#bbb"> </span><span style="color:#666">00.0000</span><span style="color:#bbb">          </span><span style="color:#080;font-style:italic"># decimal degrees; drives the map</span><span style="color:#bbb">
+</span></span></span><span style="display:flex;"><span><span style="color:#008000;font-weight:bold">lon</span>:<span style="color:#bbb"> </span><span style="color:#666">00.0000</span><span style="color:#bbb">
+</span></span></span><span style="display:flex;"><span><span style="color:#008000;font-weight:bold">status</span>:<span style="color:#bbb"> </span>active       <span style="color:#bbb"> </span><span style="color:#080;font-style:italic"># active | proposed | dissolved</span><span style="color:#bbb">
+</span></span></span><span style="display:flex;"><span><span style="color:#008000;font-weight:bold">started</span>:<span style="color:#bbb"> </span><span style="color:#666">2026</span><span style="color:#bbb">
+</span></span></span><span style="display:flex;"><span><span style="color:#008000;font-weight:bold">last_activity</span>:<span style="color:#bbb"> </span>2026-01-01<span style="color:#bbb">   </span><span style="color:#080;font-style:italic"># YYYY-MM-DD; &gt;1 yr old ⇒ flagged &#34;dormant&#34;</span><span style="color:#bbb">
+</span></span></span><span style="display:flex;"><span><span style="color:#008000;font-weight:bold">links</span>:<span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#008000;font-weight:bold">website</span>:<span style="color:#bbb"> </span>https://example.org/<span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#008000;font-weight:bold">slack</span>:<span style="color:#bbb"> </span><span style="color:#b44">&#34;#alc-cityname&#34;</span><span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#008000;font-weight:bold">wiki</span>:<span style="color:#bbb"> </span>https://cwiki.apache.org/confluence/display/COMDEV/...<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb"></span><span style="color:#008000;font-weight:bold">tags</span>:<span style="color:#bbb"> </span>[<span style="color:#b44">&#34;alc&#34;</span>]<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb"></span><span style="color:#00f;font-weight:bold">---</span><span style="color:#bbb">
+</span></span></span><span style="display:flex;"><span><span style="color:#008000;font-weight:bold">tags</span>:<span style="color:#bbb"> </span>[<span style="color:#b44">&#34;alc&#34;</span>]<span style="color:#bbb">
+</span></span></span><span style="display:flex;"><span><span style="color:#00f;font-weight:bold">---</span><span style="color:#bbb">
 </span></span></span></code></pre></div><p>Adding a chapter = adding one Markdown file here. The map and the chapters
 page regenerate from it automatically; there is no separate data source.
 Organizer names are intentionally NOT stored here — they live on the
@@ -339,7 +339,7 @@ Conversation&rdquo; now points at <code>/alc/</code> instead of the cwiki.</li>
 <h2 id="relationship-to-the-cwiki">Relationship to the cwiki <a class="headerlink" title="Permalink" href="#relationship-to-the-cwiki">&para;</a></h2>
 <p>The authoritative ALC program documentation (formal apply/dissolve
 processes, the ALC Resources library, Slack invite) stays on the
-<a href="https://cwiki.apache.org/confluence/display/COMDEV/Apache+Local+Community+-+ALC">ALC wiki</a>.
+<a href="https://cwiki.apache.org/confluence/display/COMDEV/Apache&#43;Local&#43;Community&#43;-&#43;ALC">ALC wiki</a>.
 This section is the public, newcomer-facing front door plus the map, and
 links back to the wiki for the authoritative process docs.</p>
 <h2 id="provenance--status-of-the-seed-data">Provenance / status of the seed data <a class="headerlink" title="Permalink" href="#provenance--status-of-the-seed-data">&para;</a></h2>
