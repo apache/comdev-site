@@ -1,6 +1,6 @@
 baseURL = "https://community.apache.org"
 title = "ASF Community Development"
-languageCode = "en"
+locale = "en"
 
 contentDir = "source"
 publishDir = "target/content"
