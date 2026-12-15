@@ -5,13 +5,15 @@ tags: ["mentoring","newcomers","patch"]
 
 # Mentoring: First Patch
 
-A beginner's first patch on a project can be an intimidating and
-frustrating experience. Clearly documenting the entire process from
-checkout to accepted patch greatly lowers the barrier for a new
-contributor, and makes it more likely that they'll come back for their
-second patch.
+Helping someone submit their first patch is a good opportunity
+to introduce them to the project's community and development
+process.
 
-Here's some tips on how to do that.
+As a mentor, you can help a newcomer choose a suitable task,
+understand the project's expectations, and respond to feedback.
+The following suggestions will help you guide them through
+their first contribution while encouraging them to work
+independently.
 
 ## Talk to the project first
 
@@ -25,6 +27,15 @@ A mentor can help by pointing the contributor to a suitable first task,
 explaining what a useful solution would include, and being available for
 questions. Let the contributor do the work themselves.
 
+Before the contributor invests time in a change, help them
+confirm that the project welcomes it. A short discussion on
+the issue tracker or mailing list can clarify whether the
+proposed solution meets the project's needs.
+
+Help the newcomer find an advocate within the community.
+This could be an experienced contributor who can answer
+questions, introduce them to other project members, and
+help their patch get reviewed.
 ## Find the source
 
 Show the contributor where the relevant repository and files are. Point them
@@ -42,6 +53,9 @@ Ask the contributor to describe what changed in a short, specific commit
 message. If the reason for the change is not obvious, they can explain it in
 the pull request description and link to the relevant issue. This helps
 reviewers understand the work without having to guess its purpose.
+For example, `Fix broken links in the installation guide`
+tells reviewers what changed and where. A message such as
+`Update documentation` gives them less information.
 
 ## Follow up on the pull request
 
@@ -60,3 +74,9 @@ After the patch is reviewed, ask the contributor which steps were difficult
 to discover or understand. Their fresh perspective can reveal gaps in the
 project's contributor documentation. Invite them to suggest an improvement
 and help the next newcomer through the process.
+
+## Further reading
+
+* [Contributing to the Apache Software Foundation](https://community.apache.org/contributors/)
+* [Getting started at Apache](https://community.apache.org/newcomers/gettingStarted.html)
+* [Apache Beam contribution guide](https://github.com/apache/beam/blob/master/CONTRIBUTING.md)
