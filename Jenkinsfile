@@ -24,8 +24,8 @@ pipeline {
 
     environment {
         DEPLOY_BRANCH = "${env.BRANCH_NAME == "main" ? "asf-site" : "${env.BRANCH_NAME}-staging"}"
-        HUGO_VERSION = '0.152.2'
-        HUGO_HASH = '416bcfbdf5f68469ec9644dbe507da50fc21b94b69a125b059d64ed2cb4d8c27'
+        HUGO_VERSION = '0.172.3'
+        HUGO_HASH = 'b05a8b1bb32e36b4e87e83b9f3ea26ccb1376c52385b9e9b919ddcf4832ad57f'
         PAGEFIND_VERSION = '1.6.0'
         PAGEFIND_HASH = '004d40c9a644c995dadc42b8031196c6f17e7a6dacf9a6c15c63286dd6ead5f2'
     }
