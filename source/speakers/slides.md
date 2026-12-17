@@ -14,7 +14,7 @@ These presentations are available under permissive licenses; please see
 each individual presentation for license details.
 
 Many Apache speakers post their slides to the [SlideShare website](//www.slideshare.net/search/slideshow?searchfrom=header&q=apache+software),
-and the [FeatherCast podcast](//feathercast.apache.org/) offers audio recordings of many talks and interviews.
+and the [PlusOne podcast](https://plusone.apache.org/) offers audio recordings of many talks and interviews.
 
 For video recordings, browse the [ASF YouTube playlists](https://www.youtube.com/user/TheApacheFoundation/playlists)
 or the [ASF conference history](https://apachecon.com/history), which links to recordings by event.
