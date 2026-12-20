@@ -8,9 +8,11 @@
      collection (which includes headless pages) rather than
      `.Site.RegularPages` (which excludes them).
 
-     Each entry links to the chapter's own page when one is rendered,
-     otherwise to its wiki page (or proposal thread) — so there are no
-     links to 404 headless URLs. */}}
+     Each entry links to the chapter's own page when its data file is
+     rendered; otherwise to the chapter's page on this site (`links.page`,
+     the pages migrated from the cwiki), falling back to an off-site
+     wiki/proposal/website link — so there are no links to 404 headless
+     URLs. */}}
 
 {{- $section := .Site.GetPage "/alc/chapters" }}
 {{- $chapters := where $section.Pages "Params.lat" "!=" nil }}
@@ -33,21 +35,22 @@
         {{- with .Params.build }}{{ if eq (.render | default "never") "always" }}{{ $rendered = true }}{{ end }}{{- end }}
         {{- $dormant := false }}
         {{- with .Params.last_activity }}{{ if (time .).Before $dormantBefore }}{{ $dormant = true }}{{ end }}{{- end }}
-        {{- $wiki := "" }}
+        {{- $link := "" }}
         {{- with .Params.links }}
-          {{- $wiki = or (index . "wiki") (index . "proposal") (index . "website") }}
+          {{- $link = or (index . "page") (index . "wiki") (index . "proposal") (index . "website") }}
         {{- end }}
-        {{- $href := cond $rendered .RelPermalink ($wiki | default "") }}
+        {{- $href := cond $rendered .RelPermalink ($link | default "") }}
+        {{- $external := and $href (hasPrefix $href "http") }}
   <dt>
     {{- if $href }}
-    <a href="{{ $href }}"{{ if not $rendered }} rel="noopener"{{ end }}>{{ .Title }}</a>
+    <a href="{{ $href }}"{{ if $external }} rel="noopener"{{ end }}>{{ .Title }}</a>
     {{- else }}
     {{ .Title }}
     {{- end }}
     {{- with .Params.country }} &mdash; {{ . }}{{ end }}
     {{- if ne $status "active" }} <span class="badge badge-secondary">{{ $status }}</span>{{ end }}
     {{- if $dormant }} <span class="badge badge-warning alc-dormant" title="No recorded activity in over a year">dormant</span>{{ end }}
-    {{- if and $href (not $rendered) }} <span class="alc-ext">(wiki)</span>{{ end }}
+    {{- if $external }} <span class="alc-ext">(external)</span>{{ end }}
   </dt>
   <dd>
     {{- with .Content }}{{ . }}{{ else }}{{ with $.Params.summary }}<p>{{ . }}</p>{{ end }}{{ end }}

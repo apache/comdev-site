@@ -14,16 +14,16 @@ wiki_last_modified: 2020-04-28
 ## Upcoming
 
 | | Event | Date | Summary | Detail Link |
-|  | --- | --- | --- | --- |
-|  |       |      |         |             |
-|  |       |      |         |             |
+| --- | --- | --- | --- | --- |
+| | | | | |
+| | | | | |
 
 ## Past
 
 | | Event | Date | Summary | Detail Link |
-|  | --- | --- | --- | --- |
-|  |       |      |         |             |
-|  |       |      |         |             |
-|  |       |      |         |             |
+| --- | --- | --- | --- | --- |
+| | | | | |
+| | | | | |
+| | | | | |
 
 ## Child Pages

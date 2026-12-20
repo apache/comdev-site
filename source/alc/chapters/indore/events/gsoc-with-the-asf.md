@@ -55,7 +55,7 @@ Indore, Madhya Pradesh
 
 GSoC 2023 Idea List [GSoC](https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=247827549)
 
-<table style="width:100%;">
+<table class="table table-bordered table-sm" style="width:100%;">
 <tbody>
 <tr>
 <td>Key</td>
@@ -1679,7 +1679,6 @@ Respone
   "code": 600,
   "message": "未登录"
 }
-
 ### en request example
 POST http://localhost:9095/plugin
 Content-Type: application/json

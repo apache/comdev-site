@@ -20,9 +20,8 @@ local, in-person complement to our global online communities.
 
 {{< alc_map >}}
 
-<div class="alc-chapter-list">
-{{< alc_chapter_list >}}
-</div>
+See the [list of all ALC chapters](/alc/chapters/) for each chapter's
+location, status, and how to get involved.
 
 Don't see a chapter in your town or city? You can
 [start one](/alc/start-a-chapter.html). There is a single ALC chapter per
@@ -51,7 +50,18 @@ town or city, so check the map first.
 * **Slack** — join the `#alc` channel on
   [the ASF Slack](https://infra.apache.org/slack.html).
 
-The authoritative program documentation — including the formal
-application and dissolution processes and the ALC resources library —
-lives on the
-[ALC wiki](https://cwiki.apache.org/confluence/display/COMDEV/Apache+Local+Community+-+ALC).
+## Program documentation
+
+* [About the ALC program](/alc/about.html) — roles, benefits, and the
+  code of conduct for chapters.
+* [Process to establish an ALC chapter](/alc/process-to-establish-an-alc-chapter.html)
+  and [process to dissolve an ALC chapter](/alc/process-to-dissolve-an-alc-chapter.html).
+* [Guidelines to manage an ALC chapter](/alc/guidelines-to-manage-an-alc-chapter.html)
+  and [roles and responsibilities in managing the ALC initiative](/alc/roles-and-responsibilities-in-managing-alc-initiative.html).
+* [ALC resources](/alc/alc-resources/), including
+  [branding materials](/alc/alc-resources/branding-materials.html),
+  [base logos](/alc/base-logos.html), and
+  [guidelines to organise an ALC event](/alc/alc-resources/guidelines-to-organise-alc-event.html).
+* [Reports](/alc/reports.html) and the
+  [outreach roadmap for educational institutes](/alc/outreach-roadmap-for-educational-institutes.html).
+* [Template pages](/alc/template-pages/) for setting up a new chapter's pages.

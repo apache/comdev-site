@@ -10,26 +10,26 @@ wiki_last_modified: 2026-01-15
 
 ## Dec 19th, 2024, Thursday
 
-Time: 10:00 PM (UTC+8 Beijing Time)  
-Join Meeting:  
-<https://meeting.tencent.com/dm/vqsJLluCN2HF>  
-\#腾讯会议：286-741-653  
-Host: Yin Xu  
-Attendees:  
+Time: 10:00 PM (UTC+8 Beijing Time)\
+Join Meeting:\
+<https://meeting.tencent.com/dm/vqsJLluCN2HF>\
+\#腾讯会议：286-741-653\
+Host: Yin Xu\
+Attendees:\
 Next Meeting Host: GuoWei, Dai Lidong，Nadia Jiang , Williem Jiang, Ted Liu, Yin Xu, Xiatian
 
-Agenda:  
-1\. CoC Asia 2025 conference  
-Date: 7.25-7.27  
-Location: Zhongguancun National Innovation Demonstration Zone (NIDZ) Conference Center, No. 2 Xinjingumen Road, Haidian District, Beijing, China.  
-Maximum 11 Tracks per day.  
-Track Chair to be confirmed later;  
+Agenda:\
+1. CoC Asia 2025 conference\
+Date: 7.25-7.27\
+Location: Zhongguancun National Innovation Demonstration Zone (NIDZ) Conference Center, No. 2 Xinjingumen Road, Haidian District, Beijing, China.\
+Maximum 11 Tracks per day.\
+Track Chair to be confirmed later;\
 TODO: Nadia Jiang Timetable for the preparation of the conference
 
-2\. ALC Beijing annual party 12.22  
+2\. ALC Beijing annual party 12.22\
 \[Tencent Document\] ALC Beijing Members 2024 Annual Meeting <https://docs.qq.com/doc/DV2tpaVdIaVJLZ3VZ>
 
-3\. \[Proposal\] Establish Open Source Rising Star Project Community Incubator v0.2 Ted Liu @IanX  
+3\. \[Proposal\] Establish Open Source Rising Star Project Community Incubator v0.2 Ted Liu @IanX\
 <https://openbuild.sg.larksuite.com/docx/H7MXdeY9Po2CB5xRGc1lSvVBgrb>
 
 ## Dec 5st, 2024, Thursday
@@ -76,11 +76,11 @@ Next Meeting Host:
 
 Agenda:
 
-  - ALC Beijing annual party
-      - Need to decide and agenda
-      - 12.22
-  - CoC Asia 2025 , 7.18-20
-  - News from ASF
+- ALC Beijing annual party
+  - Need to decide and agenda
+  - 12.22
+- CoC Asia 2025 , 7.18-20
+- News from ASF
 
 ## Nov 7th, 2024, Thursday
 
@@ -100,17 +100,17 @@ Next Meeting Host: Xiaoyu
 
 Agenda:
 
-  - CoC Asia 2024 video process status：
-      - First 50 videos are OK， need to generated the rest videos again
-  - COSCon 2024 wrap up
-      - 21 community tracks
+- CoC Asia 2024 video process status：
+  - First 50 videos are OK， need to generated the rest videos again
+- COSCon 2024 wrap up
+  - 21 community tracks
 
-      - More Developer invited
+  - More Developer invited
 
-      - Venue sponorsed by Zhongguancun
-  - ALC Beijing annual party
-      - Need to decide time and agenda
-  - News of ASF
+  - Venue sponorsed by Zhongguancun
+- ALC Beijing annual party
+  - Need to decide time and agenda
+- News of ASF
 
 ## October 24th, 2024, Thursday
 
@@ -130,10 +130,10 @@ Next Meeting Host: TBD
 
 Agenda:
 
-  - CoC Asia 2024 video uploading: still in progress for Youtube, Bilibili to be stated.
-  - COSCon 2024 will be held on Nov 2th-3rd in Beijing
-  - Sharing: Coze Demo for OSPO that can be used for QA and other cases.
-  - News on the future CoC Europe/NA plan.
+- CoC Asia 2024 video uploading: still in progress for Youtube, Bilibili to be stated.
+- COSCon 2024 will be held on Nov 2th-3rd in Beijing
+- Sharing: Coze Demo for OSPO that can be used for QA and other cases.
+- News on the future CoC Europe/NA plan.
 
 ## October 10th, 2024, Thursday
 
@@ -153,15 +153,15 @@ Next Meeting Host: Dianjian Wang
 
 Agenda:
 
-  - COSCon'24 CfP closes at Oct. 13th <https://kaiyuanshe.feishu.cn/share/base/form/shrcn1T7NDnuGoMxGRgUIMp5T4f>
-  - 开源社十周年特别征集你的祝福与故事，我们一起回顾！<https://mp.weixin.qq.com/s/v1GIOzHrSovAeHv4eOEcPw>
-  - CoC Asia 2024 video recording status: by Ian Xu
-  - CoC North America 2024 update: by Nadia Jiang
-  - Call for Knowledge Sharing for the upcoming meeting
+- COSCon'24 CfP closes at Oct. 13th <https://kaiyuanshe.feishu.cn/share/base/form/shrcn1T7NDnuGoMxGRgUIMp5T4f>
+- 开源社十周年特别征集你的祝福与故事，我们一起回顾！<https://mp.weixin.qq.com/s/v1GIOzHrSovAeHv4eOEcPw>
+- CoC Asia 2024 video recording status: by Ian Xu
+- CoC North America 2024 update: by Nadia Jiang
+- Call for Knowledge Sharing for the upcoming meeting
 
 ## September 26th, 2024, Thursday
 
-Time: 10:00 PM (UTC+8 Beijing Time)  
+Time: 10:00 PM (UTC+8 Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/vqsJLluCN2HF>
 
 Host: Gang Li
@@ -172,15 +172,15 @@ Next Meeting Host: Dianjin Wang
 
 Agenda:
 
-  - Summary of the CoC Asia 2024
-    1.  Volunteer works
-    2.  Video startup clip Willem Ning Jiang follow up with Ian Xu Yin for progress
-    3.  Upload recordings
-  - COSCon 2024 information: COSCon'24 第九届中国开源年会议题征集正式启动 <https://mp.weixin.qq.com/s/XlhiNX2yrnI9bSyHlcF_pA>
+- Summary of the CoC Asia 2024
+  1.  Volunteer works
+  2.  Video startup clip Willem Ning Jiang follow up with Ian Xu Yin for progress
+  3.  Upload recordings
+- COSCon 2024 information: COSCon'24 第九届中国开源年会议题征集正式启动 <https://mp.weixin.qq.com/s/XlhiNX2yrnI9bSyHlcF_pA>
 
 ## August 29th, 2024, Thursday
 
-Time: 10:00 PM (UTC+8 Beijing Time)  
+Time: 10:00 PM (UTC+8 Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/vqsJLluCN2HF>
 
 Host: Tian Xia
@@ -211,7 +211,7 @@ Agenda:
 
 ## August 15th，2024， Thursday
 
-Time:10:00 PM (Beijing Time)  
+Time:10:00 PM (Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/wRQjIFU2BkDg>
 
 Host: Nadia Jiang
@@ -227,7 +227,7 @@ Agenda
 
 ## July 11th，2024， Thursday
 
-Time:10:00 PM (Beijing Time)  
+Time:10:00 PM (Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/wRQjIFU2BkDg>
 
 Host： Gang Li
@@ -239,14 +239,12 @@ Next Meeting Host：
 Agenda
 
 1.  Status of CoC Asia 2024 CFP
-
     1.  Keynote arragement
     2.  Session arrangement
 
 2.  Conference promotion Plan
 
 3.  Conference Souvernir
-
     1.  T shirt<img src="/alc/attachments/chapters/beijing/team-meeting/team-meeting-2024/image-2024-7-11_21-57-36.png" alt="image-2024-7-11_21-57-36.png" height="250">
     2.  Bag <img src="/alc/attachments/chapters/beijing/team-meeting/team-meeting-2024/image-2024-7-11_21-58-17.png" alt="image-2024-7-11_21-58-17.png" height="250">
 
@@ -260,17 +258,17 @@ Agenda
 
 TODO:
 
-1.7月12日导出讲师联系方式表  
-Export instructor contact information on July 12 @Vivian  
-2.大会倒计时海报宣传  
-Conference countdown poster promotion @Vivian  
-3.7月25日线下对志愿者培训  
-Offline training for volunteers was held on July 25  
-4.海外讲师国际信用卡使用小提示  
-Tips for international credit card use by overseas lecturers  
-5.Keynotes 议程文章宣传  
-Keynotes agenda article promotion  
-6.Track chair建各自track的群催收讲师ppt  
+1.7月12日导出讲师联系方式表\
+Export instructor contact information on July 12 @Vivian\
+2.大会倒计时海报宣传\
+Conference countdown poster promotion @Vivian\
+3.7月25日线下对志愿者培训\
+Offline training for volunteers was held on July 25\
+4.海外讲师国际信用卡使用小提示\
+Tips for international credit card use by overseas lecturers\
+5.Keynotes 议程文章宣传\
+Keynotes agenda article promotion\
+6.Track chair建各自track的群催收讲师ppt\
 Track Chair need to create we chat group for speaker per track @Track Chairs
 
 7.track chair 打call视频，需要@波波出一个打call模版
@@ -279,7 +277,7 @@ Track chairs call video for the CoC Asia 2024,Need Bo Jiang to make a template.@
 
 ## June 27th，2024， Thursday
 
-Time:10:00 PM (Beijing Time)  
+Time:10:00 PM (Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/wRQjIFU2BkDg>
 
 Host： Dianjin Wang
@@ -303,14 +301,14 @@ Agenda
 
 TODO：
 
-\- T-shirt: redesign with the ideas input, like ASF 25th.  
-\- Sponsorship: need to explore more opportunities from possible teams and companies.  
-\- Speaker communications to help promote the conference  
-\- Registration: 100\~ for now, need to spread more.
+\- T-shirt: redesign with the ideas input, like ASF 25th.\
+- Sponsorship: need to explore more opportunities from possible teams and companies.\
+- Speaker communications to help promote the conference\
+- Registration: 100~ for now, need to spread more.
 
 ## June 13th，2024， Thursday
 
-Time:10:00 PM (Beijing Time)  
+Time:10:00 PM (Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/wRQjIFU2BkDg>
 
 Host： Zhongming Hua
@@ -345,7 +343,7 @@ Bobo：
 
 ## May 23th，2024， Thursday
 
-Time:10:00 PM (Beijing Time)  
+Time:10:00 PM (Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/wRQjIFU2BkDg>
 
 Host： Willem Jiang
@@ -369,7 +367,7 @@ Agenda：
 
 ## May 9th，2024， Thursday
 
-Time:10:00 PM (Beijing Time)  
+Time:10:00 PM (Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/wRQjIFU2BkDg>
 
 Host： Ted Liu
@@ -382,141 +380,115 @@ Agenda：(Please fill in your proposed agenda here.)
 
 1.  CFP of CoC Asia 2024： 216 submissions， 145-146 accepted
 
-Track
-
-Track Chair
-
-All Sessions
-
-Accepted Sessions
-
-AI
-
-Tan Zhongyi <jerrytan@apache.org><br>Du junping <junping_du@apache.org><br>Chenhan Wang <gabriel@openbayes.com>
-
-17
-
-6-7
-
-Cloud Native
-
-Sheng Wu<wusheng@apache.org>，<br>Jia Feng <vongosling@apache.org>
-
-17
-
-7
-
-Community
-
-tison <tison@apache.org>，<br>Nadia Jiang<nadia@apache.org>,<br>Ted Liu <tedliu@apache.org>
-
-23
-
-14
-
-Data Lake & Data Warehouse
-
-Lidong Dai <lidongdai@apache.org>,<br>Shaofeng Shi <shaofengshi@apache.org>
-
-15
-
-12
-
-Data Storage & Computing
-
-Gang Li <lgcareer@apache.org>，<br>Maxwell Guo<cclive1601@gmail.com>，<br>Uma Maheswara Rao Gangumalla <umagangumalla@gmail.com>
-
-26
-
-14
-
-DataOps
-
-William Guo <guowei@apache.org>,<br>Lifeng Nie <nielifeng@apache.org>
-
-10
-
-10
-
-Incubator
-
-Calvin Kirs <kirs@apache.org>,<br>Trista Pan <panjuan@apache.org>，<br>Justin Mclean <jmclean@apache.org>
-
-8
-
-6
-
-IoT
-
-Jialin Qiao<qiaojialin@apache.org>,<br>Christofer Dutz <cdutz@apache.org>
-
-11
-
-7
-
-Messaging
-
-Jia Zhai<zhaijia@apache.org>，<br>Qingshan Lin <linhill@apache.org>，<br>Zongtang Hu <huzongtang@cmss.chinamobile.com>
-
-18
-
-14
-
-Monolith vs Microservice
-
-Jun Liu <liujun@apache.org>
-
-10
-
-7
-
-OLAP & Data Analysis
-
-Mingyu Chen <morningman@apache.rog>,<br>Zhijing Lu<luzhijing@apache.org>，<br>Dianjin Wang <wangdianjin@gmail.com>
-
-22
-
-21
-
-Others
-
-Willem Jiang <willem.jiang@gmail.com>
-
-10
-
-4
-
-Performance
-
-Yu Xiao <xiaoyu@apache.org>，<br>Paul Brebner<Paul.Brebner@netapp.com>
-
-6
-
-3
-
-Streaming
-
-Yu Li <liyu@apache.org>,<br>Xin Wang <xinwang@apache.org>
-
-15
-
-13
-
-Web Server/Tomcat
-
-Huxing Zhang<huxing@apache.org>
-
-7
-
-7
-
-Total
-
-216
-
-145-146
-
-<table>
+<table class="table table-bordered table-sm">
+<thead>
+<tr>
+<th>Track</th>
+<th>Track Chair</th>
+<th>All Sessions</th>
+<th>Accepted Sessions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI</td>
+<td>Tan Zhongyi <a href="mailto:jerrytan@apache.org">jerrytan@apache.org</a><br>Du junping <a href="mailto:junping_du@apache.org">junping_du@apache.org</a><br>Chenhan Wang <a href="mailto:gabriel@openbayes.com">gabriel@openbayes.com</a></td>
+<td>17</td>
+<td>6-7</td>
+</tr>
+<tr>
+<td>Cloud Native</td>
+<td>Sheng Wu<a href="mailto:wusheng@apache.org">wusheng@apache.org</a>，<br>Jia Feng <a href="mailto:vongosling@apache.org">vongosling@apache.org</a></td>
+<td>17</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Community</td>
+<td>tison <a href="mailto:tison@apache.org">tison@apache.org</a>，<br>Nadia Jiang<a href="mailto:nadia@apache.org">nadia@apache.org</a>,<br>Ted Liu <a href="mailto:tedliu@apache.org">tedliu@apache.org</a></td>
+<td>23</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Data Lake &amp; Data Warehouse</td>
+<td>Lidong Dai <a href="mailto:lidongdai@apache.org">lidongdai@apache.org</a>,<br>Shaofeng Shi <a href="mailto:shaofengshi@apache.org">shaofengshi@apache.org</a></td>
+<td>15</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Data Storage &amp; Computing</td>
+<td>Gang Li <a href="mailto:lgcareer@apache.org">lgcareer@apache.org</a>，<br>Maxwell Guo<a href="mailto:cclive1601@gmail.com">cclive1601@gmail.com</a>，<br>Uma Maheswara Rao Gangumalla <a href="mailto:umagangumalla@gmail.com">umagangumalla@gmail.com</a></td>
+<td>26</td>
+<td>14</td>
+</tr>
+<tr>
+<td>DataOps</td>
+<td>William Guo <a href="mailto:guowei@apache.org">guowei@apache.org</a>,<br>Lifeng Nie <a href="mailto:nielifeng@apache.org">nielifeng@apache.org</a></td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Incubator</td>
+<td>Calvin Kirs <a href="mailto:kirs@apache.org">kirs@apache.org</a>,<br>Trista Pan <a href="mailto:panjuan@apache.org">panjuan@apache.org</a>，<br>Justin Mclean <a href="mailto:jmclean@apache.org">jmclean@apache.org</a></td>
+<td>8</td>
+<td>6</td>
+</tr>
+<tr>
+<td>IoT</td>
+<td>Jialin Qiao<a href="mailto:qiaojialin@apache.org">qiaojialin@apache.org</a>,<br>Christofer Dutz <a href="mailto:cdutz@apache.org">cdutz@apache.org</a></td>
+<td>11</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Messaging</td>
+<td>Jia Zhai<a href="mailto:zhaijia@apache.org">zhaijia@apache.org</a>，<br>Qingshan Lin <a href="mailto:linhill@apache.org">linhill@apache.org</a>，<br>Zongtang Hu <a href="mailto:huzongtang@cmss.chinamobile.com">huzongtang@cmss.chinamobile.com</a></td>
+<td>18</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Monolith vs Microservice</td>
+<td>Jun Liu <a href="mailto:liujun@apache.org">liujun@apache.org</a></td>
+<td>10</td>
+<td>7</td>
+</tr>
+<tr>
+<td>OLAP &amp; Data Analysis</td>
+<td>Mingyu Chen <a href="mailto:morningman@apache.rog">morningman@apache.rog</a>,<br>Zhijing Lu<a href="mailto:luzhijing@apache.org">luzhijing@apache.org</a>，<br>Dianjin Wang <a href="mailto:wangdianjin@gmail.com">wangdianjin@gmail.com</a></td>
+<td>22</td>
+<td>21</td>
+</tr>
+<tr>
+<td>Others</td>
+<td>Willem Jiang <a href="mailto:willem.jiang@gmail.com">willem.jiang@gmail.com</a></td>
+<td>10</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Performance</td>
+<td>Yu Xiao <a href="mailto:xiaoyu@apache.org">xiaoyu@apache.org</a>，<br>Paul Brebner<a href="mailto:Paul.Brebner@netapp.com">Paul.Brebner@netapp.com</a></td>
+<td>6</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Streaming</td>
+<td>Yu Li <a href="mailto:liyu@apache.org">liyu@apache.org</a>,<br>Xin Wang <a href="mailto:xinwang@apache.org">xinwang@apache.org</a></td>
+<td>15</td>
+<td>13</td>
+</tr>
+<tr>
+<td>Web Server/Tomcat</td>
+<td>Huxing Zhang<a href="mailto:huxing@apache.org">huxing@apache.org</a></td>
+<td>7</td>
+<td>7</td>
+</tr>
+<tr>
+<td colspan="2">Total</td>
+<td>216</td>
+<td>145-146</td>
+</tr>
+</tbody>
+</table>
+
+<table class="table table-bordered table-sm">
 <tbody>
 <tr>
 <td>0</td>
@@ -550,12 +522,12 @@ Total
 </table>
 
 1.  Sponsorship Update:
-2.  Confirmed - 450,000 CNY, with 6 sponsors  
+2.  Confirmed - 450,000 CNY, with 6 sponsors\
     We are still waiting for confirmation from other 5 sponsors.
 
 ## April 25th，2024， Thursday
 
-Time:10:00 PM (Beijing Time)  
+Time:10:00 PM (Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/uJGEEFJn15wT>
 
 Host： Junping Du
@@ -564,14 +536,14 @@ Attendees: Nadia Jiang, Jerry Tan，Lifeng Nie, Zhongming Hua, Henry, Trista Pan
 
 Next Meeting Host ：Ted Liu
 
-Agenda：  
-1\. CFP of CoC Asia 2024： 216 submissions  
-2\. Sponsorship Update  
-3\. Track Chair <https://docs.qq.com/doc/DV3hxeUJOdEtqTVJY>
+Agenda：\
+1. CFP of CoC Asia 2024： 216 submissions\
+2. Sponsorship Update\
+3. Track Chair <https://docs.qq.com/doc/DV3hxeUJOdEtqTVJY>
 
 ## April 18st，2024， Thursday
 
-Time:10:00 PM (Beijing Time)  
+Time:10:00 PM (Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/3WK3qE7rxijt>
 
 Host： Nadia Jiang
@@ -580,54 +552,54 @@ Next Meeting Host ：Junping Du (Apr.25)
 
 Attendees: Nadia Jiang, Lifeng Nie, Xiatian, Zhongming Hua, Henry, Jia, Huxing Zhang, Trista Pan, Zhengyu Chen, Lidong Dai, yy, Sheng Wu, Ken, Zhijing Lu, Calvin, Shaofeng Shi, IanX, Johnnwang, Ted Liu, Wei Guo, Gang Li, Yu Xiao, Junping Du, Willem Jiang
 
-Agenda：  
-1\. CFP of CoC Asia 2024  
-Web Server/Tomcat 2  
-Incubator 4  
-IOT 4  
-Monolith vs Microservice 4  
-Performance 5  
-Others 5  
-DataOps 6  
-Streaming 7  
-AI 9  
-Cloud Native 14  
-Data Lake & Data Warehouse 13  
-OLAP & Data Analysis 17  
-Data Storage & Computing 21  
-Community 11  
+Agenda：\
+1. CFP of CoC Asia 2024\
+Web Server/Tomcat 2\
+Incubator 4\
+IOT 4\
+Monolith vs Microservice 4\
+Performance 5\
+Others 5\
+DataOps 6\
+Streaming 7\
+AI 9\
+Cloud Native 14\
+Data Lake & Data Warehouse 13\
+OLAP & Data Analysis 17\
+Data Storage & Computing 21\
+Community 11\
 Messaging 17
 
-\- 137 sessions submitted, CFP will be closed on 21 April, this weekend. Please be aware of the current number of valid submissions (related to Apache projects and communities), and promptly do targeted outreach/invitations  
-\- Keynote and lightning talk are being planned, to be completed within next week. @nadiajiang @willemjiang  
-\- nadiajiang will change the due date in Sessionize, extending it by a few hours to avoid last-minute submitters encountering failing in submission
+\- 137 sessions submitted, CFP will be closed on 21 April, this weekend. Please be aware of the current number of valid submissions (related to Apache projects and communities), and promptly do targeted outreach/invitations\
+- Keynote and lightning talk are being planned, to be completed within next week. @nadiajiang @willemjiang\
+- nadiajiang will change the due date in Sessionize, extending it by a few hours to avoid last-minute submitters encountering failing in submission
 
-2\. Sponsorship Update  
-\- No new sponsorship was added.  
-\- Ted is communicating with the fundraising committee, Board Directors should come to China to meet and communicate with sponsor enterprises
+2\. Sponsorship Update\
+- No new sponsorship was added.\
+- Ted is communicating with the fundraising committee, Board Directors should come to China to meet and communicate with sponsor enterprises
 
-3\. TAC updates  
-\- Provided Visa Letter for Chirs
+3\. TAC updates\
+- Provided Visa Letter for Chirs
 
-4\. Guide for Evaluator  
-\- doc: <https://sifou.feishu.cn/wiki/Hy4dwVnuJinsowkP9Opcc84vnXe>  
-\- Explain video <https://meeting.tencent.com/v2/cloud-record/share?id=69f4545b-0498-4dec-ac59-0076187a1e03>  
-\- If anyone has any issues, please contact nadiajiang
+4\. Guide for Evaluator\
+- doc: <https://sifou.feishu.cn/wiki/Hy4dwVnuJinsowkP9Opcc84vnXe>\
+- Explain video <https://meeting.tencent.com/v2/cloud-record/share?id=69f4545b-0498-4dec-ac59-0076187a1e03>\
+- If anyone has any issues, please contact nadiajiang
 
 ## March 21st，2024， Thursday
 
-Time:10:00 PM (Beijing Time)  
+Time:10:00 PM (Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/3WK3qE7rxijt>
 
 Host： Jerry Tan
 
 Next Meeting Host ：
 
-Attendees: Jerry Tan, Willem Jiang, Nadia Jiang, Guo Wei, Wu Sheng, Ted Liu, Kent Yao, Tison, Wang Xin, zhang huxing, Wang Xin,zhuge\_nuedong, hu zhongtang, li chengzi, IanX, Hua Zhongming, liu jun
+Attendees: Jerry Tan, Willem Jiang, Nadia Jiang, Guo Wei, Wu Sheng, Ted Liu, Kent Yao, Tison, Wang Xin, zhang huxing, Wang Xin,zhuge_nuedong, hu zhongtang, li chengzi, IanX, Hua Zhongming, liu jun
 
 Agenda：
 
-**** 1. CFP of CoC Asia 2024, 47 sessions submitted
+ 1. CFP of CoC Asia 2024, 47 sessions submitted
 
 CFP will be closed on 21 April.
 
@@ -647,7 +619,7 @@ Explain video <https://meeting.tencent.com/v2/cloud-record/share?id=69f4545b-049
 
 ## March 7th，2024， Thursday
 
-Time:10:00 PM (Beijing Time)  
+Time:10:00 PM (Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/3WK3qE7rxijt>
 
 Host ： Nadia Jiang
@@ -658,7 +630,7 @@ Attendees: Willem Jiang, Chen Xia，Yu Xiao, tison, ChengZi Li, ZhiJin Lu, ZongT
 
 Agenda：
 
-**** 1. CFP of CoC Asia 2024, 15 presentations
+ 1. CFP of CoC Asia 2024, 15 presentations
 
 <https://sessionize.com/communityovercode-asia-2024>
 
@@ -670,24 +642,24 @@ Ted suggests:
 
 2\. Sponsorship Update
 
-  - Ant Group
-  - XiaoMi
-  - Alibaba、SelectDB、StarRocks - in process
+- Ant Group
+- XiaoMi
+- Alibaba、SelectDB、StarRocks - in process
 
 3\. TAC updates: nine appliers
 
-  - 9 appliers, DDL: May10th
+- 9 appliers, DDL: May10th
 
 4\. OSPO Summit 3.28-29 + Dev.Together 3.30
 
-  - OSPO: <https://ospo.events/>
-  - Dev.Together: <https://www.bagevent.com/event/dev-together-2024>
+- OSPO: <https://ospo.events/>
+- Dev.Together: <https://www.bagevent.com/event/dev-together-2024>
 
 Later, Nadia will post related information in the Wechat group. If anyone is interested, please contact her, and she will provide free tickets.
 
 ## Feb 22th，2024， Thursday
 
-Time:10:00 PM (Beijing Time)  
+Time:10:00 PM (Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/3WK3qE7rxijt>
 
 Host ：Chen Xia
@@ -702,46 +674,46 @@ Agenda：
 
 <https://sessionize.com/communityovercode-asia-2024>
 
-  - 时间 4月20号截止,尽早提前 能充分的review筛选 5月1日确定 Deadline: April 20th. Please review and screen as early as possible. Final selection will be made on May 1st.
-  - track chair 宣传，主动寻找speaker，可以面向社区邀请 Track chairs are responsible for promotion and actively seeking speakers. They can invite individuals from the community.
-  - 后续会同步筛选标准 Further details regarding the selection criteria will be communicated in the team meeting.
+- 时间 4月20号截止,尽早提前 能充分的review筛选 5月1日确定 Deadline: April 20th. Please review and screen as early as possible. Final selection will be made on May 1st.
+- track chair 宣传，主动寻找speaker，可以面向社区邀请 Track chairs are responsible for promotion and actively seeking speakers. They can invite individuals from the community.
+- 后续会同步筛选标准 Further details regarding the selection criteria will be communicated in the team meeting.
 
 **2. Speaker Language of the CoC Asia 2024**
 
-  - 也有不少海外同学比较关注语言 There are also many international speaker who are interested about the language, we support English and Chinese.
-  - 推荐使用英语作为书面文本语言 It is recommended to use English as the written language for communication (Slides, Website).
+- 也有不少海外同学比较关注语言 There are also many international speaker who are interested about the language, we support English and Chinese.
+- 推荐使用英语作为书面文本语言 It is recommended to use English as the written language for communication (Slides, Website).
 
 **3. Track promotion and speaker invitation**
 
 4月21日之前 Before April 21st.
 
-  - CFP 和早鸟票的宣传 可以尽早购票 确认文化衫的尺寸 Please promote the Call for Papers (CFP) and Early Bird tickets. Encourage attendees to purchase tickets early and provide their t-shirt size.
-  - 讲师填写相关信息 以及会议团队的介绍 Speakers should fill out the necessary information, and the conference team should provide an introduction.
-  - keynote的策划会比之前提前 确认主论坛 参与演讲的嘉宾 The planning for the keynote session should be done earlier than before. Confirm the main forum and the guest speakers participating in the presentations.
+- CFP 和早鸟票的宣传 可以尽早购票 确认文化衫的尺寸 Please promote the Call for Papers (CFP) and Early Bird tickets. Encourage attendees to purchase tickets early and provide their t-shirt size.
+- 讲师填写相关信息 以及会议团队的介绍 Speakers should fill out the necessary information, and the conference team should provide an introduction.
+- keynote的策划会比之前提前 确认主论坛 参与演讲的嘉宾 The planning for the keynote session should be done earlier than before. Confirm the main forum and the guest speakers participating in the presentations.
 
 5.1 号后
 
-  - 进行议程的内容上线 Go ahead and publish the agenda content
-  - 特色活动的设计 官网上是否会展示提及到 Design special activities and consider showcasing them on the official website.
-  - 第三方的赞助 可以提供一些定制化的设计 Explore the possibility of featuring third-party sponsors and providing customized designs.
+- 进行议程的内容上线 Go ahead and publish the agenda content
+- 特色活动的设计 官网上是否会展示提及到 Design special activities and consider showcasing them on the official website.
+- 第三方的赞助 可以提供一些定制化的设计 Explore the possibility of featuring third-party sponsors and providing customized designs.
 
 **4. TAC of CoC Asia 2024 is open**
 
-  - 已上线 TAC的截止时间是5月8号 The deadline for TAC is May 8th.
-  - 签证的问题 Regarding visa issues，we have a website page for it.
-  - 大约能支助 10-20位 we can provide support for approximately 10-20 individuals
-  - 志愿者工作，感兴趣的可以联系姜老师 For volunteer work, please contact Willem Jiang if you are interested.
-  - 差旅补助的说明 公司无法支持前提下 Please provide an explanation for travel subsidies, considering the situation where the company is unable to provide support.
-  - TAC roles website： <https://cwiki.apache.org/confluence/display/TAC/Roles>
+- 已上线 TAC的截止时间是5月8号 The deadline for TAC is May 8th.
+- 签证的问题 Regarding visa issues，we have a website page for it.
+- 大约能支助 10-20位 we can provide support for approximately 10-20 individuals
+- 志愿者工作，感兴趣的可以联系姜老师 For volunteer work, please contact Willem Jiang if you are interested.
+- 差旅补助的说明 公司无法支持前提下 Please provide an explanation for travel subsidies, considering the situation where the company is unable to provide support.
+- TAC roles website： <https://cwiki.apache.org/confluence/display/TAC/Roles>
 
 **5. 同场活动的可能. Collocated Event**
 
-  - 暂不确定是否会有空余的会议室 currently unsure if there will be any available meeting rooms.
-  - 官方是否接受不在同一个场地举办会议 Also, I don't know if the ASF accept holding meetings at different venues
+- 暂不确定是否会有空余的会议室 currently unsure if there will be any available meeting rooms.
+- 官方是否接受不在同一个场地举办会议 Also, I don't know if the ASF accept holding meetings at different venues
 
 ## Jan 25th，2024， Thursday
 
-Time:10:00 PM (Beijing Time)  
+Time:10:00 PM (Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/3WK3qE7rxijt>
 
 Host ：Qiang Yin
@@ -752,7 +724,7 @@ Attendees: Willem Jiang, Cheng Xia, Xing Wang, Wei Guo, Shen Wu, Ted Liu, Yu Xia
 
 Agenda：
 
-1.  Apache Success in China 2023， Call for content from the community  
+1.  Apache Success in China 2023， Call for content from the community\
     <https://docs.qq.com/doc/DV0VralZ3WW5sRVV6>
 
 深圳和西安ALC一起汇总相关的活动和照片 Willem Ning Jiang
@@ -775,7 +747,7 @@ Agenda：
 
 ## Jan 11th，2024， Thursday
 
-Time:10:00 PM (Beijing Time)  
+Time:10:00 PM (Beijing Time)\
 Join Meeting: <https://meeting.tencent.com/dm/3WK3qE7rxijt>
 
 Host ：Peace Wong
@@ -795,5 +767,5 @@ Agenda：
 
 The track chair needs to complete the list confirmation this month.
 
-1.  CoC EU 2024 CFP dead line 12th Jan  
+1.  CoC EU 2024 CFP dead line 12th Jan\
     Please confirm if there is any change for those been nominated.

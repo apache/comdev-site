@@ -32,7 +32,7 @@ Apache Flink: 李钰 \<\<Flink中文社区的发展与挑战\>\> (40 min)
 
 Apache DolphinScheduler：郭炜 \<\<开源不是天才的甜点，而是勤奋者的盛宴\>\> (40 min )
 
-<table>
+<table class="table table-bordered table-sm">
 <thead>
 <tr>
 <th>Community</th>

@@ -13,13 +13,13 @@ To add a new event, create a child page for the event with appropriate subject l
 ## Upcoming
 
 | | Event | Date | Summary | Detail Link |
-|  | --- | --- | --- | --- |
-|  |       |      |         |             |
+| --- | --- | --- | --- | --- |
+| | | | | |
 
 ## Past
 
 | | Event | Date | Summary | Detail Link |
-|  | --- | --- | --- | --- |
-|  |       |      |         |             |
+| --- | --- | --- | --- | --- |
+| | | | | |
 
 ## Child Pages

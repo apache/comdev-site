@@ -42,7 +42,7 @@ Interested parties can register here <https://www.eventbrite.com/e/tech-talk-on-
 
 ### 23 December 2022
 
-|              |                                                 |
+| | |
 | --- | --- |
 | **Duration** | \~1 hour |
 | **Audience** | Students or Professionals (BigData enthusiasts) |

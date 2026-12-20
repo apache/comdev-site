@@ -11,9 +11,9 @@ model" below).
 
 ```
 source/alc/
-├── _index.md             Landing page. Intro, embedded map + chapter
-│                         list (via shortcodes), how to get involved,
-│                         contact. URL: /alc/
+├── _index.md             Landing page. Intro, embedded map (via
+│                         shortcode) + a link to the chapter list, how
+│                         to get involved, contact. URL: /alc/
 ├── start-a-chapter.md     How to establish a chapter + the program rules
 │                         (one-per-city, metro exceptions, CoC, quarterly
 │                         reports, 3-month inactivity dissolution, no
@@ -46,14 +46,16 @@ Supporting layout files (in `layouts/shortcodes/`):
 - `alc_chapter_list.html` — renders a text list of chapters grouped by
   status, from the same front matter. Each chapter is rendered inline
   (title, location, status, body) and links to its own page only if one is
-  rendered, otherwise to its wiki page.
+  rendered, otherwise to the chapter's page on this site (`links.page`),
+  falling back to an off-site wiki/proposal/website link.
 
 ## Chapter page model (single page, per-chapter data files)
 
 Each chapter is one Markdown file under `chapters/` — a good, reviewable
 data model — but we do **not** generate a standalone page per chapter.
 Instead every chapter is rendered inline on the single `/alc/chapters/`
-page, and links out to its wiki page for organizers, events, and reports.
+page, and links to the chapter's page under `chapters/<city>/` (migrated
+from the cwiki) for organizers, events, and reports.
 
 This uses Hugo's build options (the "glossary" pattern). `chapters/_index.md`
 carries a cascade:
@@ -73,7 +75,8 @@ still includes headless pages) rather than `.Site.RegularPages`.
 **Graduating a chapter to its own page:** when a chapter has enough content
 to warrant a dedicated page, add `build: {render: always}` to *that
 chapter's* front matter. It overrides the cascade, Hugo renders the page,
-and the list and map automatically link to the page instead of the wiki.
+and the list and map automatically link to that page instead of
+`links.page`.
 
 ## Dormancy / staleness
 
@@ -88,7 +91,7 @@ Each chapter carries a `last_activity: YYYY-MM-DD` field. A chapter whose
 A chapter with no `last_activity` is treated as current (never
 auto-flagged). The one-year threshold is `now.AddDate -1 0 0` in both
 shortcodes. The current `last_activity` dates were set to 2026-10-19 as
-placeholders and should be reconciled against each chapter's wiki page over
+placeholders and should be reconciled against each chapter's page over
 time.
 
 ## Map consent (OpenStreetMap)
@@ -109,8 +112,9 @@ load until the visitor explicitly, revocably opts in.
 - A returning visitor with that cookie gets the map auto-loaded.
 - **"Hide the map & stop loading OpenStreetMap"** revokes consent: it
   clears the cookie and restores the placeholder.
-- The chapter list (`alc_chapter_list`) is local data and always renders,
-  independent of consent.
+- The chapter list (`alc_chapter_list`, on `/alc/chapters/`) is local
+  data and always renders, independent of consent; the landing page links
+  to it right under the map.
 
 The matching server-side change is a CSP allowance for
 `*.tile.openstreetmap.org` in the site's `.htaccess`
@@ -151,7 +155,7 @@ last_activity: 2026-01-01   # YYYY-MM-DD; >1 yr old ⇒ flagged "dormant"
 links:
   website: https://example.org/
   slack: "#alc-cityname"
-  wiki: https://cwiki.apache.org/confluence/display/COMDEV/...
+  page: /alc/chapters/cityname/about.html   # the chapter's own pages
 tags: ["alc"]
 ---
 ```
@@ -159,7 +163,9 @@ tags: ["alc"]
 Adding a chapter = adding one Markdown file here. The map and the chapters
 page regenerate from it automatically; there is no separate data source.
 Organizer names are intentionally NOT stored here — they live on the
-chapter's wiki page, which each entry links to.
+chapter's page (`links.page`), which each entry links to. Link priority in
+both shortcodes is `page`, then `wiki`, `proposal`, `website`; only
+off-site links get the "(external)" badge and open in a new tab.
 
 ## How the map works
 
@@ -180,11 +186,15 @@ the markers' bounds. Built against the Hugo version in the Jenkinsfile
 
 ## Relationship to the cwiki
 
-The authoritative ALC program documentation (formal apply/dissolve
-processes, the ALC Resources library, Slack invite) stays on the
-[ALC wiki](https://cwiki.apache.org/confluence/display/COMDEV/Apache+Local+Community+-+ALC).
-This section is the public, newcomer-facing front door plus the map, and
-links back to the wiki for the authoritative process docs.
+The ALC wiki tree (cwiki page 123899286 and its children) has been
+migrated into this directory: the program documentation (about, apply and
+dissolve processes, guidelines, resources, logos, templates) at the top
+level and in `alc-resources/` and `template-pages/`, and each chapter's
+pages under `chapters/<city>/`. Each migrated page records its origin in
+`wiki_source` and `wiki_last_modified` front matter; attachments live in
+`static/alc/attachments/`. The landing page's "Program documentation"
+section and the chapter list/map link to these local pages rather than the
+cwiki.
 
 ## Provenance / status of the seed data
 

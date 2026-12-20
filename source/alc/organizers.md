@@ -52,6 +52,6 @@ chapter's story.
 
 ## Resources
 
-The ALC Resources wiki collects presentations, media, and other material
-shared between chapters. It is linked from the
-<a href="https://cwiki.apache.org/confluence/display/COMDEV/Apache+Local+Community+-+ALC" target="_blank">ALC program page</a> on the cwiki.
+The [ALC Resources](/alc/alc-resources/) pages collect presentations,
+media, and other material shared between chapters, along with the
+[ALC logos](/alc/base-logos.html).

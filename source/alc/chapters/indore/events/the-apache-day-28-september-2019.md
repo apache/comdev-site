@@ -62,7 +62,7 @@ Here are highlights from the event.
   - The mentors from ALC Indore team work with **8** **students** for the whole day and help them to make their first real contribution (patch) to Apache project.  
     By surpassing our expectations, **6 students** made their first contribution to Apache projects (OFBiz and Roller). Below is the more details.
 
-    <table>
+    <table class="table table-bordered table-sm">
         <thead>
     <tr>
     <th>Student</th>

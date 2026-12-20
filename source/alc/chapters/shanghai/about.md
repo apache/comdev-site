@@ -75,9 +75,9 @@ WeChat: we
 | | Xun Liu 刘勋 | liuxun at apache dot org | Apache Member, PMC member of Incubator, Committer of Hadoop and Zeppelin; |
 | | Feng Guo 郭峰 | guofeng at apache dot org | PMC of Lucene |
 | | Luffy 鲁飞 | lufei at apache dot org | PMC of Answer |
-|                |                                              |                                 |                                                                           |
-|                |                                              |                                 |                                                                           |
-|                |                                              |                                 |                                                                           |
+| | | | |
+| | | | |
+| | | | |
 
 ## Mentors
 

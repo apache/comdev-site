@@ -35,8 +35,8 @@ Links to team event sub-pages here
 | | Ezra Yendau | \<your email address.\> |
 | | Seth Mensah (Co-Lead) | \<your email address.\> |
 | | Julius Boakye (Co-Organizer) | \<your email address.\> |
-|                |                              |                         |
-|                |                              |                         |
+| | | |
+| | | |
 
 ## Mentors
 

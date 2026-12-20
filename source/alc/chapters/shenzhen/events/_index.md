@@ -13,14 +13,14 @@ To add a new event, create a child page for the event with an appropriate subjec
 ## Upcoming
 
 | | Event | Date | Summary | Detail Link |
-|  | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | | | | | \- |
-|  |       |      |         |             |
+| | | | | |
 
 ## Past
 
 | | Event | Date | Summary | Detail Link |
-| -- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | 1 | Joint meetup with CosCon'21:<br>First offline preparatory meetup | 10-3-2021 | How to make opensource not so difficult. | <https://mp.weixin.qq.com/s/eh1u8htyrMCbAcLfkGvf6g> |
 | 2 | Online joint meetup with CloudNative community | 01-19-2022 | Apache Eventmesh introduction | <https://mp.weixin.qq.com/s/wJ8aRGN2IVrHBm_-_7rjMw> |
 | 3 | The authoritative release<br>of China's open source<br>top coder list | 03-03-2022 | Top 99 coder in github of China | <https://mp.weixin.qq.com/s/pN-3u-qzMGhwNmg3oFf7XA> |

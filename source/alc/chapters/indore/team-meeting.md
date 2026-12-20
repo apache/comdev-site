@@ -51,28 +51,18 @@ General
 
 9th May Webinar
 
-We have created ALC initiative groups on linkedin and facebook and sent requests to all the alc members.
-
-The webinar PPT is ready
-
-It will be a single day single hour event
-
-The topics will be:
-
-1.  Open Source Initiative
-2.  ASF and the Apache way
-
-Prepare a Registration form for the audience to collect their contact information for future events
-
-Will share the session info on Social Media: post the form to personal linkedin and facebook pages
-
-The event will be open to everyone from any locality
-
-We will invite people via email
-
-The Social media team can prepare the invitation emails.
-
-We will need a coordinator for managing the event
+1.  We have created ALC initiative groups on linkedin and facebook and sent requests to all the alc members.
+2.  The webinar PPT is ready
+3.  It will be a single day single hour event
+4.  The topics will be:
+    1.  Open Source Initiative
+    2.  ASF and the Apache way
+5.  Prepare a Registration form for the audience to collect their contact information for future events
+6.  Will share the session info on Social Media: post the form to personal linkedin and facebook pages
+7.  The event will be open to everyone from any locality
+8.  We will invite people via email
+9.  The Social media team can prepare the invitation emails.
+10. We will need a coordinator for managing the event
 
 ## April 22nd, 2020
 
@@ -104,28 +94,21 @@ Agenda:
 
 Notes:
 
-ALC Indore’s 1st Webinar
-
-1.  The finalized date for the event is 9th May 2020
-2.  The session will be on Open Source and ASF Awareness
-3.  The ALC Indore team will work on the event proposal that will be shared with ComDev PMC for review.
-
-Mini-conference Event - Postponed
-
-1.  The tentative date of the event was 9th May 2020
-2.  The event is postponed as of now due to COVID-19 situation
-3.  ALC Indore is in the process of communicating Open Source Enthusiasts in Indore circle and invite them for open participation in mini-conference event
-4.  The date will be finalized after lockdown is raised
-
-CDAC Event - Postponed
-
-1.  CDAC is postponed due to COVID-19 situation
-2.  The date will be rescheduled post lockdown
-
-ALC meetings
-
-1.  The meeting will be held biweekly on usual days i.e. on Wednesday at 07:00 PM IST.
-2.  However until 9th May, the day of the webinar, the meetings will be held weekly on Wednesdays at 07:00 PM IST to keep the team updated on a regular basis. The next weekly meeting is scheduled for 22nd April.
+1.  ALC Indore’s 1st Webinar
+    1.  The finalized date for the event is 9th May 2020
+    2.  The session will be on Open Source and ASF Awareness
+    3.  The ALC Indore team will work on the event proposal that will be shared with ComDev PMC for review.
+2.  Mini-conference Event - Postponed
+    1.  The tentative date of the event was 9th May 2020
+    2.  The event is postponed as of now due to COVID-19 situation
+    3.  ALC Indore is in the process of communicating Open Source Enthusiasts in Indore circle and invite them for open participation in mini-conference event
+    4.  The date will be finalized after lockdown is raised
+3.  CDAC Event - Postponed
+    1.  CDAC is postponed due to COVID-19 situation
+    2.  The date will be rescheduled post lockdown
+4.  ALC meetings
+    1.  The meeting will be held biweekly on usual days i.e. on Wednesday at 07:00 PM IST.
+    2.  However until 9th May, the day of the webinar, the meetings will be held weekly on Wednesdays at 07:00 PM IST to keep the team updated on a regular basis. The next weekly meeting is scheduled for 22nd April.
 
 ## March 6th, 2020
 
