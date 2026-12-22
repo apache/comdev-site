@@ -18,7 +18,7 @@
     <lastmod>2026-12-07T15:08:35-05:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/index.html</loc>
-    <lastmod>2026-12-22T14:48:23-04:00</lastmod>
+    <lastmod>2026-12-22T14:59:22-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/blog/2026_11_birthdays.html</loc>
     <lastmod>2026-11-13T12:53:04-05:00</lastmod>
@@ -241,6 +241,9 @@
   </url><url>
     <loc>https://community.apache.org/workinggroups/ambassadors/members.html</loc>
     <lastmod>2026-11-27T10:22:39-04:00</lastmod>
+  </url><url>
+    <loc>https://community.apache.org/workinggroups/roundtables/members.html</loc>
+    <lastmod>2026-12-22T15:01:25-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/workinggroups/website/members.html</loc>
     <lastmod>2026-11-27T10:17:20-04:00</lastmod>
@@ -929,6 +932,12 @@
     <loc>https://community.apache.org/alc/roles-and-responsibilities-in-managing-alc-initiative.html</loc>
     <lastmod>2026-11-12T14:23:14+00:00</lastmod>
   </url><url>
+    <loc>https://community.apache.org/workinggroups/roundtables/</loc>
+    <lastmod>2026-12-22T14:59:22-04:00</lastmod>
+  </url><url>
+    <loc>https://community.apache.org/tags/roundtables.html</loc>
+    <lastmod>2026-12-22T14:59:22-04:00</lastmod>
+  </url><url>
     <loc>https://community.apache.org/alc/chapters/indore/events/session-on-open-source-and-internships-opportunities.html</loc>
     <lastmod>2026-11-12T14:23:14+00:00</lastmod>
   </url><url>
@@ -1017,7 +1026,7 @@
     <lastmod>2026-11-17T10:36:39-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/wg.html</loc>
-    <lastmod>2026-12-22T14:48:23-04:00</lastmod>
+    <lastmod>2026-12-22T14:59:22-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/newcomers/why.html</loc>
     <lastmod>2026-11-08T16:37:01-04:00</lastmod>
@@ -1032,7 +1041,7 @@
     <lastmod>2026-12-22T14:48:23-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/workinggroups.html</loc>
-    <lastmod>2026-12-22T14:48:23-04:00</lastmod>
+    <lastmod>2026-12-22T14:59:22-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/alc/chapters/indore/events/workshop-apache-kafka.html</loc>
     <lastmod>2026-11-12T14:23:14+00:00</lastmod>
