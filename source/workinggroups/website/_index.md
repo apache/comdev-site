@@ -31,7 +31,7 @@ to work on. Then add yourself to the list of [members](members.html) of this wor
 
 ## What we're working on
 
-- Review existing web pages for visible titles and updates to contents and layout
+- Review existing web pages for ~~visible titles and~~ updates to contents and layout
 - Review the other ComDev ropos, and `apache.org/dev`, for material that should move to this site
 - Review the website to see whether the [personas](personas.html) can find what they need when visiting the site
 - Review menu options and navigation
