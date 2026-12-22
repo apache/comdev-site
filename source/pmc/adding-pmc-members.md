@@ -86,9 +86,7 @@ disillusioned.
 
 Let the Vote thread run for one week.
 
-A positive result is achieved when there are at least 3 +1 votes and no vetoes,
-as per the [ASF voting process
-document](https://apache.org/foundation/voting).
+As a procedural issue, a PMC member vote follows simple majority (more binding +1 votes than -1 votes) unless the PMC has documented a different rule, as per the [ASF voting process document](https://www.apache.org/foundation/voting.html). Vetoes apply only to code modifications: a -1 vote here is a vote against rather than a veto, though the PMC should ensure enough participation to represent community consensus and discuss any concerns raised.
 
 ### Invitation and welcome
 
