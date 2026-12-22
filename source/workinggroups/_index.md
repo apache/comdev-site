@@ -23,11 +23,13 @@ WG's README.
 ## Active working groups
 
 * [ambassadors](/ambassadors/): Supporting a network of project ambassadors to amplify the news about their products and services.
+* [roundtables](/roundtables/): Encouraging and supporting meetings on subjects of interest that cross project boundaries
 * [website](/website/): Maintenance and expansion of the ComDev website.
+
 
 ## Proposed working groups
 
-* [roundtables](/roundtables/): Encouraging and supporting meetings on subjects of interest that cross project boundaries
+
 
 
 
