@@ -121,7 +121,7 @@ Each PMC handles the process for adding members to itself. They all generally fo
 
 1. **Discussion** — A PMC member proposes the candidate on the private@
    mailing list, citing specific contributions and behaviors.
-2. **Vote** — If discussion is positive, a formal [VOTE] thread is opened. It runs for at least 72 hours (some projects use one week) and, as a procedural issue, follows [simple majority](https://www.apache.org/foundation/voting.html) (more binding +1 votes than -1 votes; vetoes apply only to code modifications) unless the PMC has documented a different rule.
+2. **Vote** — If discussion is positive, a formal [VOTE] thread is opened. It runs for at least 72 hours (some projects use one week). It follows the PMC's documented rule if it has one (many projects require at least three binding +1 votes and no -1 votes); otherwise, the [ASF voting process](https://www.apache.org/foundation/voting.html) default for procedural votes applies (simple majority: more binding +1 votes than -1 votes, where a -1 is not a veto), though PMCs generally aim for at least three binding +1 votes and try to resolve any -1.
 3. **Board notification** — Unlike adding a committer, [new PMC members
    require notification to the ASF Board (board@apache.org). The Board
    has 72 hours to raise objections](https://community.apache.org/pmc/adding-pmc-members.html) (rare in practice).

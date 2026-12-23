@@ -86,7 +86,7 @@ disillusioned.
 
 Let the Vote thread run for one week.
 
-As a procedural issue, a PMC member vote follows simple majority (more binding +1 votes than -1 votes) unless the PMC has documented a different rule, as per the [ASF voting process document](https://www.apache.org/foundation/voting.html). Vetoes apply only to code modifications: a -1 vote here is a vote against rather than a veto, though the PMC should ensure enough participation to represent community consensus and discuss any concerns raised.
+Follow your PMC's documented rule for electing people, if it has one. Many projects require at least three binding +1 votes and no -1 votes. If there is no documented rule, the [ASF voting process](https://www.apache.org/foundation/voting.html) default for procedural votes (simple majority) applies: more binding +1 votes than -1 votes, and a -1 is not a veto (vetoes apply only to code modifications). Even then, aim for at least three binding +1 votes, and try to resolve any -1 before inviting the person.
 
 ### Invitation and welcome
 
