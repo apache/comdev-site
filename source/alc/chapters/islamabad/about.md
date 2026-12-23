@@ -33,16 +33,16 @@ Links to team event sub-pages here
 | Photo / Avatar | Name | Contact |
 | --- | --- | --- |
 | | Your Name | your email address. |
-|                |           |                     |
-|                |           |                     |
-|                |           |                     |
-|                |           |                     |
+| | | |
+| | | |
+| | | |
+| | | |
 
 ## Mentors
 
 | Photo / Avatar | Name | Contact |
 | --- | --- | --- |
-|                |      |         |
+| | | |
 
 ## Subpages
 

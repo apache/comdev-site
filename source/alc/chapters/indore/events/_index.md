@@ -20,7 +20,7 @@ To add a new event, create a child page for the event with appropriate subject l
 
 ## Past
 
-<table>
+<table class="table table-bordered table-sm">
 <thead>
 <tr>
 <th></th>

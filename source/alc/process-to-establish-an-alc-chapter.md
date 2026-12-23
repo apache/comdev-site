@@ -9,7 +9,7 @@ wiki_last_modified: 2025-05-31
 1\. A volunteer will request to establish an ALC Chapter by sending a message to <dev@community.apache.org> with "\[ALC\] Request to establish ALC in \<name-of-your-town-or-city\>" in the subject line.  
 Before sending the request, the volunteer needs to make sure the following points are addressed
 
-1.1 There will be a single ALC chapter per town/city, so before sending the request please check the [ALC Chapters](/alc/chapters/about.html) to see if there’s an existing chapter in your location.
+1.1 There will be a single ALC chapter per town/city, so before sending the request please check the [ALC Chapters](/alc/chapters/) to see if there’s an existing chapter in your location.
 
 1.2 It is mandatory to have at least **1 ASF** member plus **2 PMC** members in the ALC Chapter team. The volunteer needs to make sure the proposed ALC chapter team meets this criterion.
 
@@ -142,7 +142,7 @@ www.apache.org
 
 5.1 Create the following "**placeholder"** pages for the ALC Chapter in [Apache Local Community - ALC](/alc/about.html) space.
 
-5.1.1 Create a child page of [ALC Chapters](/alc/chapters/about.html) with the title as "ALC \<name-of-alc\>". e.g. [ALC Indore](/alc/chapters/indore/about.html)  
+5.1.1 Create a child page of [ALC Chapters](/alc/chapters/) with the title as "ALC \<name-of-alc\>". e.g. [ALC Indore](/alc/chapters/indore/about.html)  
 This page will contain details about ALC Chapters and its members.
 
 5.1.2 Create three child pages under the recently created "ALC \<name-of-alc\>" page (i.e. in the page created at 4.1.2).  

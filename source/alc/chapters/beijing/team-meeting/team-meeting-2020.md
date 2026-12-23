@@ -92,7 +92,7 @@ Join Zoom Meeting
 
 <https://zoom.com.cn/j/62718808758?pwd=YytpamRKU0pyUFcyZU5lSnN2VWxDUT09>
 
-Meeting ID: 627 1880 8758  
+Meeting ID: 627 1880 8758\
 Passcode: 857845
 
 Host： Sheng Wu
@@ -119,10 +119,10 @@ Minutes:
 
 Time: 10:00 PM Beijing Time
 
-Join Zoom Meeting  
+Join Zoom Meeting\
 <https://zoom.com.cn/j/67304281038?pwd=ZHZUam5CZFBsTjNRUGRscGtqd1FtQT09>
 
-Meeting ID: 673 0428 1038  
+Meeting ID: 673 0428 1038\
 Passcode: 184608
 
 Host： Ning(Willem) Jiang
@@ -177,13 +177,13 @@ Minutes：
 
 0、 ApacheCon@Home
 
-a. waiting for YouTube record ,and select some meaning topic
+a\. waiting for YouTube record ,and select some meaning topic
 
-b. create GitHub issue , alc beijing member need recommend and vote.
+b\. create GitHub issue , alc beijing member need recommend and vote.
 
-c. ShengWu suggested speaker write a article base his/her slide. the editor help.
+c\. ShengWu suggested speaker write a article base his/her slide. the editor help.
 
-d. JianshengLi will contact speaker for help write article.
+d\. JianshengLi will contact speaker for help write article.
 
 1、ALC Beijing meetup
 
@@ -205,10 +205,10 @@ b、Ted suggest members promote COSCon'20 & Apache Roadshow - China
 
 c、 Jiansheng Li will collect topics of submitted , and write some articles.
 
-4、 translate mission  
+4、 translate mission\
 a. we need more volunteers : <https://github.com/alc-beijing/translation/issues>
 
-b. write an article , spread with other apache communities. (Jiansheng Li)
+b\. write an article , spread with other apache communities. (Jiansheng Li)
 
 ## September 24, 2020
 
@@ -267,64 +267,49 @@ Agenda:
 
 Minutes：
 
-ApacheCon@home stats update.
+1.  ApacheCon@home stats update.
+    - 需要页面英翻中： 推荐 bing、有道词典
+      - 姜宁：开issue，讲师自己翻译自己的内容，拉群方便交流。
 
-需要页面英翻中： 推荐 bing、有道词典
+    <!-- -->
 
-  - 姜宁：开issue，讲师自己翻译自己的内容，拉群方便交流。
+    - 张亮 实习生 负责翻译
 
-<!-- end list -->
+    <!-- -->
 
-  - 张亮 实习生 负责翻译
+    - 中文 Track 信息 <https://apachecon.com/acah2020/tracks/mandarin.html>
+    - 参会指南 <https://apachecon.com/acah2020/guide.html>
+2.  COSCon'20 Apache Roadshow-China update.
+    - 希望 ALC Beijing 踊跃报名
+    - 接下来会有 社区合作召集
 
-<!-- end list -->
+    <!-- -->
 
-  - 中文 Track 信息 <https://apachecon.com/acah2020/tracks/mandarin.html>
-  - 参会指南 <https://apachecon.com/acah2020/guide.html>
+    - 讲师征集令 <https://www.wenjuan.com/s/e2EJniQ/?share_device=m>
+    - CSDN 分会场 媒体渠道合作推广
+    - 分会场线下场地准备情况
+    - 加入组委会：李健盛 王殿进
+3.  ApacheCon@home China track and Apache Roadshow China 二弹齐发，宣传文稿征集.
+    - 整体文章： 9个议题穿插 （待定）
+    - 李健盛：**New Apache Members from China, responsibilities and obligations**
+    - 把所有中文 track 一起重点宣传:
+      - <https://apachecon.com/acah2020/tracks/mandarin.html>
+      - skywalking(吴晟)?
+      - pulsar/bookkeeper（殿进）：<https://apachecon.com/acah2020/tracks/pulsar.html>
+      - 吴晟可以帮忙缺是否还有其他中文track？
+    - 其他宣传方式：
+      - 小视频： 姜宁吴晟沟通组委会；李健盛 殿进 sf。
+      - 引流 微信群（ALC Beijing 粉丝），文章也会注意。
+    - 鼓励国内各个 apache 项目的资源（微信群、公众号）一起帮忙推动。ALC Beijing 公众号 作为 Hub。
+      - Action： 李健盛 王殿进
+      - 姜宁：ALC Beijing Slack，创建 \#channel: alc-beijing-media-operator
+    - Hopin 注册有门槛
+      - 参会指南中包含注册步骤
+      - 微信群 可以支持用户注册
 
-COSCon'20 Apache Roadshow-China update.
+    <!-- -->
 
-  - 希望 ALC Beijing 踊跃报名
-  - 接下来会有 社区合作召集
-
-<!-- end list -->
-
-  - 讲师征集令 <https://www.wenjuan.com/s/e2EJniQ/?share_device=m>
-  - CSDN 分会场 媒体渠道合作推广
-  - 分会场线下场地准备情况
-  - 加入组委会：李健盛 王殿进
-
-ApacheCon@home China track and Apache Roadshow China 二弹齐发，宣传文稿征集.
-
-整体文章： 9个议题穿插 （待定）
-
-李健盛：**New Apache Members from China, responsibilities and obligations**
-
-把所有中文 track 一起重点宣传:
-
-  - <https://apachecon.com/acah2020/tracks/mandarin.html>
-  - skywalking(吴晟)?
-  - pulsar/bookkeeper（殿进）：<https://apachecon.com/acah2020/tracks/pulsar.html>
-  - 吴晟可以帮忙缺是否还有其他中文track？
-
-其他宣传方式：
-
-  - 小视频： 姜宁吴晟沟通组委会；李健盛 殿进 sf。
-  - 引流 微信群（ALC Beijing 粉丝），文章也会注意。
-
-鼓励国内各个 apache 项目的资源（微信群、公众号）一起帮忙推动。ALC Beijing 公众号 作为 Hub。
-
-  - Action： 李健盛 王殿进
-  - 姜宁：ALC Beijing Slack，创建 \#channel: alc-beijing-media-operator
-
-Hopin 注册有门槛
-
-  - 参会指南中包含注册步骤
-  - 微信群 可以支持用户注册
-
-<!-- end list -->
-
-  - ApacheCon@home
+    - ApacheCon@home
 
 ## August 27, 2020
 
@@ -345,42 +330,42 @@ Agenda:
 
 Note : Next week host Jia Zai
 
-1.  ApacheCon宣传  
-    \* segmentfualt会帮忙宣传，下次会议邀请加入 @姜宁 @建胜  
-    \* 有一个负责运营的同学帮忙宣传；@Zhai Jia  
-    \* 中文议题整理，放出去让大家知道，可以提前在线注册Apache在线系统，暂时没有转播系统。  
-    \* ApacheCon国内用户，人数，时间，网速  
-    \* 跟ApacheCon交流，直播、录像是否允许；如果允许直播效果如何；hopin同步转播B站，是否允许；（只转中文）  
+1.  ApacheCon宣传\
+    \* segmentfualt会帮忙宣传，下次会议邀请加入 @姜宁 @建胜\
+    \* 有一个负责运营的同学帮忙宣传；@Zhai Jia\
+    \* 中文议题整理，放出去让大家知道，可以提前在线注册Apache在线系统，暂时没有转播系统。\
+    \* ApacheCon国内用户，人数，时间，网速\
+    \* 跟ApacheCon交流，直播、录像是否允许；如果允许直播效果如何；hopin同步转播B站，是否允许；（只转中文）\
     \* 可以在线直接注册免费票，连过去直接看，直接推广原链接；
 
-2\. Open Source Manual项目的进度同步  
-<https://willemjiang.github.io/open-source-manual/OpenSourceManual.html>  
+2\. Open Source Manual项目的进度同步\
+<https://willemjiang.github.io/open-source-manual/OpenSourceManual.html>\
 \* Repo地址 [https://github.com/WillemJiang/open-source-manua](https://github.com/WillemJiang/open-source-manual)
 
-\* 是否项目迁移至 ALC Beijing  
+\* 是否项目迁移至 ALC Beijing\
 \* 建议 单独建一个Org 承载 @吴晟 晟哥
 
 3\. ALC Beijing 第一次线下Meetup反馈
 
-1\. 提前到现场准备  
-2\. 签到环节  
-3\. 话筒准备  
-4\. 现场声音小  
-5\. 主题穿插在技术主题里应该比单纯讲文化好一些 @张亮  
-6\. 第二期 怎么讲 @吴晟，第一期群 问卷调查  
-7\. Meetup活动频率  
-\* 9月份宣传 ApacheCon @建盛  
-\* 每个月一个策划人，排班表 @建盛  
-8\. ALC 跟 开源社1024活动  
-9\. 视频剪辑放上传B站
+1\. 提前到现场准备\
+2. 签到环节\
+3. 话筒准备\
+4. 现场声音小\
+5. 主题穿插在技术主题里应该比单纯讲文化好一些 @张亮\
+6. 第二期 怎么讲 @吴晟，第一期群 问卷调查\
+7. Meetup活动频率\
+\* 9月份宣传 ApacheCon @建盛\
+\* 每个月一个策划人，排班表 @建盛\
+8. ALC 跟 开源社1024活动\
+9. 视频剪辑放上传B站
 
 4\. COSCon'20 Apache Roadshow China update
 
 <https://shimo.im/docs/hqHrwX9DcRrvphdW>
 
-\* 时间：9月26日讲师投稿，10月上旬  
-\* 开源社 Apache Roadshow - China 2020  
-\* 问卷网，讲师征集令  
+\* 时间：9月26日讲师投稿，10月上旬\
+\* 开源社 Apache Roadshow - China 2020\
+\* 问卷网，讲师征集令\
 \* 国外讲师，暂时无详细计划，以国内为主；建议请国外讲师准备视频
 
 ## August 13, 2020
@@ -389,7 +374,7 @@ Time: 10:00 PM Beijing Time
 
 Connection Detail: <https://cernet.zoom.com.cn/j/63828297856?pwd=ZktnVUtWWVdWcFhXNXJGdk9VdmR1dz09>
 
-Room ID：638 2829 7856  
+Room ID：638 2829 7856\
 Passwd：alcbj
 
 (40 minutes limited)
@@ -402,7 +387,7 @@ Agenda:
 
 1.  8.16 meetup status: zoom b 站, we use Zoom video to send the live video to Bilibili。
     1.  提前约时间(**时间待定:** )模拟调试设备
-    2.  海报调整(typo, qr\_code) Done
+    2.  海报调整(typo, qr_code) Done
 2.  We got a new episode 0 of ALC Beijing Podcast posted.
 
 Note : Next week host YouqingHan
@@ -413,7 +398,7 @@ Time: 10:00 PM Beijing Time
 
 Connection Detail: <https://cernet.zoom.com.cn/j/63828297856?pwd=ZktnVUtWWVdWcFhXNXJGdk9VdmR1dz09>
 
-Room ID：638 2829 7856  
+Room ID：638 2829 7856\
 Passwd：alcbj
 
 (no time-limited)
@@ -452,7 +437,7 @@ Agenda：
 
 （ASF 2020 新晋成员谈责任、付出和意义。可以当作圆桌问题或是下一次 Meetup 圆桌的主题）
 
-。Q\&A：10 min.
+。Q&A：10 min.
 
 演讲/Speaker:
 
@@ -502,7 +487,7 @@ Time: 10:00 PM Beijing Time
 
 Connection Detail: <https://cernet.zoom.com.cn/j/63828297856?pwd=ZktnVUtWWVdWcFhXNXJGdk9VdmR1dz09>
 
-Room ID：638 2829 7856  
+Room ID：638 2829 7856\
 Passwd：alcbj
 
 (no time limited)
@@ -519,7 +504,7 @@ Time: 10:00 PM Beijing Time
 
 Connection Detail: <https://cernet.zoom.com.cn/j/63828297856?pwd=ZktnVUtWWVdWcFhXNXJGdk9VdmR1dz09>
 
-Room ID：638 2829 7856  
+Room ID：638 2829 7856\
 Passwd：alcbj
 
 (no time limited)
@@ -556,7 +541,7 @@ Time: 10:00 PM Beijing Time
 
 Connection Detail: <https://cernet.zoom.com.cn/j/63828297856?pwd=ZktnVUtWWVdWcFhXNXJGdk9VdmR1dz09>
 
-Room ID：638 2829 7856  
+Room ID：638 2829 7856\
 Passwd：alcbj
 
 (no time limited)
@@ -589,7 +574,7 @@ Time: 10:00 PM Beijing Time
 
 Connection Detail: <https://cernet.zoom.com.cn/j/63828297856?pwd=ZktnVUtWWVdWcFhXNXJGdk9VdmR1dz09>
 
-Room ID：638 2829 7856  
+Room ID：638 2829 7856\
 Passwd：alcbj
 
 (no time limited)
@@ -610,7 +595,7 @@ Note：
 
 2\. Event, 促进国内企业更规范地使用Apache 开源项目。（[http://beyondcent.com](http://beyondcent.com/) used Apache Skywalking but not mentioned about Apache Skywalking and Apache License 2.0. The company fixed the issue quickly after the Skywalking committee notified the company.).
 
-2.1 Write an article to help Chinese companies know how to use Open Source Software correctly.  
+2.1 Write an article to help Chinese companies know how to use Open Source Software correctly.\
 是否以此写文普及使用开源软件的注意事项等内容。（是否有第三方媒体愿意写 ，LiJiansheng）
 
 2.2 Jiansheng 开源之道‘s blog will invite some lawyers and discuss the above issue.
@@ -639,7 +624,7 @@ Time: 10:00 PM Beijing Time
 
 Connection Detail: <https://cernet.zoom.com.cn/j/63828297856?pwd=ZktnVUtWWVdWcFhXNXJGdk9VdmR1dz09>
 
-Room ID：638 2829 7856  
+Room ID：638 2829 7856\
 Passwd：alcbj
 
 (no time limited)
@@ -656,20 +641,20 @@ Agenda：
 
 Note：
 
-1.ALC Beijing Initial Member Introduction Video.  
-There will be a demo about the content of the introduction video,The recording duration is about one minute.  
-Every ALC Beijing member need prepare the introduction video,need provide the recorded video in two weeks.  
+1.ALC Beijing Initial Member Introduction Video.\
+There will be a demo about the content of the introduction video,The recording duration is about one minute.\
+Every ALC Beijing member need prepare the introduction video,need provide the recorded video in two weeks.\
 Let's pay attention to the issue <https://github.com/alc-beijing/alc-site/issues/56>
 
-2.ALC Beijing online event discussion.  
-Send an invitation to the Apache communities to record their project introduction video first.  
-After receiving feedback, we can schedule each community introduction  
+2.ALC Beijing online event discussion.\
+Send an invitation to the Apache communities to record their project introduction video first.\
+After receiving feedback, we can schedule each community introduction\
 The project introduction video recorded by the community can be uploaded to the bilibili and tencent video.
 
 Let's keep running brainstorm here <https://shimo.im/docs/6Jv8XJKXTcPXVjjC/>.
 
-3.Open Source Manual eBook discussion.  
-The outline still needs to be adjusted,We can disussion about the table of content here <https://github.com/WillemJiang/open-source-manual/issues/1>  
+3.Open Source Manual eBook discussion.\
+The outline still needs to be adjusted,We can disussion about the table of content here <https://github.com/WillemJiang/open-source-manual/issues/1>\
 Need to reconsider the final purpose of the ebook,consider the ebook for publication or as a tool manual.
 
 ## May 21, 2020
@@ -678,7 +663,7 @@ Time: 10:00 PM Beijing Time
 
 Connection Detail: <https://cernet.zoom.com.cn/j/63828297856?pwd=ZktnVUtWWVdWcFhXNXJGdk9VdmR1dz09>
 
-Room ID：638 2829 7856  
+Room ID：638 2829 7856\
 Passwd：alcbj
 
 (no time limited)
@@ -717,7 +702,7 @@ Time: 10:00 PM Beijing Time
 
 Connection Detail: <https://cernet.zoom.com.cn/j/63828297856?pwd=ZktnVUtWWVdWcFhXNXJGdk9VdmR1dz09>
 
-Room ID：638 2829 7856  
+Room ID：638 2829 7856\
 Passwd：alcbj
 
 Zoom account login required
@@ -741,7 +726,7 @@ Note:
 2.  Two students have applied to be the volunteers as the ALC Beijing WeChat account editor. We don't have enough tasks for now.
 3.  Summer2020 is good chance to invite more people taking part in the ALC Beijing and understanding the Apache culture.
 4.  China internal account requires personal phone number or a China entity. We are not willing to open personal information. Willem Jiang is going to pay the first month by himself. We could find out the sponsor solution in this month.
-5.  Should begin the SharidngSphere podcast preparation. Start with sending the invitation mail to the dev mail list. There are some links about the Chaoss Podcast: [https://docs.google.com/document/d/1qxmC1k8SayChurIq2r91CR3r\_KAThTwaNEMjA6DLGhE/edit\#](https://docs.google.com/document/d/1qxmC1k8SayChurIq2r91CR3r_KAThTwaNEMjA6DLGhE/edit)
+5.  Should begin the SharidngSphere podcast preparation. Start with sending the invitation mail to the dev mail list. There are some links about the Chaoss Podcast: [https://docs.google.com/document/d/1qxmC1k8SayChurIq2r91CR3r_KAThTwaNEMjA6DLGhE/edit#](https://docs.google.com/document/d/1qxmC1k8SayChurIq2r91CR3r_KAThTwaNEMjA6DLGhE/edit)
 6.  Setup issue, github project to track the podcast process and posted links.
 7.  SkyWalking podcast link, <https://www.bilibili.com/audio/au1533358?type=3>
 8.  QA event is a good start option.
@@ -908,7 +893,8 @@ We may need to create a wiki page for tracking the status of LOGO design.
 
 Time: 9:30 PM Beijing Time
 
-Connection Detail ： <https://zoom.com.cn/j/848357269>New meeting link - <https://zoom.com.cn/j/874736387?pwd=ZWlCbzlrVEdLZjZRS1BNQ29XKzJoQT09>
+Connection Detail ： [https://zoom.com.cn/j/848357269\
+](https://zoom.com.cn/j/848357269)New meeting link - <https://zoom.com.cn/j/874736387?pwd=ZWlCbzlrVEdLZjZRS1BNQ29XKzJoQT09>
 
 Attendees: Willem Jiang (姜宁）, Sheng Wu（吴晟）, Swapnil M Mane, LiJiansheng (适兕），
 
@@ -916,26 +902,18 @@ Jincheng Sun (孙金城)，Juan Pan（潘娟）, Xiangdong Huang （黄向东）
 
 Agenda：
 
-Introduce yourself to the team
-
-Discuss how to introduce a new member to the ALC Chapter
-
-1.  Prepare the draft based on the discussion and share it with ComDev (dev@[community.apache.org](http://community.apache.org/)) for review.
-
-Plan about the coming up meetup
-
-Write some Chinese Articles to introduce ASF and Apache Way.
-
-Potential cooperation opportunities between the projects, especially incubating projects
+1.  Introduce yourself to the team
+2.  Discuss how to introduce a new member to the ALC Chapter
+    1.  Prepare the draft based on the discussion and share it with ComDev (dev@[community.apache.org](http://community.apache.org/)) for review.
+3.  Plan about the coming up meetup
+4.  Write some Chinese Articles to introduce ASF and Apache Way.
+5.  Potential cooperation opportunities between the projects, especially incubating projects
 
 Notes:
 
-Nominate the member (private mail discussion first)， Swapnil is planning to write some proposal about it this weekend and will share it with ComDev.
-
-Coming up events: Online meetup, Podcast, Webinar, Blogs （We need to prepare the announcement of ALC Beijing, writing a blog post for it)
-
-Online meetup problems:
-
-1.  Which platform can support that?
-2.  What content that we want to share with audiences?
-3.  Here are the topics for the events [ALC Resources](/alc/alc-resources/)
+1.  Nominate the member (private mail discussion first)， Swapnil is planning to write some proposal about it this weekend and will share it with ComDev.
+2.  Coming up events: Online meetup, Podcast, Webinar, Blogs （We need to prepare the announcement of ALC Beijing, writing a blog post for it)
+3.  Online meetup problems:
+    1.  Which platform can support that?
+    2.  What content that we want to share with audiences?
+    3.  Here are the topics for the events [ALC Resources](/alc/alc-resources/)

@@ -36,21 +36,21 @@ Slack (for quick chat) - Please create a Slack account using [this invite link](
 | Photo / Avatar | Name | Contact |
 | --- | --- | --- |
 | | **(Chapter Lead)** | |
-|                |                    |         |
-|                |                    |         |
-|                |                    |         |
-|                |                    |         |
-|                |                    |         |
-|                |                    |         |
-|                |                    |         |
-|                |                    |         |
-|                |                    |         |
-|                |                    |         |
-|                |                    |         |
-|                |                    |         |
-|                |                    |         |
-|                |                    |         |
-|                |                    |         |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
 
 \<ALC Vertical Logo e.g. below\>
 

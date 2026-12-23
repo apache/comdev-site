@@ -16,7 +16,7 @@ Approximate audience reach - **\~70**
 
 ### Events organized in March - June period
 
-<table>
+<table class="table table-bordered table-sm">
 <thead>
 <tr>
 <th></th>
@@ -44,7 +44,6 @@ Approximate audience reach - **\~70**
 <td>ALC Warsaw Meetup #2</td>
 <td>2.06.20</td>
 <td>During the second event, we had two interesting talks:<br />
-
 <ol>
 <li>"<strong>Apache Software Foundation values</strong>" (Jarek Potiuk, Apache Airflow PMC, Principal Software Engineer at Polidea)</li>
 <li>“Recruiting to the Open Source projects – What to remember about?” (Justyna Grzywaczyk, People &amp; Culture lead at Polidea)</li>

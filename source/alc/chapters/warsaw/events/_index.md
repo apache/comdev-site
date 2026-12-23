@@ -14,12 +14,12 @@ wiki_last_modified: 2020-06-15
 ## Upcoming
 
 | | Event | Date | Summary | Detail Link |
-|  | --- | --- | --- | --- |
-|  |       |      |         |             |
+| --- | --- | --- | --- | --- |
+| | | | | |
 
 ## Past
 
-<table>
+<table class="table table-bordered table-sm">
 <thead>
 <tr>
 <th></th>
@@ -48,7 +48,6 @@ wiki_last_modified: 2020-06-15
 <td>ALC Warsaw Meetup #2</td>
 <td>2.06.20</td>
 <td>This is the second meetup of ALC Warsaw. This time we are going to hear about:<br />
-
 <ol>
 <li>"<strong>Apache Software Foundation values</strong>" (Jarek Potiuk, Apache Airflow PMC, Principal Software Engineer at Polidea)</li>
 <li>“Recruiting to the Open Source projects – What to remember about?” (Justyna Grzywaczyk, People &amp; Culture lead at Polidea)</li>

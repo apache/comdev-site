@@ -68,8 +68,9 @@
   {{/* Chapters are headless pages (render: never) with one data file each,
        so enumerate the chapters section's LOCAL .Pages — .Site.RegularPages
        excludes headless pages. Link each marker to the chapter's own page
-       only when one is actually rendered; otherwise to its wiki/proposal
-       link, so no popup links to a 404 headless URL. */}}
+       only when one is actually rendered; otherwise to the chapter's page
+       on this site (`links.page`), falling back to its wiki/proposal link,
+       so no popup links to a 404 headless URL. */}}
   {{/* Staleness: a chapter with no activity for over a year is marked
        DORMANT — kept on the map but shown in a distinct color (so someone
        might revive it) rather than hidden. "activity" is the
@@ -82,9 +83,9 @@
     {{- with .Params.build }}{{ if eq (.render | default "never") "always" }}{{ $rendered = true }}{{ end }}{{- end }}
     {{- $dormant := false }}
     {{- with .Params.last_activity }}{{ if (time .).Before $dormantBefore }}{{ $dormant = true }}{{ end }}{{- end }}
-    {{- $wiki := "" }}
-    {{- with .Params.links }}{{ $wiki = or (index . "wiki") (index . "proposal") (index . "website") }}{{- end }}
-    {{- $url := cond $rendered .RelPermalink ($wiki | default "") }}
+    {{- $link := "" }}
+    {{- with .Params.links }}{{ $link = or (index . "page") (index . "wiki") (index . "proposal") (index . "website") }}{{- end }}
+    {{- $url := cond $rendered .RelPermalink ($link | default "") }}
     {{- $chapters = $chapters | append (dict
           "name"    .Title
           "city"    (.Params.city | default .Title)

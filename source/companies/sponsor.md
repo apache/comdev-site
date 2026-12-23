@@ -46,7 +46,7 @@ recruitment](/companies/benefits.html#recruiting-and-talent-development), as
 you're meeting the most engaged contributors in person.
 
 See also the [Apache Local
-Communities](https://cwiki.apache.org/confluence/display/COMDEV/Apache+Local+Community+-+ALC)
+Communities](/alc/)
 for local and regional groups where you can engage with other ASF
 enthusiasts.
 

@@ -21,7 +21,7 @@ wiki_last_modified: 2021-02-26
 
 ## Past
 
-<table>
+<table class="table table-bordered table-sm">
 <thead>
 <tr>
 <th></th>

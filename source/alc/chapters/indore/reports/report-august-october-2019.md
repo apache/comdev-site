@@ -16,7 +16,7 @@ Approximate audience reach - **\~200**
 
 ### Events organized in August to October period
 
-<table>
+<table class="table table-bordered table-sm">
 <thead>
 <tr>
 <th></th>

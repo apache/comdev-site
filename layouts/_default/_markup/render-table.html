@@ -1,0 +1,50 @@
+{{- /* Markdown table render hook (Hugo >= 0.134).
+
+     Bootstrap only styles tables that carry its "table" class, so
+     Markdown tables otherwise render with no borders or padding. On the
+     ALC pages (mostly migrated from the cwiki, where member/mentor lists
+     and event schedules are tables) add Bootstrap's bordered table
+     classes; everywhere else output the table exactly as Hugo's default
+     renderer would. */ -}}
+{{- $attrs := .Attributes }}
+{{- if hasPrefix .Page.RelPermalink "/alc/" }}
+  {{- $class := trim (printf "table table-bordered table-sm %s" (index $attrs "class" | default "")) " " }}
+  {{- $attrs = merge $attrs (dict "class" $class) }}
+{{- end -}}
+<table
+  {{- range $k, $v := $attrs }}
+    {{- if $v }}
+      {{- printf " %s=%q" $k (string $v) | safeHTMLAttr }}
+    {{- end }}
+  {{- end }}>
+  <thead>
+    {{- range .THead }}
+      <tr>
+        {{- range . }}
+          <th
+            {{- with .Alignment }}
+              {{- printf " style=%q" (printf "text-align: %s" .) | safeHTMLAttr }}
+            {{- end -}}
+          >
+            {{- .Text -}}
+          </th>
+        {{- end }}
+      </tr>
+    {{- end }}
+  </thead>
+  <tbody>
+    {{- range .TBody }}
+      <tr>
+        {{- range . }}
+          <td
+            {{- with .Alignment }}
+              {{- printf " style=%q" (printf "text-align: %s" .) | safeHTMLAttr }}
+            {{- end -}}
+          >
+            {{- .Text -}}
+          </td>
+        {{- end }}
+      </tr>
+    {{- end }}
+  </tbody>
+</table>

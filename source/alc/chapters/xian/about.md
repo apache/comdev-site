@@ -29,7 +29,7 @@ Slack (for quick chat) - Please create a Slack account using [this invite link](
 
 ## Team meeting information
 
-  - [ALC Xi'an Team meeting](https://cwiki.apache.org/confluence/display/COMDEV/ALC+Bangalore+Team+meeting)
+  - [ALC Xi'an Team meeting](/alc/chapters/xian/team-meetings.html)
 
 ## Members
 

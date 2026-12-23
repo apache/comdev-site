@@ -8,7 +8,7 @@ wiki_source: https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=16
 wiki_last_modified: 2020-11-05
 ---
 
-<table>
+<table class="table table-bordered table-sm">
 <thead>
 <tr>
 <th>S.no</th>
