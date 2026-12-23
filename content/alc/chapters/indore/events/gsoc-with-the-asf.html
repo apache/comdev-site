@@ -16,7 +16,7 @@ We aspire to bring in more contributions to the Apache projects by developing in
 	<meta property="og:locale" content="en">
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="alc">
-		<meta property="article:modified_time" content="2026-11-12T14:23:14+00:00">
+		<meta property="article:modified_time" content="2026-12-23T17:23:40+01:00">
 		<meta property="og:image" content="https://community.apache.org/images/project-logos.webp">
 
 
@@ -223,7 +223,7 @@ Indore, Madhya Pradesh<br>
 <p><strong>Time :</strong> 10:30 AM IST to 12:30 PM IST</p>
 <p><a href="/alc/attachments/chapters/indore/events/gsoc-with-the-asf/Gsoc-with-ASF.pdf">Gsoc-with-ASF.pdf</a></p>
 <p>GSoC 2023 Idea List <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=247827549">GSoC</a></p>
-<table style="width:100%;">
+<table class="table table-bordered table-sm" style="width:100%;">
 <tbody>
 <tr>
 <td>Key</td>
@@ -1847,305 +1847,305 @@ Respone
   "code": 600,
   "message": "未登录"
 }
-<h3 id="en-request-example">en request example <a class="headerlink" title="Permalink" href="#en-request-example">&para;</a></h3>
-<p>POST http://localhost:9095/plugin
+### en request example
+POST http://localhost:9095/plugin
 Content-Type: application/json
 Location: en
 X-Access-Token: xxx
 {
-&ldquo;name&rdquo;: &ldquo;test-create-plugin&rdquo;,
-&ldquo;role&rdquo;: &ldquo;test-create-plugin&rdquo;,
-&ldquo;enabled&rdquo;: true,
-&ldquo;sort&rdquo;: 100
+  "name": "test-create-plugin",
+  "role": "test-create-plugin",
+  "enabled": true,
+  "sort": 100
 }
 Respone
 {
-&ldquo;code&rdquo;: 600,
-&ldquo;message&rdquo;: &ldquo;token is error&rdquo;
-}</p>
-<pre tabindex="0"><code>&lt;h3 id=&#34;task-list-2&#34;&gt;Task List&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;The task discussed with the tutor how to achieve the internationalization of shenyu-admin background&lt;/li&gt;
-&lt;li&gt;Some prompt message translation&lt;/li&gt;
-&lt;li&gt;Get through the internationalization of front-end, obtain the client region information through http protocol, support the language of the corresponding region.&lt;/li&gt;
-&lt;li&gt;Leave the extension of other multi-language internationalization support interface, so as to facilitate the localization transformation of subsequent users.&lt;/li&gt;
-&lt;/ul&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/GSOC-32&#34;&gt;GSOC-32&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/GSOC-32&#34;&gt;Apache EventMesh: Support source/sink connectors on EventMesh&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;strong&gt;Apache EventMesh (incubating)&lt;/strong&gt;&lt;br&gt;Apache EventMesh is a fully serverless platform used to build distributed event-driven applications.&lt;br&gt;Website: &lt;a href=&#34;https://eventmesh.apache.org/&#34;&gt;https://eventmesh.apache.org&lt;/a&gt;&lt;br&gt;GitHub: &lt;a href=&#34;https://github.com/apache/incubator-eventmesh&#34;&gt;https://github.com/apache/incubator-eventmesh&lt;/a&gt;&lt;br&gt;Upstream Issue: &lt;a href=&#34;https://github.com/apache/incubator-eventmesh/issues/3492&#34;&gt;https://github.com/apache/incubator-eventmesh/issues/3492&lt;/a&gt;&lt;br&gt;&lt;strong&gt;Background&lt;/strong&gt;&lt;br&gt;Through eventmesh&#39;s source/sink connector, we can connect data to heterogeneous data storage, we hope that the community can provide source/sink connector capabilities, such as connecting rocketmq data to different rocketmq clusters or kafka clusters&lt;br&gt;&lt;strong&gt;Task&lt;/strong&gt;&lt;br&gt;1. Discuss with the mentors what you need to do&lt;br&gt;2. Learn the details of the Apache EventMesh project&lt;br&gt;3. Implement one of the source/sink connector based on the above background&lt;br&gt;&lt;strong&gt;Recommended Skills&lt;/strong&gt;&lt;br&gt;1. Familiar with Java&lt;br&gt;2. Familiar with MQ is better&lt;br&gt;&lt;strong&gt;Mentor&lt;/strong&gt;&lt;br&gt;Eason Chen, PPMC of Apache EventMesh, &lt;a href=&#34;https://github.com/qqeasonchen&#34;&gt;https://github.com/qqeasonchen&lt;/a&gt;, chenguangsheng@apache.org&lt;br&gt;Mike Xue, PPMC of Apache EventMesh, &lt;a href=&#34;https://github.com/xwm1992&#34;&gt;https://github.com/xwm1992&lt;/a&gt;, mikexue@apache.org&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/GSOC-31&#34;&gt;GSOC-31&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/GSOC-31&#34;&gt;[GSoC] RocketMQ TieredStore Integration with HDFS&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;h3 id=&#34;gsoc-rocketmq-tieredstore-integration-with-hdfs&#34;&gt;[GSoC] RocketMQ TieredStore Integration with HDFS&lt;/h3&gt;
-&lt;p&gt;Github Issue: &lt;a href=&#34;https://github.com/apache/rocketmq/issues/6282&#34;&gt;https://github.com/apache/rocketmq/issues/6282&lt;/a&gt;&lt;/p&gt;
-&lt;h4 id=&#34;apache-rocketmq-and-hdfs&#34;&gt;Apache RocketMQ and HDFS&lt;/h4&gt;
-&lt;ul&gt;
-&lt;li&gt;Apache RocketMQ is a cloud native messaging and streaming platform, making it simple to build event-driven applications.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;Hadoop Distributed File System (HDFS) is a distributed file system designed to store and manage large data sets across multiple servers or clusters. HDFS provides a reliable, scalable, and fault-tolerant platform for storing and accessing data that can be accessed by a variety of applications running on the hadoop cluster.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h4 id=&#34;background-27&#34;&gt;Background&lt;/h4&gt;
-&lt;p&gt;High-speed storage media, such as solid-state drives (SSDs), are typically more expensive than traditional hard disk drives (HDDs). To minimize storage costs, the local data disk size of a rocketmq broker is often limited. HDFS can store large amounts of data at a lower cost, it has better support for storing and retrieving data sequentially rather than randomly. In order to preserve message data over a long period or facilitate message export, the RocketMQ project previously introduced a tiered storage plugin. Now it is necessary to implement a storage plugin to save data on hdfs.&lt;/p&gt;
-&lt;h4 id=&#34;relevant-skills-19&#34;&gt;Relevant Skills&lt;/h4&gt;
-&lt;ul&gt;
-&lt;li&gt;Interest in messging middleware and distributed storage system&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;Java development skills&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;Having a good understanding of rocketmq and hdfs models&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Anyways, the most important relevant skill is motivation and readiness to learn during the project!&lt;/p&gt;
-&lt;h4 id=&#34;tasks-4&#34;&gt;Tasks&lt;/h4&gt;
-&lt;ul&gt;
-&lt;li&gt;understand the basic concepts and principles in distributed systems&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;provide related design documents&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;develop one that uses hdfs as the backend storage plugin to store rocketmq message data&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;write effective unit test code&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;*suggest improvements to the tiered storage interface&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;*what ever comes in your mind further ideas are always welcome&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h4 id=&#34;learning-material-6&#34;&gt;Learning Material&lt;/h4&gt;
-&lt;ul&gt;
-&lt;li&gt;RocketMQ HomePage (&lt;a href=&#34;https://rocketmq.apache.org/&#34;&gt;https://rocketmq.apache.org&lt;/a&gt;) &lt;strong&gt;Github&lt;/strong&gt;: &lt;a href=&#34;https://github.com/apache/rocketmq&#34;&gt;https://github.com/apache/rocketmq&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;RocketMQ Tiered Storage Design (&lt;a href=&#34;https://github.com/apache/rocketmq/wiki/RIP-57-Tiered-storage-for-RocketMQ&#34;&gt;https://github.com/apache/rocketmq/wiki/RIP-57-Tiered-storage-for-RocketMQ&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;HDFS HomePage (&lt;a href=&#34;https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsUserGuide.html&#34;&gt;https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsUserGuide.html&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h4 id=&#34;name-and-contact-information-3&#34;&gt;Name and contact information&lt;/h4&gt;
-&lt;ul&gt;
-&lt;li&gt;Mentor: Zhimin Li, Apache RocketMQ Committer, &lt;a href=&#34;mailto:lizhimin@apache.org&#34;&gt;lizhimin@apache.org&lt;sup&gt;&lt;/sup&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;Mailing List: &lt;a href=&#34;mailto:dev@rocketmq.apache.org&#34;&gt;dev@rocketmq.apache.org&lt;sup&gt;&lt;/sup&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;Website: &lt;a href=&#34;https://rocketmq.apache.org/&#34;&gt;https://rocketmq.apache.org/&lt;/a&gt; and &lt;a href=&#34;https://hadoop.apache.org/&#34;&gt;https://hadoop.apache.org/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/GORA-709&#34;&gt;GORA-709&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/GORA-709&#34;&gt;GSoC/Outreachy Project Idea&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;I would like to propose a project idea suitable for GSoC and Outreachy comprises of following sub tasks.&lt;br&gt;1. Complete rest of unfinished work on Geode module - &lt;a href=&#34;https://issues.apache.org/jira/browse/GORA-698&#34;&gt;https://issues.apache.org/jira/browse/GORA-698&lt;/a&gt;&lt;br&gt;2. Upgrade Hadoop version - &lt;a href=&#34;https://issues.apache.org/jira/browse/GORA-537&#34;&gt;https://issues.apache.org/jira/browse/GORA-537&lt;/a&gt;&lt;br&gt;We could scope out the project adding / removing sub tasks based on the available capacity of the student and project.&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/GORA-708&#34;&gt;GORA-708&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/GORA-708&#34;&gt;GSoC/Outreachy Project Idea&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;I would like to propose a project idea suitable for GSoC and Outreachy comprises of following sub tasks.&lt;br&gt;1. Complete rest of unfinished work on ArangoDB module - &lt;a href=&#34;https://issues.apache.org/jira/browse/GORA-650&#34;&gt;https://issues.apache.org/jira/browse/GORA-650&lt;/a&gt;&lt;br&gt;2. Upgrade HBase driver - &lt;a href=&#34;https://issues.apache.org/jira/browse/GORA-706&#34;&gt;https://issues.apache.org/jira/browse/GORA-706&lt;/a&gt;&lt;br&gt;3. Upgrade Hive driver - &lt;a href=&#34;https://issues.apache.org/jira/browse/GORA-707&#34;&gt;https://issues.apache.org/jira/browse/GORA-707&lt;/a&gt;&lt;br&gt;We could scope out the project adding / removing sub tasks based on the available capacity of the student and project.&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/FINERACT-1586&#34;&gt;FINERACT-1586&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/FINERACT-1586&#34;&gt;Reduce Boilerplate Code by Introducing lombok to Reduce getters/setters and Mapstruct to map REST DTO to Entity Objects&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;p&gt;Lombok could help us to not only reduce a large amount of code, but also to fix a couple of inconsistencies in the code base:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;getters/setters with non-standard characters (e. g. underscores)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;getters/setters with typos&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;The layered architecture of Fineract requires mapping between REST DTO classes and internal entity classes. The current code base contains various strategies to achieve this:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;private functions&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;static functions&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;mapping classes&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;All of these approaches are very manual (and error prone) and difficult to maintain. Mapstruct can help here:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;throw errors at compile time (missing new attributes, type changes etc.)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;one common concept (easier to understand)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;reduce manually maintained code and replace mostly generated code&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Challenges:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;maintain immutability (especially in DTO classes)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;should we fluent builder pattern?&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;backwards compatibility&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;these improvements cannot be introduced as one pull request, but have to be split up at least at the “module” level (clients, loans, accounts etc.). This would result in approximately 30 pull requests; if we split up Lombok and Mapstruct then it would be 30 PRs each (=60); we would need this fine grained approach to make a transition as painless as possible&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;some classes are maybe beyond repair (e. g. Loan.java with 6000 lines of code, the smaller part getters/setters and a long list of utility/business logic functions)&lt;/li&gt;
-&lt;/ul&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-135&#34;&gt;DUBBO-135&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-135&#34;&gt;Dubbo GSoC - Pixiu supports gRPC/dubbo protocol with WASM plug-in&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;Pixiu acts as a gateway, forwarding traffic to various services.&lt;br&gt;Pixiu needs to support communication between different applications on the browser, and WASM needs to be supported on the browser. Currently, it only supports the HTTP protocol.&lt;br&gt;This project needs to complete the communication protocol below WASM (gRPC is preferred)&lt;br&gt;1. Support gRPC protocol&lt;br&gt;2. Support dubbo protocol&lt;br&gt;The front end calls gRPC reference &lt;a href=&#34;https://github.com/grpc/grpc-web&#34;&gt;https://github.com/grpc/grpc-web&lt;/a&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-134&#34;&gt;DUBBO-134&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-134&#34;&gt;Dubbo GSoC 2023 - Automatically configure pixiu as istio ingress gateway&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;In the istio mesh environment, the public dubbo/dubbo go provider can be exposed outside the cluster through the http/https protocol through the istio ingress gateway. This requires the ingress gateway to complete the conversion from http to dubbo protocol, which is the main scenario of pixiu; this project Need to complete:&lt;br&gt;1. Customize pixiu, which can be used as an istio ingress gateway, proxy http/https requests and convert them into dubbo requests;&lt;br&gt;2. The gateway supports basic user authentication methods.&lt;br&gt;Basic reference: &lt;a href=&#34;https://istio.io/latest/blog/2019/custom-ingress-gateway/&#34;&gt;https://istio.io/latest/blog/2019/custom-ingress-gateway/&lt;/a&gt;&lt;br&gt;&lt;a href=&#34;https://cloud.ibm.com/docs/containers?topic=containers-istio-custom-gateway&#34;&gt;https://cloud.ibm.com/docs/containers?topic=containers-istio-custom-gateway&lt;/a&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-133&#34;&gt;DUBBO-133&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-133&#34;&gt;Dubbo GSoC 2023 - Dubbo3 Python HTTP/2 RPC Protocol Implementation&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-132&#34;&gt;DUBBO-132&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-132&#34;&gt;Dubbo GSoC 2023 - Rust Cluster Feature Implementation and Stability Improvement.&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-131&#34;&gt;DUBBO-131&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-131&#34;&gt;Dubbo GSoC 2023 - Dubbo3 Node.js HTTP/2 RPC Protocol Implementation&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-130&#34;&gt;DUBBO-130&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-130&#34;&gt;Dubbo GSoC 2023 - Development of Dubbo Admin Dashboard UI Pages&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;In charge of the maintenance of the development of the UI pages of the whole Dubbo Admin project.&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-129&#34;&gt;DUBBO-129&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-129&#34;&gt;Dubbo GSoC 2023 - Admin Control Plane&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-128&#34;&gt;DUBBO-128&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-128&#34;&gt;Dubbo GSoC 2023 - Go Observability Improvement&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-127&#34;&gt;DUBBO-127&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-127&#34;&gt;Dubbo GSoC 2023 - Improve usability of Dubbo-go project&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;Including but not limited to programming patterns, configuration, apis, documentation and demos.&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-126&#34;&gt;DUBBO-126&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-126&#34;&gt;Dubbo GSoC 2023 - Go Web Protocol and Programming Support&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-125&#34;&gt;DUBBO-125&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-125&#34;&gt;Dubbo GSoC 2023 - Go HTTP1&amp;amp;2 RPC Protocol Support&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-124&#34;&gt;DUBBO-124&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-124&#34;&gt;Dubbo GSoC 2023 - Go Security&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-123&#34;&gt;DUBBO-123&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-123&#34;&gt;Dubbo GSoC 2023 - Go Traffic Management&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-122&#34;&gt;DUBBO-122&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-122&#34;&gt;Dubbo GSoC 2023 - Service Deployer&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;For a large number of monolithic applications, problems such as performance will be encountered during large-scale deployment. For interface-oriented programming languages, Dubbo provides the capability of RPC remote calls, and we can help applications decouple through interfaces. Therefore, we can provide a deployer to help users realize the decoupling and splitting of microservices during deployment, and quickly provide performance optimization capabilities.&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-121&#34;&gt;DUBBO-121&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-121&#34;&gt;Dubbo GSoC 2023 - API manager&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;Since Dubbo runs on a distributed architecture, it naturally has the problem of difficult API interface definition management. It is often difficult for us to know which interface is running in the production environment. So we can provide an API-defined reporting platform, and even a management platform. This platform can automatically collect all APIs of the cluster, or can be directly defined by the user, and then unified distribution management is carried out through a mechanism similar to git and maven package management.&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-120&#34;&gt;DUBBO-120&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&#34;https://issues.apache.org/jira/browse/DUBBO-120&#34;&gt;Dubbo GSoC 2023 - JSON compatibility check&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;Dubbo currently supports a large number of Java language features through hessian under the Java SDK, such as generics, interfaces, etc. These capabilities will not be compatible when calling across systems. Therefore, Dubbo needs to provide the ability to detect the interface definition and determine whether the interface published by the user can be described by native json.&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
+  "code": 600,
+  "message": "token is error"
+} 
+```
+<h3 id="task-list-2">Task List</h3>
+<ul>
+<li>The task discussed with the tutor how to achieve the internationalization of shenyu-admin background</li>
+<li>Some prompt message translation</li>
+<li>Get through the internationalization of front-end, obtain the client region information through http protocol, support the language of the corresponding region.</li>
+<li>Leave the extension of other multi-language internationalization support interface, so as to facilitate the localization transformation of subsequent users.</li>
+</ul></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/GSOC-32">GSOC-32</a></td>
+<td><a href="https://issues.apache.org/jira/browse/GSOC-32">Apache EventMesh: Support source/sink connectors on EventMesh</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>Apache EventMesh (incubating)</strong><br>Apache EventMesh is a fully serverless platform used to build distributed event-driven applications.<br>Website: <a href="https://eventmesh.apache.org/">https://eventmesh.apache.org</a><br>GitHub: <a href="https://github.com/apache/incubator-eventmesh">https://github.com/apache/incubator-eventmesh</a><br>Upstream Issue: <a href="https://github.com/apache/incubator-eventmesh/issues/3492">https://github.com/apache/incubator-eventmesh/issues/3492</a><br><strong>Background</strong><br>Through eventmesh's source/sink connector, we can connect data to heterogeneous data storage, we hope that the community can provide source/sink connector capabilities, such as connecting rocketmq data to different rocketmq clusters or kafka clusters<br><strong>Task</strong><br>1. Discuss with the mentors what you need to do<br>2. Learn the details of the Apache EventMesh project<br>3. Implement one of the source/sink connector based on the above background<br><strong>Recommended Skills</strong><br>1. Familiar with Java<br>2. Familiar with MQ is better<br><strong>Mentor</strong><br>Eason Chen, PPMC of Apache EventMesh, <a href="https://github.com/qqeasonchen">https://github.com/qqeasonchen</a>, chenguangsheng@apache.org<br>Mike Xue, PPMC of Apache EventMesh, <a href="https://github.com/xwm1992">https://github.com/xwm1992</a>, mikexue@apache.org</td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/GSOC-31">GSOC-31</a></td>
+<td><a href="https://issues.apache.org/jira/browse/GSOC-31">[GSoC] RocketMQ TieredStore Integration with HDFS</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td><h3 id="gsoc-rocketmq-tieredstore-integration-with-hdfs">[GSoC] RocketMQ TieredStore Integration with HDFS</h3>
+<p>Github Issue: <a href="https://github.com/apache/rocketmq/issues/6282">https://github.com/apache/rocketmq/issues/6282</a></p>
+<h4 id="apache-rocketmq-and-hdfs">Apache RocketMQ and HDFS</h4>
+<ul>
+<li>Apache RocketMQ is a cloud native messaging and streaming platform, making it simple to build event-driven applications.</li>
+</ul>
+<ul>
+<li>Hadoop Distributed File System (HDFS) is a distributed file system designed to store and manage large data sets across multiple servers or clusters. HDFS provides a reliable, scalable, and fault-tolerant platform for storing and accessing data that can be accessed by a variety of applications running on the hadoop cluster.</li>
+</ul>
+<h4 id="background-27">Background</h4>
+<p>High-speed storage media, such as solid-state drives (SSDs), are typically more expensive than traditional hard disk drives (HDDs). To minimize storage costs, the local data disk size of a rocketmq broker is often limited. HDFS can store large amounts of data at a lower cost, it has better support for storing and retrieving data sequentially rather than randomly. In order to preserve message data over a long period or facilitate message export, the RocketMQ project previously introduced a tiered storage plugin. Now it is necessary to implement a storage plugin to save data on hdfs.</p>
+<h4 id="relevant-skills-19">Relevant Skills</h4>
+<ul>
+<li>Interest in messging middleware and distributed storage system</li>
+</ul>
+<ul>
+<li>Java development skills</li>
+</ul>
+<ul>
+<li>Having a good understanding of rocketmq and hdfs models</li>
+</ul>
+<p>Anyways, the most important relevant skill is motivation and readiness to learn during the project!</p>
+<h4 id="tasks-4">Tasks</h4>
+<ul>
+<li>understand the basic concepts and principles in distributed systems</li>
+</ul>
+<ul>
+<li>provide related design documents</li>
+</ul>
+<ul>
+<li>develop one that uses hdfs as the backend storage plugin to store rocketmq message data</li>
+</ul>
+<ul>
+<li>write effective unit test code</li>
+</ul>
+<ul>
+<li>*suggest improvements to the tiered storage interface</li>
+</ul>
+<ul>
+<li>*what ever comes in your mind further ideas are always welcome</li>
+</ul>
+<h4 id="learning-material-6">Learning Material</h4>
+<ul>
+<li>RocketMQ HomePage (<a href="https://rocketmq.apache.org/">https://rocketmq.apache.org</a>) <strong>Github</strong>: <a href="https://github.com/apache/rocketmq">https://github.com/apache/rocketmq</a></li>
+</ul>
+<ul>
+<li>RocketMQ Tiered Storage Design (<a href="https://github.com/apache/rocketmq/wiki/RIP-57-Tiered-storage-for-RocketMQ">https://github.com/apache/rocketmq/wiki/RIP-57-Tiered-storage-for-RocketMQ</a>)</li>
+</ul>
+<ul>
+<li>HDFS HomePage (<a href="https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsUserGuide.html">https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsUserGuide.html</a>)</li>
+</ul>
+<h4 id="name-and-contact-information-3">Name and contact information</h4>
+<ul>
+<li>Mentor: Zhimin Li, Apache RocketMQ Committer, <a href="mailto:lizhimin@apache.org">lizhimin@apache.org<sup></sup></a></li>
+</ul>
+<ul>
+<li>Mailing List: <a href="mailto:dev@rocketmq.apache.org">dev@rocketmq.apache.org<sup></sup></a></li>
+</ul>
+<ul>
+<li>Website: <a href="https://rocketmq.apache.org/">https://rocketmq.apache.org/</a> and <a href="https://hadoop.apache.org/">https://hadoop.apache.org/</a></li>
+</ul></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/GORA-709">GORA-709</a></td>
+<td><a href="https://issues.apache.org/jira/browse/GORA-709">GSoC/Outreachy Project Idea</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td>I would like to propose a project idea suitable for GSoC and Outreachy comprises of following sub tasks.<br>1. Complete rest of unfinished work on Geode module - <a href="https://issues.apache.org/jira/browse/GORA-698">https://issues.apache.org/jira/browse/GORA-698</a><br>2. Upgrade Hadoop version - <a href="https://issues.apache.org/jira/browse/GORA-537">https://issues.apache.org/jira/browse/GORA-537</a><br>We could scope out the project adding / removing sub tasks based on the available capacity of the student and project.</td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/GORA-708">GORA-708</a></td>
+<td><a href="https://issues.apache.org/jira/browse/GORA-708">GSoC/Outreachy Project Idea</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td>I would like to propose a project idea suitable for GSoC and Outreachy comprises of following sub tasks.<br>1. Complete rest of unfinished work on ArangoDB module - <a href="https://issues.apache.org/jira/browse/GORA-650">https://issues.apache.org/jira/browse/GORA-650</a><br>2. Upgrade HBase driver - <a href="https://issues.apache.org/jira/browse/GORA-706">https://issues.apache.org/jira/browse/GORA-706</a><br>3. Upgrade Hive driver - <a href="https://issues.apache.org/jira/browse/GORA-707">https://issues.apache.org/jira/browse/GORA-707</a><br>We could scope out the project adding / removing sub tasks based on the available capacity of the student and project.</td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/FINERACT-1586">FINERACT-1586</a></td>
+<td><a href="https://issues.apache.org/jira/browse/FINERACT-1586">Reduce Boilerplate Code by Introducing lombok to Reduce getters/setters and Mapstruct to map REST DTO to Entity Objects</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td><p>Lombok could help us to not only reduce a large amount of code, but also to fix a couple of inconsistencies in the code base:</p>
+<ul>
+<li>getters/setters with non-standard characters (e. g. underscores)</li>
+</ul>
+<ul>
+<li>getters/setters with typos</li>
+</ul>
+<p>The layered architecture of Fineract requires mapping between REST DTO classes and internal entity classes. The current code base contains various strategies to achieve this:</p>
+<ul>
+<li>private functions</li>
+</ul>
+<ul>
+<li>static functions</li>
+</ul>
+<ul>
+<li>mapping classes</li>
+</ul>
+<p>All of these approaches are very manual (and error prone) and difficult to maintain. Mapstruct can help here:</p>
+<ul>
+<li>throw errors at compile time (missing new attributes, type changes etc.)</li>
+</ul>
+<ul>
+<li>one common concept (easier to understand)</li>
+</ul>
+<ul>
+<li>reduce manually maintained code and replace mostly generated code</li>
+</ul>
+<p>Challenges:</p>
+<ul>
+<li>maintain immutability (especially in DTO classes)</li>
+</ul>
+<ul>
+<li>should we fluent builder pattern?</li>
+</ul>
+<ul>
+<li>backwards compatibility</li>
+</ul>
+<ul>
+<li>these improvements cannot be introduced as one pull request, but have to be split up at least at the “module” level (clients, loans, accounts etc.). This would result in approximately 30 pull requests; if we split up Lombok and Mapstruct then it would be 30 PRs each (=60); we would need this fine grained approach to make a transition as painless as possible</li>
+</ul>
+<ul>
+<li>some classes are maybe beyond repair (e. g. Loan.java with 6000 lines of code, the smaller part getters/setters and a long list of utility/business logic functions)</li>
+</ul></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-135">DUBBO-135</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-135">Dubbo GSoC - Pixiu supports gRPC/dubbo protocol with WASM plug-in</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Pixiu acts as a gateway, forwarding traffic to various services.<br>Pixiu needs to support communication between different applications on the browser, and WASM needs to be supported on the browser. Currently, it only supports the HTTP protocol.<br>This project needs to complete the communication protocol below WASM (gRPC is preferred)<br>1. Support gRPC protocol<br>2. Support dubbo protocol<br>The front end calls gRPC reference <a href="https://github.com/grpc/grpc-web">https://github.com/grpc/grpc-web</a></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-134">DUBBO-134</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-134">Dubbo GSoC 2023 - Automatically configure pixiu as istio ingress gateway</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td>In the istio mesh environment, the public dubbo/dubbo go provider can be exposed outside the cluster through the http/https protocol through the istio ingress gateway. This requires the ingress gateway to complete the conversion from http to dubbo protocol, which is the main scenario of pixiu; this project Need to complete:<br>1. Customize pixiu, which can be used as an istio ingress gateway, proxy http/https requests and convert them into dubbo requests;<br>2. The gateway supports basic user authentication methods.<br>Basic reference: <a href="https://istio.io/latest/blog/2019/custom-ingress-gateway/">https://istio.io/latest/blog/2019/custom-ingress-gateway/</a><br><a href="https://cloud.ibm.com/docs/containers?topic=containers-istio-custom-gateway">https://cloud.ibm.com/docs/containers?topic=containers-istio-custom-gateway</a></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-133">DUBBO-133</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-133">Dubbo GSoC 2023 - Dubbo3 Python HTTP/2 RPC Protocol Implementation</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-132">DUBBO-132</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-132">Dubbo GSoC 2023 - Rust Cluster Feature Implementation and Stability Improvement.</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-131">DUBBO-131</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-131">Dubbo GSoC 2023 - Dubbo3 Node.js HTTP/2 RPC Protocol Implementation</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-130">DUBBO-130</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-130">Dubbo GSoC 2023 - Development of Dubbo Admin Dashboard UI Pages</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td>In charge of the maintenance of the development of the UI pages of the whole Dubbo Admin project.</td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-129">DUBBO-129</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-129">Dubbo GSoC 2023 - Admin Control Plane</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-128">DUBBO-128</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-128">Dubbo GSoC 2023 - Go Observability Improvement</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-127">DUBBO-127</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-127">Dubbo GSoC 2023 - Improve usability of Dubbo-go project</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Including but not limited to programming patterns, configuration, apis, documentation and demos.</td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-126">DUBBO-126</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-126">Dubbo GSoC 2023 - Go Web Protocol and Programming Support</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-125">DUBBO-125</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-125">Dubbo GSoC 2023 - Go HTTP1&amp;2 RPC Protocol Support</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-124">DUBBO-124</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-124">Dubbo GSoC 2023 - Go Security</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-123">DUBBO-123</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-123">Dubbo GSoC 2023 - Go Traffic Management</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-122">DUBBO-122</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-122">Dubbo GSoC 2023 - Service Deployer</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td>For a large number of monolithic applications, problems such as performance will be encountered during large-scale deployment. For interface-oriented programming languages, Dubbo provides the capability of RPC remote calls, and we can help applications decouple through interfaces. Therefore, we can provide a deployer to help users realize the decoupling and splitting of microservices during deployment, and quickly provide performance optimization capabilities.</td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-121">DUBBO-121</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-121">Dubbo GSoC 2023 - API manager</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Since Dubbo runs on a distributed architecture, it naturally has the problem of difficult API interface definition management. It is often difficult for us to know which interface is running in the production environment. So we can provide an API-defined reporting platform, and even a management platform. This platform can automatically collect all APIs of the cluster, or can be directly defined by the user, and then unified distribution management is carried out through a mechanism similar to git and maven package management.</td>
+</tr>
+<tr>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-120">DUBBO-120</a></td>
+<td><a href="https://issues.apache.org/jira/browse/DUBBO-120">Dubbo GSoC 2023 - JSON compatibility check</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Dubbo currently supports a large number of Java language features through hessian under the Java SDK, such as generics, interfaces, etc. These capabilities will not be compatible when calling across systems. Therefore, Dubbo needs to provide the ability to detect the interface definition and determine whether the interface published by the user can be described by native json.</td>
+</tr>
+</tbody>
+</table>
+<p>Showing 100 out of <a href="https://issues.apache.org/jira/secure/IssueNavigator.jspa">132 issues</a></p>
 
-Showing 100 out of [132 issues](https://issues.apache.org/jira/secure/IssueNavigator.jspa)
-</code></pre>
 
     </div>
   </main>

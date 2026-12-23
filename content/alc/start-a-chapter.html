@@ -10,11 +10,11 @@
 	<meta property="og:site_name" content="ASF Community Development">
 	<meta property="og:title" content="Start an ALC Chapter">
 	<meta property="og:description" content="Start an ALC chapter ¶ So there’s no ALC chapter in your town or city yet, and you’d like to start one. Wonderful! Here’s what’s involved.
-Before you apply How to apply Adding your chapter to this site Before you apply ¶ Check the map first. There is a single ALC chapter per town or city. Look at the list of chapters to make sure one doesn’t already exist in your location. For large metropolitan areas (for example, the San Francisco Bay Area, Los Angeles, or Mumbai), more than one chapter can make sense. The ComDev PMC reviews these requests and decides on a case-by-case basis. How to apply ¶ The formal application steps are maintained on the ALC wiki, in the Process to establish an ALC Chapter document, linked from the ALC program page. In outline:">
+Before you apply How to apply Adding your chapter to this site Before you apply ¶ Check the map first. There is a single ALC chapter per town or city. Look at the list of chapters to make sure one doesn’t already exist in your location. For large metropolitan areas (for example, the San Francisco Bay Area, Los Angeles, or Mumbai), more than one chapter can make sense. The ComDev PMC reviews these requests and decides on a case-by-case basis. How to apply ¶ The formal application steps are described in the Process to establish an ALC Chapter document. In outline:">
 	<meta property="og:locale" content="en">
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="alc">
-		<meta property="article:modified_time" content="2026-11-09T10:24:04-04:00">
+		<meta property="article:modified_time" content="2026-12-23T17:23:40+01:00">
 		<meta property="article:tag" content="Alc">
 		<meta property="article:tag" content="Community">
 		<meta property="og:image" content="https://community.apache.org/images/project-logos.webp">
@@ -214,16 +214,16 @@ like to start one. Wonderful! Here&rsquo;s what&rsquo;s involved.</p>
 <h2 id="before-you-apply">Before you apply <a class="headerlink" title="Permalink" href="#before-you-apply">&para;</a></h2>
 <ul>
 <li><strong>Check the map first.</strong> There is a single ALC chapter per town or
-city. Look at the <a href="/alc/">list of chapters</a> to make sure one doesn&rsquo;t
+city. Look at the <a href="/alc/chapters/">list of chapters</a> to make sure one doesn&rsquo;t
 already exist in your location.</li>
 <li>For large metropolitan areas (for example, the San Francisco Bay Area,
 Los Angeles, or Mumbai), more than one chapter can make sense. The ComDev PMC
 reviews these requests and decides on a case-by-case basis.</li>
 </ul>
 <h2 id="how-to-apply">How to apply <a class="headerlink" title="Permalink" href="#how-to-apply">&para;</a></h2>
-<p>The formal application steps are maintained on the ALC wiki, in the
-<em>Process to establish an ALC Chapter</em> document, linked from the
-<a href="https://cwiki.apache.org/confluence/display/COMDEV/Apache&#43;Local&#43;Community&#43;-&#43;ALC">ALC program page</a>.
+<p>The formal application steps are described in the
+<a href="/alc/process-to-establish-an-alc-chapter.html">Process to establish an ALC Chapter</a>
+document.
 In outline:</p>
 <ol>
 <li>Confirm there is no existing chapter in your town or city.</li>
@@ -249,21 +249,22 @@ its front matter:</p>
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">                            </span><span style="color:#080;font-style:italic"># a year is marked &#34;dormant&#34; — a distinct color</span><span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">                            </span><span style="color:#080;font-style:italic"># on the map and a badge in the list (not hidden,</span><span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">                            </span><span style="color:#080;font-style:italic"># so it can be revived). Organizer names are NOT</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">                            </span><span style="color:#080;font-style:italic"># listed here — they live on the wiki page.</span><span style="color:#bbb">
+</span></span></span><span style="display:flex;"><span><span style="color:#bbb">                            </span><span style="color:#080;font-style:italic"># listed here — they live on the chapter&#39;s page.</span><span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#008000;font-weight:bold">links</span>:<span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#008000;font-weight:bold">website</span>:<span style="color:#bbb"> </span>https://example.org/<span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#008000;font-weight:bold">slack</span>:<span style="color:#bbb"> </span><span style="color:#b44">&#34;#alc-cityname&#34;</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#008000;font-weight:bold">wiki</span>:<span style="color:#bbb"> </span>https://cwiki.apache.org/confluence/display/COMDEV/...<span style="color:#bbb">
+</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#008000;font-weight:bold">page</span>:<span style="color:#bbb"> </span>/alc/chapters/cityname/about.html<span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#00f;font-weight:bold">---</span><span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span>A short paragraph about the chapter, its focus, and how to get involved.<span style="color:#bbb">
 </span></span></span></code></pre></div><p>The map and the chapter list are generated automatically from these
 files, so a pull request adding one Markdown file is all it takes. By
 default a chapter does <strong>not</strong> get its own page — all chapters are listed
-together on the <a href="">chapters page</a>, each linking to its wiki
-page. When a chapter has enough content to warrant a dedicated page, add
-<code>build: {render: always}</code> to its front matter and the list and map will
-link to that page instead of the wiki.</p>
+together on the <a href="/alc/chapters/">chapters page</a>, each linking to its
+chapter page under <code>/alc/chapters/&lt;city&gt;/</code> (see the
+<a href="/alc/template-pages/index.html">template pages</a>). When a chapter has enough
+content to warrant a dedicated page, add <code>build: {render: always}</code> to its
+front matter and the list and map will link to that page instead.</p>
 
 
     </div>

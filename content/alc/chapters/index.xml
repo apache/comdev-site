@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Apache Local Community chapters on ASF Community Development</title>
+		<link>https://community.apache.org/alc/chapters/</link>
+		<description>Recent content in Apache Local Community chapters on ASF Community Development</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<atom:link href="https://community.apache.org/alc/chapters/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>2020-08-06 第一次meetup 会议纪要</title>
+				<link>https://community.apache.org/alc/chapters/beijing/meetup-2020-08-06.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/beijing/meetup-2020-08-06.html</guid>
+				<description>&lt;h2 id=&#34;日期&#34;&gt;日期 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#%e6%97%a5%e6%9c%9f&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;06 Aug 2020 21：00~ 21：30&lt;/p&gt;&#xA;&lt;h2 id=&#34;参会人&#34;&gt;参会人 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#%e5%8f%82%e4%bc%9a%e4%ba%ba&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;LiJiansheng&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;刘天栋Ted、吴晟、潘娟、李钰、李岗、黄向东&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;目标&#34;&gt;目标 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#%e7%9b%ae%e6%a0%87&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;准备2020-08-16 日下午的Meetup (ALC Beijing First Time)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;讨论事项&#34;&gt;讨论事项 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#%e8%ae%a8%e8%ae%ba%e4%ba%8b%e9%a1%b9&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;文案需要将主持人、讲师和嘉宾的照片放上去。（百格毋须照片）&lt;/li&gt;&#xA;&lt;li&gt;潘娟将主持所有meetup环节，在16日之前会和讲师、嘉宾进行沟通。所有人协作。&lt;/li&gt;&#xA;&lt;li&gt;新增项目Community支持（见wiki）&lt;/li&gt;&#xA;&lt;li&gt;Ted 尝试邀请张雯莉&lt;/li&gt;&#xA;&lt;li&gt;所有的设备、remote 支持需要提前进行测试。（姜宁）建议在meetup开始之前上午11点，进行投影仪、zoom+obs+bilibili 进行测试&lt;/li&gt;&#xA;&lt;li&gt;现场拍照、社交媒体互动等， 联系思否。（李建盛)&lt;/li&gt;&#xA;&lt;li&gt;同步信息到 dev@communtiy 邮件列表。 （李建盛）&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;行动项&#34;&gt;行动项 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#%e8%a1%8c%e5%8a%a8%e9%a1%b9&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; LiJiansheng09 Aug 2020 完成邮件列表撰写和发送&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>ALC Bangalore</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;Bangalore (officially Bengaluru) is the capital of the southern Indian state of Karnataka, known as the &amp;ldquo;Silicon Valley of India&amp;rdquo; as the nation&amp;rsquo;s leading software exporter and a major semiconductor hub.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/bangalore/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt; for current organizers, events, and&#xA;reports. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with&#xA;&lt;code&gt;[Bangalore]&lt;/code&gt; in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Bangalore</title>
+				<link>https://community.apache.org/alc/chapters/bangalore/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/bangalore/about.html</guid>
+				<description>&lt;p&gt;This wiki is used for ALC Bangalore Chapter.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Bangalore&lt;/strong&gt; &lt;a href=&#34;https://en.wikipedia.org/wiki/List_of_renamed_places_in_India&#34;&gt;officially&lt;/a&gt; &lt;strong&gt;Bengaluru&lt;/strong&gt;, is the &lt;a href=&#34;https://en.wikipedia.org/wiki/Capital_city&#34;&gt;capital&lt;/a&gt; and largest city of the &lt;a href=&#34;https://en.wikipedia.org/wiki/South_India&#34;&gt;southern Indian&lt;/a&gt; &lt;a href=&#34;https://en.wikipedia.org/wiki/Indian_state&#34;&gt;state&lt;/a&gt; of &lt;a href=&#34;https://en.wikipedia.org/wiki/Karnataka&#34;&gt;Karnataka&lt;/a&gt;. Bangalore is known as the &amp;ldquo;Silicon Valley of India&amp;rdquo; because it is the nation&amp;rsquo;s leading &lt;a href=&#34;https://en.wikipedia.org/wiki/Software&#34;&gt;software&lt;/a&gt; exporter as well as a major semiconductor hub.&lt;/p&gt;&#xA;&lt;p&gt;For more details, please refer &lt;a href=&#34;https://en.wikipedia.org/wiki/Bangalore&#34;&gt;https://en.wikipedia.org/wiki/Bangalore&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts and query to discuss with ALC Bangalore, please contact us with following channels.&lt;/p&gt;&#xA;&lt;p&gt;Email - Send a mail to &lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with &lt;strong&gt;[ALC Bangalore]&lt;/strong&gt; prefix in subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Bangalore Reports</title>
+				<link>https://community.apache.org/alc/chapters/bangalore/reports.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/bangalore/reports.html</guid>
+				<description>&lt;p&gt;This is wiki for reports from ALC Bangalore submitted to &lt;a href=&#34;http://community.apache.org/&#34;&gt;ComDev&lt;/a&gt;. The report includes details on the activities performed by ALC Chapter and its impact.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Info:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Please create a child page to add a new report.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>ALC Bangalore Team Meetings</title>
+				<link>https://community.apache.org/alc/chapters/bangalore/team-meetings.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/bangalore/team-meetings.html</guid>
+				<description>&lt;h2 id=&#34;september-21st-2023&#34;&gt;September 21st, 2023 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#september-21st-2023&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;h3 id=&#34;attendees&#34;&gt;Attendees &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#attendees&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Aditya Sharma&lt;/li&gt;&#xA;&lt;li&gt;Joshua Poddoku&lt;/li&gt;&#xA;&lt;li&gt;Mohammad Asif Siddiqui&lt;/li&gt;&#xA;&lt;li&gt;Sumit Maheshwari&lt;/li&gt;&#xA;&lt;li&gt;Navendu Pottekkat&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;agenda&#34;&gt;Agenda &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#agenda&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Introduce the roles and responsibilities of the ALC members.&lt;/li&gt;&#xA;&lt;li&gt;Plan initial activities of the ALC.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;notes&#34;&gt;Notes &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#notes&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Aditya walks through roles and responsibilities. See &lt;a href=&#34;https://community.apache.org/alc/about.html&#34;&gt;Apache Local Community - ALC&lt;/a&gt; if you missed the meeting.&lt;/li&gt;&#xA;&lt;li&gt;Conducting in-person events might not attract attendees in Bangalore, at least in the beginning. Planned to start with virtual events instead.&lt;/li&gt;&#xA;&lt;li&gt;The initial session can be an introduction to the ASF, its projects, how it functions, how to contribute, etc.&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Proposed dates: before October 10th and after November 20th because it is the festive season in between.&lt;/li&gt;&#xA;&lt;li&gt;Saturday morning might be a good time. Should check before if there are other community events planned on that day.&lt;/li&gt;&#xA;&lt;li&gt;The initial session can have multiple speakers with short ~20-minute talks.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;After the initial session, project-specific virtual sessions can be organized by ourselves (all work on different ASF projects).&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>ALC Beijing</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;Beijing is the capital of the People&amp;rsquo;s Republic of China, and one of the world&amp;rsquo;s leading centers for culture, diplomacy, business, education, and science and technology.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/beijing/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt; for current organizers, events, and&#xA;reports. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with&#xA;&lt;code&gt;[Beijing]&lt;/code&gt; in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Beijing</title>
+				<link>https://community.apache.org/alc/chapters/beijing/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/beijing/about.html</guid>
+				<description>&lt;p&gt;This wiki is used for &lt;a href=&#34;https://community.apache.org/alc/about.html&#34;&gt;Apache Local Community&lt;/a&gt; - &lt;strong&gt;ALC Beijing&lt;/strong&gt; &lt;strong&gt;Chapter&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Beijing is the capital of the People&amp;rsquo;s Republic of China. Beijing is an important world capital and global power city, and one of the world&amp;rsquo;s leading centers for culture, diplomacy and politics, business and economy, education, language, and science and technology.&lt;/p&gt;&#xA;&lt;p&gt;For more details, please refer &lt;a href=&#34;https://en.wikipedia.org/wiki/Beijing&#34;&gt;https://en.wikipedia.org/wiki/Beijing&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts and queries to discuss with ALC Beijing, please contact us with following channels.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Beijing Reports</title>
+				<link>https://community.apache.org/alc/chapters/beijing/reports.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/beijing/reports.html</guid>
+				<description>&lt;p&gt;This is wiki for quarterly reports from ALC Beijing submitted to &lt;a href=&#34;http://community.apache.org/&#34;&gt;ComDev&lt;/a&gt;. The report includes details on the activities performed by ALC Chapter and it&amp;rsquo;s impacts.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; Please create a child page to add a new report. Please refer &lt;a href=&#34;https://community.apache.org/alc/chapters/indore/reports/index.html&#34;&gt;ALC Indore Reports&lt;/a&gt; for reference.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>ALC Beijing unscheduled meeting</title>
+				<link>https://community.apache.org/alc/chapters/beijing/unscheduled-meeting.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/beijing/unscheduled-meeting.html</guid>
+				<description>&lt;ol&gt;&#xA;&lt;li&gt;首次meetup 策划，临时会议：&lt;a href=&#34;https://community.apache.org/alc/chapters/beijing/meetup-2020-08-06.html&#34;&gt;2020-08-06 第一次meetup 会议纪要&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
+			<item>
+				<title>ALC Budapest</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;Budapest, Hungary&amp;rsquo;s financial center, is an Alpha global city with strengths in commerce, finance, media, art, research, technology, and education.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/budapest/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt; for current organizers, events, and&#xA;reports. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with&#xA;&lt;code&gt;[Budapest]&lt;/code&gt; in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Budapest</title>
+				<link>https://community.apache.org/alc/chapters/budapest/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/budapest/about.html</guid>
+				<description>&lt;p&gt;This wiki is used for &lt;a href=&#34;https://community.apache.org/alc/about.html&#34;&gt;Apache Local Community&lt;/a&gt; - &lt;strong&gt;ALC Budapest&lt;/strong&gt; &lt;strong&gt;Chapter&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Budapest is an Alpha − global city with strengths in commerce, finance, media, art, fashion, research, technology, education, and entertainment.&lt;br&gt;&#xA;It is Hungary&amp;rsquo;s financial center.&lt;/p&gt;&#xA;&lt;p&gt;For more details, please refer &lt;a href=&#34;https://en.wikipedia.org/wiki/Budapest&#34;&gt;https://en.wikipedia.org/wiki/Budapest&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts and queries to discuss with ALC Budapest, please contact us with the following channels.&lt;/p&gt;&#xA;&lt;p&gt;Email - Send a mail to &lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with &lt;strong&gt;[ALC Budapest]&lt;/strong&gt; prefix in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Budapest Events</title>
+				<link>https://community.apache.org/alc/chapters/budapest/events.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/budapest/events.html</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; To add a new event, create a child page for the event with the appropriate subject line. And make it&amp;rsquo;s entry in the table shown below.&lt;br&gt;&#xA;Please refer &lt;a href=&#34;https://community.apache.org/alc/chapters/indore/events/index.html&#34;&gt;ALC Indore Events&lt;/a&gt; for reference.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;upcoming&#34;&gt;Upcoming &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#upcoming&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;table class=&#34;table table-bordered table-sm&#34;&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;&lt;/th&gt;&#xA;          &lt;th&gt;Event&lt;/th&gt;&#xA;          &lt;th&gt;Date&lt;/th&gt;&#xA;          &lt;th&gt;Summary&lt;/th&gt;&#xA;          &lt;th&gt;Detail Link&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;past&#34;&gt;Past &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#past&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;table class=&#34;table table-bordered table-sm&#34;&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;&lt;/th&gt;&#xA;          &lt;th&gt;Event&lt;/th&gt;&#xA;          &lt;th&gt;Date&lt;/th&gt;&#xA;          &lt;th&gt;Summary&lt;/th&gt;&#xA;          &lt;th&gt;Detail Link&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;child-pages&#34;&gt;Child Pages &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#child-pages&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;</description>
+			</item>
+			<item>
+				<title>ALC Budapest Reports</title>
+				<link>https://community.apache.org/alc/chapters/budapest/reports.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/budapest/reports.html</guid>
+				<description>&lt;p&gt;This is wiki for quarterly reports from ALC Budapest submitted to &lt;a href=&#34;http://community.apache.org/&#34;&gt;ComDev&lt;/a&gt;. The report includes details on the activities performed by ALC Chapter and it&amp;rsquo;s impacts.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; Please create a child page to add a new report. Please refer &lt;a href=&#34;https://community.apache.org/alc/chapters/indore/reports/index.html&#34;&gt;ALC Indore Reports&lt;/a&gt; for reference.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>ALC Budapest Team meeting</title>
+				<link>https://community.apache.org/alc/chapters/budapest/team-meeting.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/budapest/team-meeting.html</guid>
+				<description>&lt;p&gt;This wiki is for ALC Budapest Team meeting notes.&lt;/p&gt;&#xA;&lt;h2 id=&#34;aug-25-2020&#34;&gt;Aug 25, 2020 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#aug-25-2020&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Time:&lt;/strong&gt; 4:00 PM CEST&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Agenda:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Reschedule event&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;aug-11-2020&#34;&gt;Aug 11, 2020 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#aug-11-2020&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Time&lt;/strong&gt;: 4:00 PM CEST&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Attendees:&lt;/strong&gt; Attila Bukor&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Agenda:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Reschedule event&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;june-30-2020&#34;&gt;June 30, 2020 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#june-30-2020&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Time&lt;/strong&gt;: 4:00 PM CEST&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Agenda&lt;/strong&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Update on event date &amp;amp; venue&lt;/li&gt;&#xA;&lt;li&gt;Promotion&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Canceled&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;june-16-2020&#34;&gt;June 16, 2020 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#june-16-2020&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Time&lt;/strong&gt;: 4:00 PM CEST&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Attendees:&lt;/strong&gt; Aishwary Shrivastava, Attila Bukor, István Fajth, Péter Cseh, Swapnil M Mane&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Decided to go with an in-person meetup for the first event.&lt;/li&gt;&#xA;&lt;li&gt;Content: intro to ASF, open source. Inspiration:&lt;br&gt;&#xA;&lt;a href=&#34;https://www.youtube.com/watch?v=ea_9qkaTeVw&#34;&gt;Video: https://www.youtube.com/watch?v=ea_9qkaTeVw&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;If we want to add new people to the chapter, we need to vote on it in email and CC &lt;a href=&#34;mailto:dev@community.a.o&#34;&gt;dev@community.a.o&lt;/a&gt; on the vote thread.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;june-2-2020&#34;&gt;June 2, 2020 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#june-2-2020&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Time&lt;/strong&gt;: 4:00 PM CEST&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Florianópolis</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;Florianópolis is the capital of the state of Santa Catarina in southern Brazil, and a growing hub for the regional open source community.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/florianopolis/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt; for current organizers, events, and&#xA;reports. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with&#xA;&lt;code&gt;[Florianópolis]&lt;/code&gt; in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Florianópolis</title>
+				<link>https://community.apache.org/alc/chapters/florianopolis/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/florianopolis/about.html</guid>
+				<description>&lt;p&gt;This wiki is used for the ALC Florianópolis Chapter.&lt;/p&gt;&#xA;&lt;p&gt;For more details, please refer &lt;a href=&#34;https://en.wikipedia.org/wiki/Florian%c3%b3polis&#34;&gt;https://en.wikipedia.org/wiki/Florian%c3%b3polis&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts or queries regarding ALC Florianópolis, don&amp;rsquo;t hesitate to get in touch with us via the following channels.&lt;/p&gt;&#xA;&lt;h2 id=&#34;events-and-reports&#34;&gt;Events and Reports &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#events-and-reports&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&amp;hellip;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;team-meeting-information&#34;&gt;Team meeting information &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#team-meeting-information&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://community.apache.org/alc/chapters/florianopolis/team-meeting.html&#34;&gt;ALC Florianópolis Team meeting&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;members&#34;&gt;Members &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#members&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;table class=&#34;table table-bordered table-sm&#34;&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;Photo / Avatar&lt;/th&gt;&#xA;          &lt;th&gt;Name&lt;/th&gt;&#xA;          &lt;th&gt;Contact&lt;/th&gt;&#xA;          &lt;th&gt;Title&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;Daniel Augusto Veronezi Salvador (gutoveronezi)&lt;/td&gt;&#xA;          &lt;td&gt;&lt;a href=&#34;mailto:gutoveronezi@apache.org&#34;&gt;gutoveronezi@apache.org&lt;/a&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;strong&gt;Chapter Lead&lt;/strong&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;Paulo Motta (paulo)&lt;/td&gt;&#xA;          &lt;td&gt;&lt;a href=&#34;mailto:paulo@apache.org&#34;&gt;paulo@apache.org&lt;/a&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;Fabricio Duarte (winterhazel)&lt;/td&gt;&#xA;          &lt;td&gt;&lt;a href=&#34;mailto:fabricio@apache.org&#34;&gt;fabricio@apache.org&lt;/a&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;Bernardo De Marco (bernardodemarco)&lt;/td&gt;&#xA;          &lt;td&gt;&lt;a href=&#34;mailto:bernardodemarco@apache.org&#34;&gt;bernardodemarco@apache.org&lt;/a&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;Rafael Weingärtner (rafael)&lt;/td&gt;&#xA;          &lt;td&gt;&lt;a href=&#34;mailto:rafael@apache.org&#34;&gt;rafael@apache.org&lt;/a&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;João Jandre Paraquetti (joao)&lt;/td&gt;&#xA;          &lt;td&gt;&lt;a href=&#34;mailto:joao@apache.org&#34;&gt;joao@apache.org&lt;/a&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;Thiago H. de Paula Figueiredo (thiagohp)&lt;/td&gt;&#xA;          &lt;td&gt;&lt;a href=&#34;mailto:thiagohp@apache.org&#34;&gt;thiagohp@apache.org&lt;/a&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;subpages&#34;&gt;Subpages &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#subpages&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://community.apache.org/alc/chapters/florianopolis/events.html&#34;&gt;ALC Florianópolis Events&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://community.apache.org/alc/chapters/florianopolis/reports.html&#34;&gt;ALC Florianópolis Reports&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;attachments&#34;&gt;Attachments &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#attachments&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Files attached to the original wiki page but not shown above:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Florianópolis Events</title>
+				<link>https://community.apache.org/alc/chapters/florianopolis/events.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/florianopolis/events.html</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; To add a new event, create a child page for the event with the appropriate subject line. And make it&amp;rsquo;s entry in the table shown below.&lt;br&gt;&#xA;Please refer &lt;a href=&#34;https://community.apache.org/alc/chapters/indore/events/index.html&#34;&gt;ALC Indore Events&lt;/a&gt; for reference.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;upcoming&#34;&gt;Upcoming &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#upcoming&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;table class=&#34;table table-bordered table-sm&#34;&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;&lt;/th&gt;&#xA;          &lt;th&gt;Event&lt;/th&gt;&#xA;          &lt;th&gt;Date&lt;/th&gt;&#xA;          &lt;th&gt;Summary&lt;/th&gt;&#xA;          &lt;th&gt;Detail Link&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;1.&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;2.&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;3.&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;past&#34;&gt;Past &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#past&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;table class=&#34;table table-bordered table-sm&#34;&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;&lt;/th&gt;&#xA;          &lt;th&gt;Event&lt;/th&gt;&#xA;          &lt;th&gt;Date&lt;/th&gt;&#xA;          &lt;th&gt;Summary&lt;/th&gt;&#xA;          &lt;th&gt;Detail Link&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;2.&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;1.&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;</description>
+			</item>
+			<item>
+				<title>ALC Florianópolis Reports</title>
+				<link>https://community.apache.org/alc/chapters/florianopolis/reports.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/florianopolis/reports.html</guid>
+				<description>&lt;p&gt;This is a wiki for quarterly reports from ALC Florianópolis submitted to &lt;a href=&#34;http://community.apache.org/&#34;&gt;ComDev&lt;/a&gt;. The report includes details on the activities performed by the ALC Chapter, and its impacts.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; Please create a child page to add a new report. Please refer &lt;a href=&#34;https://community.apache.org/alc/chapters/indore/reports/index.html&#34;&gt;ALC Indore Reports&lt;/a&gt; for reference.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>ALC Florianópolis Team meeting</title>
+				<link>https://community.apache.org/alc/chapters/florianopolis/team-meeting.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/florianopolis/team-meeting.html</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; Please refer &lt;a href=&#34;https://community.apache.org/alc/chapters/beijing/team-meeting/index.html&#34;&gt;ALC Beijing Team meeting&lt;/a&gt; for reference on how to manage the Team meeting page.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>ALC Ghana</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;ALC Ghana, based in Wa, was proposed in August 2026 with Rich Bowen&#xA;mentoring, and has since been approved by the ComDev PMC. The chapter&#xA;aims to bring open source mentorship, technical workshops, and&#xA;collaboration with local universities and tech communities to the region.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/ghana/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt; for current&#xA;organizers, events, and reports, and the&#xA;&lt;a href=&#34;https://lists.apache.org/thread/1m3yjxmtqrqcy6ntnhop95hjf9odoy85&#34;&gt;proposal thread&lt;/a&gt;&#xA;on dev@community for background. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with&#xA;&lt;code&gt;[Ghana]&lt;/code&gt; in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Ghana</title>
+				<link>https://community.apache.org/alc/chapters/ghana/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/ghana/about.html</guid>
+				<description>&lt;p&gt;This wiki is used for ALC Ghana Chapter.&lt;/p&gt;&#xA;&lt;p&gt;[ Provide here an introduction to the City of where your Chapter is located. Population, useful facts etc. ]&lt;/p&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts and query to discuss with ALC Ghana , please contact us with following channels.&lt;/p&gt;&#xA;&lt;p&gt;Email - Send a mail to &lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with &lt;strong&gt;[ALC Ghana]&lt;/strong&gt; prefix in subject line.&lt;/p&gt;&#xA;&lt;p&gt;Slack - Please request a Slack account for the &amp;rsquo;the-asf&amp;rsquo; Slack instance and then &lt;a href=&#34;https://s.apache.org/alc-slack-channel&#34;&gt;join the &lt;strong&gt;#alc channel&lt;/strong&gt;.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Ghana Events</title>
+				<link>https://community.apache.org/alc/chapters/ghana/events.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/ghana/events.html</guid>
+				<description>&lt;p&gt;Details on events go here&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Ghana Reports</title>
+				<link>https://community.apache.org/alc/chapters/ghana/reports.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/ghana/reports.html</guid>
+				<description>&lt;p&gt;Any reports go here&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Ghana Team Meetings</title>
+				<link>https://community.apache.org/alc/chapters/ghana/team-meetings.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/ghana/team-meetings.html</guid>
+				<description>&lt;p&gt;Results of any Team Meetings go here.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Hangzhou</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;Hangzhou is the capital and most populous city of Zhejiang, China, sitting at the head of Hangzhou Bay between Shanghai and Ningbo.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/hangzhou/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt; for current organizers, events, and&#xA;reports. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with&#xA;&lt;code&gt;[Hangzhou]&lt;/code&gt; in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Hangzhou</title>
+				<link>https://community.apache.org/alc/chapters/hangzhou/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/hangzhou/about.html</guid>
+				<description>&lt;p&gt;This wiki is used for ALC Hangzhou Chapter.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Hangzhou&lt;/strong&gt; is the capital and most populous city of &lt;a href=&#34;https://en.wikipedia.org/wiki/Zhejiang&#34;&gt;Zhejiang&lt;/a&gt;, &lt;a href=&#34;https://en.wikipedia.org/wiki/China&#34;&gt;China&lt;/a&gt;. It is located in the northeastern part of the province, sitting at the head of &lt;a href=&#34;https://en.wikipedia.org/wiki/Hangzhou_Bay&#34;&gt;Hangzhou Bay&lt;/a&gt;, which separates &lt;a href=&#34;https://en.wikipedia.org/wiki/Shanghai&#34;&gt;Shanghai&lt;/a&gt; and &lt;a href=&#34;https://en.wikipedia.org/wiki/Ningbo&#34;&gt;Ningbo&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;For more details, please refer &lt;a href=&#34;https://en.wikipedia.org/wiki/Hangzhou&#34;&gt;https://en.wikipedia.org/wiki/Hangzhou&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts and query to discuss with ALC Hangzhou, please contact us with following channels.&lt;/p&gt;&#xA;&lt;p&gt;Email - Send a mail to &lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with &lt;strong&gt;[ALC Hangzhou]&lt;/strong&gt; prefix in subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Hangzhou Events</title>
+				<link>https://community.apache.org/alc/chapters/hangzhou/events.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/hangzhou/events.html</guid>
+				<description>&lt;p&gt;To add a new event, create a child page for the event with an appropriate subject line. And make its entry in the table shown below.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://community.apache.org/alc/chapters/hangzhou/events.html#upcoming&#34;&gt;Upcoming&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://community.apache.org/alc/chapters/hangzhou/events.html#past&#34;&gt;Past&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Child Pages&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;upcoming&#34;&gt;Upcoming &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#upcoming&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;table class=&#34;table table-bordered table-sm&#34;&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;&lt;/th&gt;&#xA;          &lt;th&gt;Event&lt;/th&gt;&#xA;          &lt;th&gt;Date&lt;/th&gt;&#xA;          &lt;th&gt;Summary&lt;/th&gt;&#xA;          &lt;th&gt;Detail Link&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;Bringing Open Source to Zhejiang University&lt;/td&gt;&#xA;          &lt;td&gt;October 2024&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;past&#34;&gt;Past &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#past&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;table class=&#34;table table-bordered table-sm&#34;&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;&lt;/th&gt;&#xA;          &lt;th&gt;Event&lt;/th&gt;&#xA;          &lt;th&gt;Date&lt;/th&gt;&#xA;          &lt;th&gt;Summary&lt;/th&gt;&#xA;          &lt;th&gt;Detail Link&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;First Offline Meetup&lt;/td&gt;&#xA;          &lt;td&gt;May 2024&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;</description>
+			</item>
+			<item>
+				<title>ALC Hangzhou Reports</title>
+				<link>https://community.apache.org/alc/chapters/hangzhou/reports.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/hangzhou/reports.html</guid>
+				<description>&lt;p&gt;This is wiki for reports from ALC Hangzhou submitted to &lt;a href=&#34;http://community.apache.org/&#34;&gt;ComDev&lt;/a&gt;. The report includes details on the activities performed by ALC Chapter and its impact.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Info:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Please create a child page to add a new report.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>ALC Hangzhou Team Meetings</title>
+				<link>https://community.apache.org/alc/chapters/hangzhou/team-meetings.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/hangzhou/team-meetings.html</guid>
+				<description>&lt;p&gt;Meeting bi-weekly Thursday with ALC Beijing at 10:00 pm Beijing Time.&lt;/p&gt;&#xA;&lt;p&gt;What should the Host do：&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Join Meeting is a scheduled link for reusing, no need to create each time&lt;/li&gt;&#xA;&lt;li&gt;Remind others to attend the meeting at 21:30&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Agenda&lt;/li&gt;&#xA;&lt;li&gt;Meeting link&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;Do meeting minutes as follows&lt;/li&gt;&#xA;&lt;li&gt;Send the Note to attendees.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;Please check out the meeting minutes.&lt;/p&gt;&#xA;&lt;h2 id=&#34;may-10th2024-friday&#34;&gt;May 10th，2024， Friday &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#may-10th2024-friday&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Time: 9:00 PM (Beijing Time)&lt;/p&gt;&#xA;&lt;p&gt;Join Meeting: &lt;a href=&#34;https://meeting.tencent.com/dm/T1CEfpF6GuTF&#34;&gt;https://meeting.tencent.com/dm/T1CEfpF6GuTF&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Host：Jun Liu&lt;/p&gt;&#xA;&lt;p&gt;Attendees: Nadia Bo Jiang, Willem Jiang, Yu Li, Richard Sikang Bian, Xin Wang, Xiaocui Lin, Amber Rong Wang, Fen Dong, Ming Cheng, Zhongming Hua, Huxing Zhang, Jark Wu, Heqing Jiang&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Indore</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;Indore is a city in west-central India, repeatedly ranked as India&amp;rsquo;s cleanest city in the Swachh Survekshan surveys.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/indore/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt; for current organizers, events, and&#xA;reports. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with&#xA;&lt;code&gt;[Indore]&lt;/code&gt; in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Indore</title>
+				<link>https://community.apache.org/alc/chapters/indore/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/indore/about.html</guid>
+				<description>&lt;p&gt;This wiki is used for ALC Indore Chapter.&lt;/p&gt;&#xA;&lt;p&gt;Indore is a city in west-central India. Indore has been ranked as India’s cleanest city 6 years in a row as per the Swachh Survekshan for the years 2017 to 2022.&lt;/p&gt;&#xA;&lt;p&gt;For more details, please refer &lt;a href=&#34;https://en.wikipedia.org/wiki/Indore&#34;&gt;https://en.wikipedia.org/wiki/Indore&lt;/a&gt;&lt;/p&gt;&#xA;&lt;img src=&#34;https://community.apache.org/alc/attachments/chapters/indore/ALC---Avatar---Indor-Chapter.png&#34; alt=&#34;ALC - Avatar - Indor Chapter.png&#34; height=&#34;250&#34;&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts and query to discuss with ALC Indore, please contact us with following channels.&lt;/p&gt;&#xA;&lt;p&gt;Email - Send a mail to &lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with &lt;strong&gt;[ALC Indore]&lt;/strong&gt; prefix in subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Indore Team meeting</title>
+				<link>https://community.apache.org/alc/chapters/indore/team-meeting.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/indore/team-meeting.html</guid>
+				<description>&lt;p&gt;Meeting Thursday (biweekly) at 7:00 PM IST.&lt;/p&gt;&#xA;&lt;h2 id=&#34;may-6th-2020&#34;&gt;May 6th, 2020 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#may-6th-2020&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Attendees: Aditya Sharma, Aishvarya Pathak, Aishwary Shrivastava, Dikpal Kanungo, Kaustubh Choudhary, Kirti Arora, Pranay Pandey, Priya Sharma, Rahul Chohal, Saurabh Jain, Saurabh Tiwari, Swapnil M Mane, Vaibhav Jain&lt;/p&gt;&#xA;&lt;p&gt;Agenda&lt;/p&gt;&#xA;&lt;p&gt;To look into the preparations of the 9th May Webinar&lt;/p&gt;&#xA;&lt;p&gt;Notes&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;We need a plan to share it further.&lt;/li&gt;&#xA;&lt;li&gt;Sourabh has shared the event to GDG Indore, its waiting for being moderated&lt;/li&gt;&#xA;&lt;li&gt;We can share the event information with the same content on Whatsapp as well with the interested people&lt;/li&gt;&#xA;&lt;li&gt;Aishwarya Pathak will be sharing the event with GDG Tushar and Savvy&lt;/li&gt;&#xA;&lt;li&gt;The audience must be notified to ask questions chat and not on voice&lt;/li&gt;&#xA;&lt;li&gt;The answers will be given by Aditya, Swapnil, and Priya&lt;/li&gt;&#xA;&lt;li&gt;Send a confirmation mail and message on the phone to the registered audience&lt;/li&gt;&#xA;&lt;li&gt;Send a reminder mail and message at 9:30 am on 9th May&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;april-29th-2020&#34;&gt;April 29th, 2020 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#april-29th-2020&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Attendees: Aditya Sharma, Aishvarya Pathak, Aishwary Shrivastava, Dikpal Kanungo, Kaustubh Choudhary, Kirti Arora, Priya Sharma, Rahul Chohal, Saurabh Jain, Saurabh Tiwari, Swapnil M Mane, Vaibhav Jain&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Islamabad</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;ALC Islamabad was approved in September 2026 and is getting started with&#xA;organizing its first meetups in the Islamabad open source community.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/islamabad/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt;&#xA;for current organizers, events, and reports. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with &lt;code&gt;[ALC]&lt;/code&gt;&#xA;in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Islamabad</title>
+				<link>https://community.apache.org/alc/chapters/islamabad/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/islamabad/about.html</guid>
+				<description>&lt;p&gt;This wiki is used for ALC Islamabad Chapter.&lt;/p&gt;&#xA;&lt;p&gt;[ Provide here an introduction to the City of where your Chapter is located. Population, useful facts etc. ]&lt;/p&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts and query to discuss with ALC Islamabad , please contact us with following channels.&lt;/p&gt;&#xA;&lt;p&gt;Email - Send a mail to &lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with &lt;strong&gt;[ALC Islamabad]&lt;/strong&gt; prefix in subject line.&lt;/p&gt;&#xA;&lt;p&gt;Slack - Please request a Slack account for the &amp;rsquo;the-asf&amp;rsquo; Slack instance and then &lt;a href=&#34;https://s.apache.org/alc-slack-channel&#34;&gt;join the &lt;strong&gt;#alc channel&lt;/strong&gt;.&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Islamabad Events</title>
+				<link>https://community.apache.org/alc/chapters/islamabad/events.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/islamabad/events.html</guid>
+				<description>&lt;p&gt;Events go here!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Islamabad Reports</title>
+				<link>https://community.apache.org/alc/chapters/islamabad/reports.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/islamabad/reports.html</guid>
+				<description>&lt;p&gt;Reports go here!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Islamabad Team Meetings</title>
+				<link>https://community.apache.org/alc/chapters/islamabad/team-meetings.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/islamabad/team-meetings.html</guid>
+				<description>&lt;p&gt;Report here results of any Team Meetings.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Lagos</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;Lagos is a major African financial centre, the economic hub of Nigeria, and among the world&amp;rsquo;s ten fastest-growing cities and urban areas.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/lagos/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt; for current organizers, events, and&#xA;reports. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with&#xA;&lt;code&gt;[Lagos]&lt;/code&gt; in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Lagos</title>
+				<link>https://community.apache.org/alc/chapters/lagos/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/lagos/about.html</guid>
+				<description>&lt;p&gt;This wiki is used for ALC Lagos Chapter.&lt;/p&gt;&#xA;&lt;p&gt;Lagos is a major African financial centre and is the economic hub of Lagos State and Nigeria at large. Lagos is also among the top ten of the worlds fastest growing cities and urban areas.&lt;/p&gt;&#xA;&lt;p&gt;For more details, please refer &lt;a href=&#34;https://en.wikipedia.org/wiki/Lagos&#34;&gt;https://en.wikipedia.org/wiki/Lagos&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts and query to discuss with ALC Indore, please contact us with following channels.&lt;/p&gt;&#xA;&lt;p&gt;Email - Send a mail to &lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with &lt;strong&gt;[ALC Lagos]&lt;/strong&gt; prefix in subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Lagos Events</title>
+				<link>https://community.apache.org/alc/chapters/lagos/events.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/lagos/events.html</guid>
+				<description>&lt;p&gt;To add a new event, create a child page for the event with appropriate subject line. And make its entry in the table shown below.&lt;/p&gt;&#xA;&lt;h2 id=&#34;upcoming&#34;&gt;Upcoming &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#upcoming&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;table class=&#34;table table-bordered table-sm&#34;&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;&lt;/th&gt;&#xA;          &lt;th&gt;Event&lt;/th&gt;&#xA;          &lt;th&gt;Date&lt;/th&gt;&#xA;          &lt;th&gt;Summary&lt;/th&gt;&#xA;          &lt;th&gt;Detail Link&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;past&#34;&gt;Past &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#past&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;table class=&#34;table table-bordered table-sm&#34;&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;&lt;/th&gt;&#xA;          &lt;th&gt;Event&lt;/th&gt;&#xA;          &lt;th&gt;Date&lt;/th&gt;&#xA;          &lt;th&gt;Summary&lt;/th&gt;&#xA;          &lt;th&gt;Detail Link&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;child-pages&#34;&gt;Child Pages &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#child-pages&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;</description>
+			</item>
+			<item>
+				<title>ALC Lagos Reports</title>
+				<link>https://community.apache.org/alc/chapters/lagos/reports.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/lagos/reports.html</guid>
+				<description>&lt;p&gt;This is wiki for reports from ALC Indore submitted to &lt;a href=&#34;http://community.apache.org/&#34;&gt;ComDev&lt;/a&gt;. The report includes details on the activities performed by ALC Chapter and its impact.&lt;br&gt;&#xA;Please create a child page to add a new report.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Lagos Team meeting</title>
+				<link>https://community.apache.org/alc/chapters/lagos/team-meeting.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/lagos/team-meeting.html</guid>
+				<description>&lt;h2 id=&#34;october-7th-2021-thursday&#34;&gt;October 7th, 2021, Thursday &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#october-7th-2021-thursday&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Time:9:00 PM IST&lt;/p&gt;&#xA;&lt;p&gt;Join Meeting: &lt;a href=&#34;https://meet.google.com/arq-ojny-psj&#34;&gt;https://meet.google.com/arq-ojny-psj&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Host: Swapnil M Mane&lt;/p&gt;&#xA;&lt;p&gt;Attendants:&lt;/p&gt;&#xA;&lt;p&gt;Chiamaka Okenwa, Ephraim Anierobi, Swapnil M Mane&lt;/p&gt;&#xA;&lt;p&gt;Agenda:&lt;/p&gt;&#xA;&lt;p&gt;First team meeting - Introduction and getting familiar with various ALC aspects, like&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;ALC Slack&lt;/li&gt;&#xA;&lt;li&gt;Various Pages on the confluence (Events, Roles and Responsibility)&lt;/li&gt;&#xA;&lt;li&gt;Reporting&lt;/li&gt;&#xA;&lt;li&gt;How to plan the events&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>ALC Shanghai</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;Shanghai is one of the world&amp;rsquo;s major centers for finance, business, research, science and technology, manufacturing, transportation, tourism, and culture.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/shanghai/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt; for current organizers, events, and&#xA;reports. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with&#xA;&lt;code&gt;[Shanghai]&lt;/code&gt; in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Shanghai</title>
+				<link>https://community.apache.org/alc/chapters/shanghai/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/shanghai/about.html</guid>
+				<description>&lt;p&gt;This wiki is used for the ALC Shanghai Chapter.&lt;/p&gt;&#xA;&lt;p&gt;Shanghai is one of the world&amp;rsquo;s major centers for finance, business and economics, research, science and technology, manufacturing, transportation, tourism, and culture.&lt;/p&gt;&#xA;&lt;p&gt;For more details, please refer &lt;a href=&#34;https://en.wikipedia.org/wiki/Shanghai&#34;&gt;https://en.wikipedia.org/wiki/Shanghai&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts or queries to discuss with ALC Indore, please contact us via the following channels.&lt;/p&gt;&#xA;&lt;p&gt;Email - Send a mail to &lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with the &lt;strong&gt;[ALC Shanghai]&lt;/strong&gt; prefix in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Shanghai Team meeting</title>
+				<link>https://community.apache.org/alc/chapters/shanghai/team-meeting.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/shanghai/team-meeting.html</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; Please refer &lt;a href=&#34;https://community.apache.org/alc/chapters/beijing/team-meeting/index.html&#34;&gt;ALC Beijing Team meeting&lt;/a&gt; for reference on how to manage the Team meeting page.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>ALC Shenzhen</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;Shenzhen is a major sub-provincial city and one of China&amp;rsquo;s special economic zones — a global center for technology, research, manufacturing, finance, and transportation, home to the world&amp;rsquo;s fourth-busiest container port.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/shenzhen/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt; for current organizers, events, and&#xA;reports. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with&#xA;&lt;code&gt;[Shenzhen]&lt;/code&gt; in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Shenzhen</title>
+				<link>https://community.apache.org/alc/chapters/shenzhen/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/shenzhen/about.html</guid>
+				<description>&lt;p&gt;This wiki is used for ALC Shenzhen Chapter.&lt;/p&gt;&#xA;&lt;p&gt;Shenzhen is a major sub-provincial city and one of the special economic zones of China. Shenzhen is a global center in technology, research, manufacturing, finance, and transportation, and the Port of Shenzhen is the world&amp;rsquo;s fourth busiest container port. For more details, please refer to &lt;a href=&#34;https://en.wikipedia.org/wiki/Shenzhen&#34;&gt;https://en.wikipedia.org/wiki/Shenzhen&lt;/a&gt;&lt;/p&gt;&#xA;&lt;img src=&#34;https://community.apache.org/alc/attachments/chapters/shenzhen/ALC-Shenzhen-Avatar.png&#34; alt=&#34;ALC Shenzhen Avatar.png&#34; height=&#34;250&#34;&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts and query to discuss with ALC Shenzhen, please contact us with following channels.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Shenzhen Reports</title>
+				<link>https://community.apache.org/alc/chapters/shenzhen/reports.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/shenzhen/reports.html</guid>
+				<description>&lt;p&gt;This is wiki for reports from ALC Shenzhen submitted to &lt;a href=&#34;http://community.apache.org/&#34;&gt;ComDev&lt;/a&gt;. The report includes details on the activities performed by ALC Chapter and it&amp;rsquo;s impact.&lt;br&gt;&#xA;Please create a child page to add a new report.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Shenzhen Team meeting</title>
+				<link>https://community.apache.org/alc/chapters/shenzhen/team-meeting.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/shenzhen/team-meeting.html</guid>
+				<description>&lt;p&gt;Add meeting frequency and timing e.g. Meeting Thursday (biweekly) at 7:00 PM IST.&lt;/p&gt;&#xA;&lt;h2 id=&#34;december-31&#34;&gt;December 31 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#december-31&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Conference theme: ALC Shenzhen Meeting&lt;br&gt;&#xA;Meeting time: 2024/12/31 19:00-20:00 (GMT+08:00) China Standard Time - Beijing&lt;br&gt;&#xA;Click the link to join the meeting, or add to the meeting list:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://meeting.tencent.com/dm/P1lRCpI0PIrD&#34;&gt;https://meeting.tencent.com/dm/P1lRCpI0PIrD&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;#TencentConference：437-593-596&lt;/p&gt;&#xA;&lt;p&gt;Moderator: Xue Weiming&lt;/p&gt;&#xA;&lt;p&gt;Attendees :&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Eason, Yu Xiao, Ted Liu, Xue Weiming, Casion Xia, Peace Wong, Enjoy Yin, Binhua Zhang, ZhengYu Chen, Fan He&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Topics &amp;amp; Minutes:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Taipei</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;Taipei is the capital of Taiwan and the home of a vibrant, active open source community.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/taipei/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt; for current organizers, events, and&#xA;reports. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with&#xA;&lt;code&gt;[Taipei]&lt;/code&gt; in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Taipei</title>
+				<link>https://community.apache.org/alc/chapters/taipei/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/taipei/about.html</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://community.apache.org/alc/attachments/chapters/taipei/IMG_7518.jpg&#34; alt=&#34;IMG_7518.jpg&#34; height=&#34;250&#34;&gt;&lt;img src=&#34;https://community.apache.org/alc/attachments/chapters/taipei/IMG_7517.jpg&#34; alt=&#34;IMG_7517.jpg&#34; height=&#34;250&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;This wiki is used for the ALC Taipei Chapter.&lt;/p&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts or queries to discuss with ALC Taipei, please contact us via the following channels.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Email - Send an email to &lt;a href=&#34;mailto:chia7712@gmail.com&#34;&gt;chia7712@gmail.com&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Facebook (for quick chat) - &lt;a href=&#34;https://www.facebook.com/opensource4you&#34;&gt;opensource4you&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Slack - Please create a Slack account using &lt;a href=&#34;https://join.slack.com/t/opensource4you/shared_invite/zt-3585ed66a-8XzY9sjynGFFrkIyK9EbLw&#34;&gt;this invite link&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;getting-started&#34;&gt;Getting Started &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#getting-started&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.facebook.com/share/p/15yTJm1JLd/&#34;&gt;Reflections on Founding the Community&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/opensource4you/readme/blob/main/slides/os4y.pdf&#34;&gt;From Open Source to the World: Influencing Globally from Taiwan (Slides)&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.google.com/search?q=./articles/opensource-contribution-mindset/README.md&#34;&gt;The Right Mindset for Contributing to Open Source Projects&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://chishengliu.com/zh-tw/series/%E9%96%8B%E6%BA%90%E8%B2%A2%E7%8D%BB%E6%96%B0%E6%89%8B%E6%8C%87%E5%8D%97/&#34;&gt;A Beginner&amp;rsquo;s Guide to Open Source Contribution&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>ALC Taipei Events</title>
+				<link>https://community.apache.org/alc/chapters/taipei/events.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/taipei/events.html</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; To add a new event, create a child page for the event with the appropriate subject line. And make it&amp;rsquo;s entry in the table shown below.&lt;br&gt;&#xA;Please refer &lt;a href=&#34;https://community.apache.org/alc/chapters/indore/events/index.html&#34;&gt;ALC Indore Events&lt;/a&gt; for reference.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;upcoming&#34;&gt;Upcoming &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#upcoming&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;table class=&#34;table table-bordered table-sm&#34;&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;&lt;/th&gt;&#xA;          &lt;th&gt;Event&lt;/th&gt;&#xA;          &lt;th&gt;Date&lt;/th&gt;&#xA;          &lt;th&gt;Summary&lt;/th&gt;&#xA;          &lt;th&gt;Detail Link&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;1.&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;2.&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;3.&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;past&#34;&gt;Past &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#past&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;table class=&#34;table table-bordered table-sm&#34;&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;&lt;/th&gt;&#xA;          &lt;th&gt;Event&lt;/th&gt;&#xA;          &lt;th&gt;Date&lt;/th&gt;&#xA;          &lt;th&gt;Summary&lt;/th&gt;&#xA;          &lt;th&gt;Detail Link&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;2.&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;1.&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;</description>
+			</item>
+			<item>
+				<title>ALC Taipei Reports</title>
+				<link>https://community.apache.org/alc/chapters/taipei/reports.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/taipei/reports.html</guid>
+				<description>&lt;p&gt;This is wiki for quarterly reports from ALC Taipei submitted to &lt;a href=&#34;http://community.apache.org/&#34;&gt;ComDev&lt;/a&gt;. The report includes details on the activities performed by ALC Chapter and it&amp;rsquo;s impacts.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; Please create a child page to add a new report. Please refer &lt;a href=&#34;https://community.apache.org/alc/chapters/indore/reports/index.html&#34;&gt;ALC Indore Reports&lt;/a&gt; for reference.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>ALC Taipei Team meeting</title>
+				<link>https://community.apache.org/alc/chapters/taipei/team-meeting.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/taipei/team-meeting.html</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; Please refer &lt;a href=&#34;https://community.apache.org/alc/chapters/beijing/team-meeting/index.html&#34;&gt;ALC Beijing Team meeting&lt;/a&gt; for reference on how to manage the Team meeting page.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>ALC Warsaw</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;Warsaw is the capital of Poland, an alpha global city and a significant cultural, political, and economic hub; its historic old town is a UNESCO World Heritage Site.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/warsaw/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt; for current organizers, events, and&#xA;reports. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with&#xA;&lt;code&gt;[Warsaw]&lt;/code&gt; in the subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Warsaw</title>
+				<link>https://community.apache.org/alc/chapters/warsaw/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/warsaw/about.html</guid>
+				<description>&lt;img src=&#34;https://community.apache.org/alc/attachments/chapters/warsaw/ALC---Avatar---Warsaw-Chapter.png&#34; alt=&#34;ALC - Avatar - Warsaw Chapter.png&#34; height=&#34;150&#34;&gt;&#xA;&lt;p&gt;This wiki is used for &lt;a href=&#34;https://community.apache.org/alc/about.html&#34;&gt;Apache Local Community&lt;/a&gt; - &lt;strong&gt;ALC Warsaw&lt;/strong&gt; &lt;strong&gt;Chapter&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Warsaw is the capital of Poland. Warsaw is an alpha global city a major international tourist destination, and a significant cultural, political and economic hub.&lt;br&gt;&#xA;Its historical old town was designated a UNESCO World Heritage Site.&lt;/p&gt;&#xA;&lt;p&gt;For more details, please refer &lt;a href=&#34;https://en.wikipedia.org/wiki/Warsaw&#34;&gt;https://en.wikipedia.org/wiki/Warsaw&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts and queries to discuss with ALC Warsaw, please contact us with following channels.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Warsaw Team meeting</title>
+				<link>https://community.apache.org/alc/chapters/warsaw/team-meeting.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/warsaw/team-meeting.html</guid>
+				<description>&lt;p&gt;This wiki is for ALC Warsaw Team meeting notes.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Info:&lt;/strong&gt; Please refer &lt;a href=&#34;https://community.apache.org/alc/chapters/beijing/team-meeting/index.html&#34;&gt;to ALC Beijing Team meeting&lt;/a&gt; for reference.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h3 id=&#34;june-30th-2020&#34;&gt;June 30th, 2020 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#june-30th-2020&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;p&gt;Connection details: &lt;a href=&#34;https://meet.google.com/skr-dwwk-xay&#34;&gt;https://meet.google.com/skr-dwwk-xay&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Attendees:&lt;/p&gt;&#xA;&lt;p&gt;Notes:&lt;/p&gt;&#xA;&lt;h3 id=&#34;may-19th-2020&#34;&gt;May 19th, 2020 &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#may-19th-2020&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;p&gt;Connection details: &lt;a href=&#34;https://meet.google.com/skr-dwwk-xay&#34;&gt;https://meet.google.com/skr-dwwk-xay&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Attendees: Swapnil M Mane, Tomek Urbaszek, Andrzej Białecki, Jarek Potiuk, Kamil Breguła, Priya Sharma&lt;/p&gt;&#xA;&lt;p&gt;Notes:&lt;/p&gt;&#xA;&lt;p&gt;Upcoming meetup:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;ALC Warsaw Meetup #2&lt;/li&gt;&#xA;&lt;li&gt;Short intro to ASF values (Jarek)&lt;/li&gt;&#xA;&lt;li&gt;Justyna Grzywaczyk - “Recruiting to the Open Source projects – What to remember about?”&lt;/li&gt;&#xA;&lt;li&gt;Filip from Google Cloud Composer (Warsaw based)&lt;/li&gt;&#xA;&lt;li&gt;Tool: zoom or lightstream (Tomek will do research)&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;Action points:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Xi&#39;an</title>
+				<link>https://community.apache.org/alc/chapters/xian/about.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/xian/about.html</guid>
+				<description>&lt;p&gt;This wiki is used for ALC Xi&amp;rsquo;an Chapter.&lt;/p&gt;&#xA;&lt;p&gt;Xi&amp;rsquo;an is the capital of &lt;a href=&#34;https://en.wikipedia.org/wiki/Shaanxi&#34;&gt;Shaanxi Province&lt;/a&gt;. A &lt;a href=&#34;https://en.wikipedia.org/wiki/Sub-provincial_division#Sub-provincial_municipalities&#34;&gt;subprovincial city&lt;/a&gt; on the &lt;a href=&#34;https://en.wikipedia.org/wiki/Guanzhong&#34;&gt;Guanzhong Plain&lt;/a&gt;,&lt;sup&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Xi%27an#cite_note-6&#34;&gt;[6]&lt;/a&gt;&lt;/sup&gt; the city is the third most populous city in &lt;a href=&#34;https://en.wikipedia.org/wiki/Western_China&#34;&gt;Western China&lt;/a&gt;, after &lt;a href=&#34;https://en.wikipedia.org/wiki/Chongqing&#34;&gt;Chongqing&lt;/a&gt; and &lt;a href=&#34;https://en.wikipedia.org/wiki/Chengdu&#34;&gt;Chengdu&lt;/a&gt;, as well as the most populous city in &lt;a href=&#34;https://en.wikipedia.org/wiki/Northwest_China&#34;&gt;Northwest China&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;For more details, please refer &lt;a href=&#34;https://en.wikipedia.org/wiki/Xi%27an&#34;&gt;https://en.wikipedia.org/wiki/Xi%27an&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;contact-us&#34;&gt;Contact Us &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#contact-us&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;If you have any thoughts and query to discuss with ALC Xi&amp;rsquo;an, please contact us with following channels.&lt;/p&gt;&#xA;&lt;p&gt;Email - Send a mail to &lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with &lt;strong&gt;[ALC Xi&amp;rsquo;an]&lt;/strong&gt; prefix in subject line.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ALC Xi&#39;an Events</title>
+				<link>https://community.apache.org/alc/chapters/xian/events.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/xian/events.html</guid>
+				<description>&lt;p&gt;To add a new event, create a child page for the event with an appropriate subject line. And make its entry in the table shown below.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Upcoming&lt;/li&gt;&#xA;&lt;li&gt;Past&lt;/li&gt;&#xA;&lt;li&gt;Child Pages&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;upcoming&#34;&gt;Upcoming &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#upcoming&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;table class=&#34;table table-bordered table-sm&#34;&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;&lt;/th&gt;&#xA;          &lt;th&gt;Event&lt;/th&gt;&#xA;          &lt;th&gt;Date&lt;/th&gt;&#xA;          &lt;th&gt;Summary&lt;/th&gt;&#xA;          &lt;th&gt;Detail Link&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;past&#34;&gt;Past &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#past&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;table class=&#34;table table-bordered table-sm&#34;&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;&lt;/th&gt;&#xA;          &lt;th&gt;Event&lt;/th&gt;&#xA;          &lt;th&gt;Date&lt;/th&gt;&#xA;          &lt;th&gt;Summary&lt;/th&gt;&#xA;          &lt;th&gt;Detail Link&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;          &lt;td&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;</description>
+			</item>
+			<item>
+				<title>ALC Xi&#39;an Reports</title>
+				<link>https://community.apache.org/alc/chapters/xian/reports.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/xian/reports.html</guid>
+				<description>&lt;p&gt;This is wiki for reports from ALC Xi&amp;rsquo;an submitted to &lt;a href=&#34;http://community.apache.org/&#34;&gt;ComDev&lt;/a&gt;. The report includes details on the activities performed by ALC Chapter and its impact.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Info:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Please create a child page to add a new report.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>ALC Xi&#39;an Team Meetings</title>
+				<link>https://community.apache.org/alc/chapters/xian/team-meetings.html</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://community.apache.org/alc/chapters/xian/team-meetings.html</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>ALC Xi’an</title>
+				<link></link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>&lt;p&gt;Xi&amp;rsquo;an is the capital of Shaanxi Province, a subprovincial city on the Guanzhong Plain and the most populous city in Northwest China.&lt;/p&gt;&#xA;&lt;p&gt;See the &lt;a href=&#34;https://community.apache.org/alc/chapters/xian/about.html&#34;&gt;chapter&amp;rsquo;s page&lt;/a&gt; for current organizers, events, and&#xA;reports. To reach the chapter, email&#xA;&lt;a href=&#34;mailto:dev@community.apache.org&#34;&gt;dev@community.apache.org&lt;/a&gt; with&#xA;&lt;code&gt;[Xi’an]&lt;/code&gt; in the subject line.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
