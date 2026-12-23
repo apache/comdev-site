@@ -195,9 +195,7 @@ to review the email archives.
 
 Let the Vote thread run for one week.
 
-A positive result is achieved when there are at least 3 +1 votes and no vetoes,
-as per the [ASF voting process
-document](https://apache.org/foundation/voting).
+Follow your PMC's documented rule for electing people, if it has one. Many projects require at least three binding +1 votes and no -1 votes. If there is no documented rule, the [ASF voting process](https://www.apache.org/foundation/voting.html) default for procedural votes (simple majority) applies: more binding +1 votes than -1 votes, and a -1 is not a veto (vetoes apply only to code modifications). Even then, a vote should have at least three binding +1 votes to show PMC support, and any -1 should be discussed and, if possible, resolved before inviting the person.
 
 ### Announcing results
 
