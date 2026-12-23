@@ -18,13 +18,13 @@ You are welcome to participate in any WG that interests you, by
 emailing
 [dev@community.apache.org](https://lists.apache.org/list.html?dev@community.apache.org)
 and introducing yourself, or by the mechanism defined in the individual
-WG's README.
+WG's page.
 
 ## Active working groups
 
-* [ambassadors](/ambassadors/): Supporting a network of project ambassadors to amplify the news about their products and services.
-* [roundtables](/roundtables/): Encouraging and supporting meetings on subjects of interest that cross project boundaries
-* [website](/website/): Maintenance and expansion of the ComDev website.
+* [ambassadors](workinggroups/ambassadors/): Supporting a network of project ambassadors to amplify the news about their products and services.
+* [roundtables](workinggroups/roundtables/): Encouraging and supporting meetings on subjects of interest that cross project boundaries
+* [website](workinggroups/website/): Maintenance and expansion of the ComDev website.
 
 
 ## Proposed working groups
