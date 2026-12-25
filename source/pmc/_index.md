@@ -41,10 +41,7 @@ for a time, to take the role of secretary and spokesperson.
 
 ## Voting
 
-While PMCs decide most project actions by discussion and consensus,
-there are situations in which a vote is necessary. You can
-read more about voting on the [ASF main
-website](https://apache.org/foundation/voting.html).
+While PMCs decide most project actions by discussion and consensus, there are situations in which a vote is necessary. See the [decision-making guide](/committers/decisionMaking.html#voting) and the [ASF voting process](https://www.apache.org/foundation/voting.html) for details.
 
 ## Infrastructure services
 

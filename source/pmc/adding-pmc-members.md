@@ -84,9 +84,7 @@ becomes obvious that we should invite them. This encourages them and keeps
 them enthusiastic. If we leave it too long, then we risk them becoming
 disillusioned.
 
-Let the Vote thread run for one week.
-
-Follow your PMC's documented rule for electing people, if it has one. Many projects require at least three binding +1 votes and no -1 votes. If there is no documented rule, the [ASF voting process](https://www.apache.org/foundation/voting.html) default for procedural votes (simple majority) applies: more binding +1 votes than -1 votes, and a -1 is not a veto (vetoes apply only to code modifications). Even then, a vote should have at least three binding +1 votes to show PMC support, and any -1 should be discussed and, if possible, resolved before inviting the person.
+Let the Vote thread run for at least 72 hours (many projects use one week), and tally the result according to the [election voting guidelines](/committers/decisionMaking.html#electing-committers-and-pmc-members).
 
 ### Invitation and welcome
 

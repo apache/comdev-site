@@ -66,6 +66,12 @@ indicate that a formal vote has been requested.
 
 When the vote is complete, usually the person requesting the vote publishes the results in the same email thread where the vote was conducted.
 
+### Electing committers and PMC members
+
+Allow enough time for PMC members across time zones to participate. Formal votes generally run for at least 72 hours, and many projects let election votes run for one week.
+
+Follow your PMC's documented rule for electing people, if it has one. Many projects require at least three binding +1 votes and no -1 votes. If there is no documented rule, the [ASF voting process][14] default for procedural votes (simple majority) applies: more binding +1 votes than -1 votes, and a -1 is not a veto (vetoes apply only to code modifications). Even then, a vote should have at least three binding +1 votes to show PMC support, and any -1 should be discussed and, if possible, resolved before inviting the person.
+
   [10]: https://www.apache.org/foundation/glossary.html#LazyConsensus
   [11]: /committers/consensusBuilding.html
-  [14]: https://www.apache.org/foundation/voting
+  [14]: https://www.apache.org/foundation/voting.html

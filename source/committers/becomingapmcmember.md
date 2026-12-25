@@ -121,13 +121,10 @@ Each PMC handles the process for adding members to itself. They all generally fo
 
 1. **Discussion** — A PMC member proposes the candidate on the private@
    mailing list, citing specific contributions and behaviors.
-2. **Vote** — If discussion is positive, a formal [VOTE] thread is opened. It runs for at least 72 hours (some projects use one week). It follows the PMC's documented rule if it has one (many projects require at least three binding +1 votes and no -1 votes); otherwise, the [ASF voting process](https://www.apache.org/foundation/voting.html) default for procedural votes applies (simple majority: more binding +1 votes than -1 votes, where a -1 is not a veto), though a vote should still have at least three binding +1 votes to show PMC support, and any -1 should be discussed and, if possible, resolved.
-3. **Board notification** — Unlike adding a committer, [new PMC members
-   require notification to the ASF Board (board@apache.org). The Board
-   has 72 hours to raise objections](https://community.apache.org/pmc/adding-pmc-members.html) (rare in practice).
-4. **Invitation** — The PMC invites the candidate privately and the candidate may accept or
-   decline.
-. **Announcement** — If the candidate accepts, the PMC announces the new PMC member on the project's dev@ list.
+2. **Vote** — If discussion is positive, the PMC opens a formal `[VOTE]` thread following the [election voting guidelines](/committers/decisionMaking.html#electing-committers-and-pmc-members).
+3. **Invitation** — After a positive vote, the PMC invites the candidate privately and the candidate may accept or decline.
+4. **Roster update and Board notice** — Once the candidate accepts, the PMC updates the official PMC roster (typically via Whimsy), which automatically sends a `[NOTICE]` email to the ASF Board and the project's `private@` list; see the [PMC guide](https://www.apache.org/dev/pmc.html#newpmcmember) for details.
+5. **Announcement** — The PMC announces the new PMC member on the project's `dev@` list.
 
 You cannot nominate yourself. The existing PMC decides when a committer
 is ready for this responsibility.
