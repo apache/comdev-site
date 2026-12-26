@@ -597,7 +597,7 @@
 				<link>https://community.apache.org/pmc/adding-pmc-members.html</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://community.apache.org/pmc/adding-pmc-members.html</guid>
-				<description>&lt;h1 id=&#34;adding-pmc-members&#34;&gt;Adding PMC members &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#adding-pmc-members&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h1&gt;&#xA;&lt;p&gt;This document describes a typical ASF project&amp;rsquo;s process for handling the&#xA;vote to add a new PMC (Project Management Committee) member - when it is&#xA;separate from voting to add the person as a committer.&lt;/p&gt;&#xA;&lt;p&gt;Links to templates mentioned in the process appear [#NewPMCMember-EmailTemplates](later in&#xA;this document). If your PMC automatically adds committers as PMC members, follow the process&#xA;for doing both at the same time in the &lt;a href=&#34;https://community.apache.org/pmc/adding-committers.html&#34;&gt;New&#xA;committer&lt;/a&gt; advice.&lt;/p&gt;</description>
+				<description>&lt;h1 id=&#34;adding-pmc-members&#34;&gt;Adding PMC members &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#adding-pmc-members&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h1&gt;&#xA;&lt;p&gt;This document describes a typical ASF project&amp;rsquo;s process for handling the&#xA;vote to add a new PMC (Project Management Committee) member - when it is&#xA;separate from voting to add the person as a committer.&lt;/p&gt;&#xA;&lt;p&gt;Links to templates mentioned in the process appear &lt;a href=&#34;https://community.apache.org/pmc/adding-pmc-members.html#NewPMCMember-EmailTemplates&#34;&gt;later in this document&lt;/a&gt;. If your PMC automatically adds committers as PMC members, follow the process&#xA;for doing both at the same time in the &lt;a href=&#34;https://community.apache.org/pmc/adding-committers.html&#34;&gt;New&#xA;committer&lt;/a&gt; advice.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>ALC  Beijing First Meetup: The Roadblocks  on open source  Journey?</title>
@@ -1676,13 +1676,6 @@
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://community.apache.org/alc/chapters/indore/events/the-apache-day-28-september-2019.html</guid>
 				<description>&lt;h2 id=&#34;agenda&#34;&gt;Agenda &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#agenda&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;ALC Indore is organizing &amp;lsquo;The Apache Day&amp;rsquo; event for student community at &lt;a href=&#34;https://www.piemr.edu.in/&#34;&gt;Prestige Institute of Engineering Management &amp;amp; Research&lt;/a&gt; institute on 28 September 2019 in Indore, India.&lt;/p&gt;&#xA;&lt;p&gt;The event is planned into two parts.&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Session on Open-Source and The Apache Way (Duration 1 - 1.5 hours)&lt;/li&gt;&#xA;&lt;li&gt;Workshop (work with 8 students for the whole day and help them to make their first contribution to Apache project)&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h3 id=&#34;1-session-on-the-open-source-and-the-apache-way&#34;&gt;1. Session on the Open-Source and The Apache Way &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#1-session-on-the-open-source-and-the-apache-way&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;p&gt;A session is delivered in the morning to all the students of Computer Science and IT stream. It will include following topics.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>TLP Board Reports</title>
-				<link>https://community.apache.org/boardreport.html</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://community.apache.org/boardreport.html</guid>
-				<description>&lt;h1 id=&#34;tlp-board-reports&#34;&gt;TLP board reports &lt;a class=&#34;headerlink&#34; title=&#34;Permalink&#34; href=&#34;#tlp-board-reports&#34;&gt;&amp;para;&lt;/a&gt;&lt;/h1&gt;&#xA;&lt;p&gt;For complete details about what should be in ASF project (TLP) board reports, including instructions on using the handy Reporter tool, please see:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://apache.org/foundation/board/reporting&#34;&gt;https://apache.org/foundation/board/reporting&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Use the Comdev Issue Tracker For GSoC Tasks</title>
