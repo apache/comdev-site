@@ -9,8 +9,7 @@ This document describes a typical ASF project's process for handling the
 vote to add a new PMC (Project Management Committee) member - when it is
 separate from voting to add the person as a committer.
 
-Links to templates mentioned in the process appear [#NewPMCMember-EmailTemplates](later in 
-this document). If your PMC automatically adds committers as PMC members, follow the process
+Links to templates mentioned in the process appear [later in this document](#NewPMCMember-EmailTemplates). If your PMC automatically adds committers as PMC members, follow the process
 for doing both at the same time in the [New 
 committer](https://community.apache.org/pmc/adding-committers.html) advice.
 
@@ -31,14 +30,14 @@ explain different roles.
 
 If they accept, then:
 
-1. If the new PMC member is already is already a committer, and they have an Apache ID, grant them appropriate PMC privileges. Use the 
+1. If the new PMC member is already a committer, and they have an Apache ID, grant them appropriate PMC privileges. Use the 
    [committee roster tool](https://whimsy.apache.org/roster/committee/) (or
    [ppmc roster tool](https://whimsy.apache.org/roster/ppmc/) for
    incubating projects) on Whimsy to update the roster.
 1. Announce the new PMC member. (Use [this
    template](/templates/pmc-member-announce.txt).)
 
-<span id="#NewPMCMemberGuidelines"></span>
+<span id="NewPMCMemberGuidelines"></span>
 ## Guidelines for inviting a new PMC member
 
 Frequently adding members to your project's PMC helps to ensure the
@@ -101,9 +100,10 @@ Other notes about the process are available on the main [Apache site](https://ww
 <span id="NewPMCMember-EmailTemplates"></span>
 ## Email Templates
 
+* [PMC member discussion](/templates/pmc-member-discuss.txt)
 * [PMC member vote](/templates/pmc-member-vote.txt)
 * [PMC member vote results](/templates/pmc-member-results.txt)
 * [PMC member invitation](/templates/pmc-member-invite.txt)
-* [PMC member announcmement](/templates/pmc-member-announce.txt)
+* [PMC member announcement](/templates/pmc-member-announce.txt)
 * [PMC member welcome](/templates/pmc-member-welcome.txt)
 

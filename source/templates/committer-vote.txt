@@ -11,9 +11,9 @@ so there, rather than in this VOTE thread.
 [0] Abstain
 [-1] No, do not add this committer
 
-Voting ends one week from today, i.e. midnight UTC on YYYY-MM-DD
+Voting ends [at least 72 hours / one week] from today, i.e. midnight UTC on YYYY-MM-DD
 https://www.timeanddate.com/counters/customcounter.html?year=YYYY&month=MM&day=DD
 
 See voting guidelines at
-https://community.apache.org/pmc/adding-committers.html
+https://community.apache.org/committers/decisionMaking.html#electing-committers-and-pmc-members
 
