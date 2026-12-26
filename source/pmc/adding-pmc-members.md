@@ -84,7 +84,7 @@ becomes obvious that we should invite them. This encourages them and keeps
 them enthusiastic. If we leave it too long, then we risk them becoming
 disillusioned.
 
-Let the Vote thread run for at least 72 hours (many projects use one week), and tally the result according to the [election voting guidelines](/committers/decisionMaking.html#electing-committers-and-pmc-members).
+Let the Vote thread run for at least 72 hours (many projects use one week), and tally the result according to the [PMC election voting guidelines](/committers/decisionMaking.html#electing-committers-and-pmc-members).
 
 ### Invitation and welcome
 

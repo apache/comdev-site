@@ -193,7 +193,7 @@ template](/templates/committer-pmc-vote.txt) instead.
 Start a separate [VOTE] thread for each new person. This makes it much easier
 to review the email archives.
 
-Let the Vote thread run for at least 72 hours (many projects use one week), and tally the result according to the [election voting guidelines](/committers/decisionMaking.html#electing-committers-and-pmc-members).
+Let the Vote thread run for at least 72 hours (many projects use one week), and tally the result according to the [committer election voting guidelines](/committers/decisionMaking.html#electing-committers-and-pmc-members).
 
 ### Announcing results
 

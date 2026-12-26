@@ -121,7 +121,7 @@ Each PMC handles the process for adding members to itself. They all generally fo
 
 1. **Discussion** — A PMC member proposes the candidate on the private@
    mailing list, citing specific contributions and behaviors.
-2. **Vote** — If discussion is positive, the PMC opens a formal `[VOTE]` thread following the [election voting guidelines](/committers/decisionMaking.html#electing-committers-and-pmc-members).
+2. **Vote** — If discussion is positive, the PMC opens a formal `[VOTE]` thread following the [PMC election voting guidelines](/committers/decisionMaking.html#electing-committers-and-pmc-members).
 3. **Invitation** — After a positive vote, the PMC invites the candidate privately and the candidate may accept or decline.
 4. **Roster update and Board notice** — Once the candidate accepts, the PMC updates the official PMC roster (typically via Whimsy), which automatically sends a `[NOTICE]` email to the ASF Board and the project's `private@` list; see the [PMC guide](https://www.apache.org/dev/pmc.html#newpmcmember) for details.
 5. **Announcement** — The PMC announces the new PMC member on the project's `dev@` list.
