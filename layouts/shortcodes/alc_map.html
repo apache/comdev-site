@@ -38,8 +38,8 @@
     </p>
     <button type="button" id="alc-map-load"
             style="cursor: pointer; padding: 0.5em 1.1em; font-size: 1em;
-                   border: 1px solid #888; border-radius: 4px;
-                   background: #4caf50; color: #fff;">
+                   border: 1px solid var(--asf-purple); border-radius: 4px;
+                   background: var(--asf-purple); color: #fff;">
       Load the map
     </button>
     <label style="margin-top: 0.9em; font-size: 0.85em; color: #555;">
@@ -173,7 +173,7 @@
     chapters.forEach(function (c) {
       // Dormant takes visual precedence so stale chapters stand out and
       // invite someone to revive them.
-      var color = c.dormant ? colors.dormant : (colors[c.status] || "#4caf50");
+      var color = c.dormant ? colors.dormant : (colors[c.status] || "#7c297d");
       var marker = L.marker([c.lat, c.lon], {
         icon: pinIcon(color), title: c.name, alt: c.name
       }).addTo(map);

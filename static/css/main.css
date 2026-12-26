@@ -1,3 +1,83 @@
+/* ASF brand palette, from the ASF Brand Guidelines (December 2025), page 11:
+   https://www.apache.org/foundation/press/kit/ApacheFoundation_StyleGuide.pdf
+   Check WCAG AA contrast before using red, orange or yellow for text. */
+:root {
+  --asf-purple: #7c297d;
+  --asf-navy: #28265e;
+  --asf-light-blue: #dce8f2;
+  --asf-red: #d22128;
+  --asf-orange: #dd552c;
+  --asf-yellow: #f79a23;
+}
+
+a {
+  color: var(--asf-purple);
+}
+
+a:hover {
+  color: var(--asf-navy);
+}
+
+/* Purple is close to the text color, so links in running text need an underline. */
+main p a,
+main li a,
+main dt a,
+main dd a,
+main td a {
+  text-decoration: underline;
+}
+
+code {
+  color: var(--asf-red);
+}
+
+.text-primary {
+  color: var(--asf-purple) !important;
+}
+
+.border-primary {
+  border-color: var(--asf-purple) !important;
+}
+
+.badge-secondary {
+  background-color: var(--asf-navy);
+}
+
+.badge-warning {
+  color: var(--asf-navy);
+  background-color: var(--asf-yellow);
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: var(--asf-navy);
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link:focus,
+.navbar-dark .navbar-nav .show > .nav-link {
+  color: var(--asf-purple);
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  color: var(--asf-navy);
+  background-color: var(--asf-light-blue);
+}
+
+.dropdown-item:active {
+  color: #fff;
+  background-color: var(--asf-purple);
+}
+
+/* The "disabled" items are section labels in the menus. */
+.dropdown-item.disabled {
+  color: var(--asf-purple);
+}
+
+#search {
+  --pagefind-ui-primary: var(--asf-purple);
+}
+
 main.cd-main {
   padding-top: 4.5rem;
 }
@@ -5,18 +85,20 @@ main.cd-main {
 footer.page-footer {
   bottom: 0;
   color: #fff;
+  background-color: var(--asf-navy);
 }
 
 footer.page-footer a {
-  color: #000000;
+  color: var(--asf-light-blue);
+  text-decoration: underline;
 }
 footer.page-footer a:hover {
-  color: #000000;
+  color: #fff;
 }
 
 footer.page-footer .footer-copyright {
   overflow: hidden;
-  color: rgba(255,255,255,0.6);
+  color: #fff;
   background-color: rgba(0,0,0,0.2);
 }
 
@@ -58,11 +140,11 @@ ul.tags-list {
   margin-top: 0.25rem;
   padding-left: 0.25rem;
   padding-right: 0.25rem;
-  background-color: var(--light);
+  background-color: var(--asf-light-blue);
 }
 
 .homepage-hero {
-  background-color: var(--light);
+  background-color: var(--asf-light-blue);
   padding: 1rem;
 }
 
@@ -74,9 +156,9 @@ ul.tags-list {
 
 .help-wanted {
   padding: 1rem;
-  border-left: solid var(--gray) 1px;
+  border-left: solid var(--asf-purple) 1px;
   font-size: 90%;
-  background-color: var(--light);
+  background-color: var(--asf-light-blue);
 }
 
 .historical {
@@ -91,11 +173,6 @@ volunteers-list .projects {
   display: block;
   font-size: 80%;
   margin-left: 2em;
-}
-
-volunteers-list a.name,
-volunteers-list a:visited.name {
-  color:#00008b;
 }
 
 volunteers-list li {
