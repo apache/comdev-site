@@ -62,6 +62,7 @@ operate in ways that are largely similar to these processes.
   * [Handling cryptography][18] in an Apache Release
   * [Source Headers and NOTICE][19] Files
   * [Distribution best practices][20]
+* [Mailing list configuration](/committers/mailing-list-configuration.html) for managing GitHub, issue tracker, and CI notifications
 * [ASF Developer section sitemap][21]
 
 ## Assisting with project management and marketing

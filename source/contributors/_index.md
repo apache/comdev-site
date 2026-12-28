@@ -134,36 +134,8 @@ or through the [lists.apache.org web
 interface](https://lists.apache.org/lists.html?dev@community.apache.org).
 
 
-<!--
-
-Editorial Note: This is useful content, but doesn't belong here. Commenting out
-for now, but need to move at some point. Probably belongs under /pmc/ ? --RCB
-
-## Project Independence And Policies
-
-While not all ASF projects practice all aspects of the Apache Way in the 
-same way, there are a number of rules that ASF projects must follow – things
-like complying with PMC [release voting][2], [legal policy][3], [brand policy][4], 
-using [mailing lists][5], etc., which are [documented in various places][6]. 
-
-One of these invariant rules is that projects are managed
-independently of any commercial interests. The goal is to create an
-environment in which all participants are equal and thus have an equal
-opportunity to contribute to and benefit from our software, regardless
-of motivation or financial objectives. This is discussed in more detail
-in our document [Project Independence][7].
-
--->
-
 <!-- Links -->
-  [1]: /newcomers/
-  [2]: https://www.apache.org/legal/release-policy.html
-  [3]: https://www.apache.org/legal/
-  [4]: https://www.apache.org/foundation/marks/
-  [5]: https://www.apache.org/dev/#mail
-  [6]: /blog/what_makes_apache_projects_different
-  [7]: /projectIndependence.html
-  [8]: /contributors/etiquette
+  [8]: /contributors/etiquette.html
   [9]: https://www.apache.org/foundation/how-it-works.html
   [10]: /newbiefaq.html#websitecms
   [11]: https://lists.apache.org/
