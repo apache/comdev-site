@@ -10,11 +10,11 @@
 	<meta property="og:site_name" content="ASF Community Development">
 	<meta property="og:title" content="Mailing lists">
 	<meta property="og:description" content="The ASF has a long tradition of using mailing lists as the primary communication format in projects. This is not merely because we’ve always done it that way, but is an intentional decision for the health and sustainability of our communities.
-Inclusion and transparency Subscribing to a list Other communication channels Mailing list etiquette Meaningful subject lines Inline vs top-posting HTML and “rich text” messages Write so people will understand Mailing list configuration Configuring where to send things Configuring the subject lines of the emails being sent Conclusion Inclusion and transparency ¶ Mailing lists ensure that all members of the community can participate in discussions and decision-making, regardless of their time zone or availability, whereas synchronous communication platforms (IRC, Slack, Discord, etc.) benefit only those who are online, and in the channel, at the time of the conversation.">
+Inclusion and transparency Subscribing to a list Other communication channels Mailing list etiquette Meaningful subject lines Inline vs top-posting HTML and “rich text” messages Write so people will understand Mailing list configuration Inclusion and transparency ¶ Mailing lists ensure that all members of the community can participate in discussions and decision-making, regardless of their time zone or availability, whereas synchronous communication platforms (IRC, Slack, Discord, etc.) benefit only those who are online, and in the channel, at the time of the conversation.">
 	<meta property="og:locale" content="en">
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="contributors">
-		<meta property="article:modified_time" content="2026-11-14T10:58:14-04:00">
+		<meta property="article:modified_time" content="2026-12-26T23:19:28+08:00">
 		<meta property="article:tag" content="Communication">
 		<meta property="article:tag" content="Mailing-Lists">
 		<meta property="article:tag" content="Etiquette">
@@ -24,8 +24,8 @@ Inclusion and transparency Subscribing to a list Other communication channels Ma
   <title>Apache Community Development - Mailing lists</title>
 
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <link href="/css/main.css" rel="stylesheet" media="screen">
   <link href="/css/bootstrap.min.css" rel="stylesheet" media="screen">
+  <link href="/css/main.css" rel="stylesheet" media="screen">
   <link href="/_pagefind/pagefind-ui.css" rel="stylesheet">
   <style>
       .footer {
@@ -222,13 +222,7 @@ and sustainability of our communities.</p>
         <li><a href="#write-so-people-will-understand">Write so people will understand</a></li>
       </ul>
     </li>
-    <li><a href="#mailing-list-configuration">Mailing list configuration</a>
-      <ul>
-        <li><a href="#configuring-where-to-send-things">Configuring where to send things</a></li>
-        <li><a href="#configuring-the-subject-lines-of-the-emails-being-sent">Configuring the subject lines of the emails being sent</a></li>
-        <li><a href="#conclusion">Conclusion</a></li>
-      </ul>
-    </li>
+    <li><a href="#mailing-list-configuration">Mailing list configuration</a></li>
   </ul>
 </nav>
 <h2 id="inclusion-and-transparency">Inclusion and transparency <a class="headerlink" title="Permalink" href="#inclusion-and-transparency">&para;</a></h2>
@@ -302,152 +296,11 @@ definition or explanation. Remember that not everyone reading your
 message speaks your language natively. Including them in the
 conversation is essential to collaboration.</p>
 <p>ASF mailing lists default to English, unless specified otherwise.</p>
-<!--
-
-TODO:
-
-This stuff about configuring mailing lists should really be under
-/committers rather than here, since you can't make any of these changes
-until you're a committer.
-
--->
 <h2 id="mailing-list-configuration">Mailing list configuration <a class="headerlink" title="Permalink" href="#mailing-list-configuration">&para;</a></h2>
-<p>Modern software development tools, including GitHub, your various ticket
-trackers, and CI tools, generate a lot of email. This can make your
-development mailing list difficult to approach for new contributors, as
-they appear as a wall of identical subject lines. This makes it hard for
-beginners to break into your project, and find out what&rsquo;s going on.</p>
-<p>Here&rsquo;s some configuration tips for your mailing lists to cut through the
-noise and make your project&rsquo;s lists more approachable and welcoming.</p>
-<p>Infra is providing some tooling to implement the automatically sent emails.
-There are generally two important parts:</p>
-<ol>
-<li>Where should stuff be sent</li>
-<li>How should the subject lines be built up</li>
-</ol>
-<p>Both these settings are done in your repositories <code>.asf.yaml</code> file.
-Please refer to the full
-<a href="https://github.com/apache/infrastructure-asfyaml/blob/main/README.md">documentation of .asf.yaml features</a></p>
-<h3 id="configuring-where-to-send-things">Configuring where to send things <a class="headerlink" title="Permalink" href="#configuring-where-to-send-things">&para;</a></h3>
-<p>In order to configure where to send emails, please add or update the
-<code>notifications</code> section in your <code>.asf.yaml</code>.</p>
-<pre tabindex="0"><code>notifications:
-  commits:      commits@foo.apache.org
-  issues:       dev@foo.apache.org
-  pullrequests: dev@foo.apache.org
-  jobs:         dev@foo.apache.org
-  discussions:  dev@foo.apache.org
-</code></pre><p>This will sort of make everything go to your <code>dev</code>-list.
-Some projects have sent some of these to other lists, as the amount
-of emails sent from GitHub was too excessive. I will explain in the
-next chapter how to make this flood of emails manageable.</p>
-<p>One thing that might be anoying, expecially for project with many
-third party dependencies, might be that dependabot will also be
-flooding your mailinglist with pretty atomic mini pull-requests.</p>
-<p>In many projects we therefore forward dependabot emails to the
-commits list.</p>
-<pre tabindex="0"><code>notifications:
-  commits:      commits@foo.apache.org
-  issues:       dev@foo.apache.org
-  pullrequests: dev@foo.apache.org
-  jobs:         dev@foo.apache.org
-  discussions:  dev@foo.apache.org
-  # Send dependabot PRs to commits@ instead
-  pullrequests_bot_dependabot: commits@foo.apache.org
-</code></pre><h3 id="configuring-the-subject-lines-of-the-emails-being-sent">Configuring the subject lines of the emails being sent <a class="headerlink" title="Permalink" href="#configuring-the-subject-lines-of-the-emails-being-sent">&para;</a></h3>
-<p>If not explicitly managing the subject lines, the defaults are as follows (These are the new defaults which are valid starting October 1st 2023):</p>
-<pre tabindex="0"><code>github:
-  custom_subjects:
-    new_pr: &#34;[PR] {title} ({repository})&#34;
-    close_pr: &#34;Re: [PR] {title} ({repository})&#34;
-    comment_pr: &#34;Re: [PR] {title} ({repository})&#34;
-    merge_pr: &#34;Re: [PR] {title} ({repository})&#34;
-    new_issue: &#34;[I] {title} ({repository})&#34;
-    comment_issue: &#34;Re: [I] {title} ({repository})&#34;
-    close_issue: &#34;Re: [I] {title} ({repository})&#34;
-    catchall: &#34;[GH] {title} ({repository})&#34;
-    new_discussion: &#34;[D] {title} ({repository})&#34;
-    edit_discussion: &#34;Re: [D] {title} ({repository})&#34;
-    close_discussion: &#34;Re: [D] {title} ({repository})&#34;
-    close_discussion_with_comment: &#34;Re: [D] {title} ({repository})&#34;
-    reopen_discussion: &#34;Re: [D] {title} ({repository})&#34;
-    new_comment_discussion: &#34;Re: [D] {title} ({repository})&#34;
-    edit_comment_discussion: &#34;Re: [D] {title} ({repository})&#34;
-    delete_comment_discussion: &#34;Re: [D] {title} ({repository})&#34;
-</code></pre><p>In general, you can use any of the following variables in your custom subject lines (However some only apply to some types of messages. If this is the case, it is noted in the line what types of messages they apply to):</p>
-<ul>
-<li><code>{action}</code>: The generic action that happened (created/deleted/edited)</li>
-<li><code>{user}</code>: The GitHub user than initiated the action</li>
-<li><code>{title}</code>: The title of the discussion that was affected</li>
-<li><code>{category}</code>: The category slug for the discussion</li>
-<li><code>{url}</code>: The URL for the discussion or comment that was affected (Discussions)</li>
-<li><code>{link}</code>: The URL for the issue or pr that was affected (PRs and Issues)</li>
-<li><code>{body}</code>: The body of text, either the discussion itself or a comment.</li>
-<li><code>{action_human}</code>: If a comment happened, this is a human readable representation of the action</li>
-<li><code>{recipient}</code>: The mailing list this was sent to</li>
-<li><code>{unsub}</code>: The unsubscribe address of the mailing list this was sent to</li>
-<li><code>{pr_id}</code>: The GitHub pull-request id related to the action (PRs)</li>
-<li><code>{issue_id}</code>: The GitHub issue id related to the action (Issues)</li>
-</ul>
-<p>If your project uses multiple github repositories, we recommend using the <code>repository</code> variable to let people know which repo the email is related to.
-If your project is a single-repo project (or for the other repositories GitHub integration is not enabled or not used much) feel free to also remove that part.</p>
-<pre tabindex="0"><code>github:
-  custom_subjects:
-    new_pr: &#34;[PR] {title}&#34;
-    close_pr: &#34;Re: [PR] {title}&#34;
-    comment_pr: &#34;Re: [PR] {title}&#34;
-    merge_pr: &#34;Re: [PR] {title}&#34;
-    new_issue: &#34;[I] {title}&#34;
-    comment_issue: &#34;Re: [I] {title}&#34;
-    close_issue: &#34;Re: [I] {title}&#34;
-    catchall: &#34;[GH] {title}&#34;
-    new_discussion: &#34;[D] {title}&#34;
-    edit_discussion: &#34;Re: [D] {title}&#34;
-    close_discussion: &#34;Re: [D] {title}&#34;
-    close_discussion_with_comment: &#34;Re: [D] {title}&#34;
-    reopen_discussion: &#34;Re: [D] {title}&#34;
-    new_comment_discussion: &#34;Re: [D] {title}&#34;
-    edit_comment_discussion: &#34;Re: [D] {title}&#34;
-    delete_comment_discussion: &#34;Re: [D] {title}&#34;
-</code></pre><h4 id="using-the-old-defaults-prior-to-october-1st-2023">Using the old defaults (prior to October 1st 2023) <a class="headerlink" title="Permalink" href="#using-the-old-defaults-prior-to-october-1st-2023">&para;</a></h4>
-<p>If for any reason, you would like to use the old defaults that were valid till October 1st 2023, please use the following configuration:</p>
-<pre tabindex="0"><code>github:
-  custom_subjects:
-    new_pr: &#34;Created: PR {repository}/#{pr_id}: {title}&#34;
-    close_pr: &#34;Closed: PR {repository}/#{pr_id}: {title}&#34;
-    comment_pr: &#34;Commented: PR {repository}/#{pr_id}: {title}&#34;
-    merge_pr: &#34;Merged: PR {repository}/#{pr_id}: {title}&#34;
-    new_issue: &#34;Created: Issue {repository} {title}&#34;
-    comment_issue: &#34;Commented: Issue {repository} {title}&#34;
-    close_issue: &#34;Closed: Issue {repository} {title}&#34;
-    catchall: &#34;Updated: {repository}/#{issue_id}: {title}&#34;
-    new_discussion: &#34;Created: Discussion {repository}: {title}&#34;
-    edit_discussion: &#34;Edited: Discussion {repository}: {title}&#34;
-    close_discussion: &#34;Closed: Discussion {repository}: {title}&#34;
-    close_discussion_with_comment: &#34;Closed: Discussion with comment {repository}: {title}&#34;
-    reopen_discussion: &#34;Reopened: Discussion {repository}: {title}&#34;
-    new_comment_discussion: &#34;Commented: Discussion {repository}: {title}&#34;
-    edit_comment_discussion: &#34;Edited a comment: Discussion {repository}: {title}&#34;
-    delete_comment_discussion: &#34;Deleted a comment: Discussion {repository}: {title}&#34;
-</code></pre><h3 id="conclusion">Conclusion <a class="headerlink" title="Permalink" href="#conclusion">&para;</a></h3>
-<p>The custom templates help make the GitHub content readable on your
-mailinglist. It will therefore not feel as overwhelming as with the
-defaults. Moving dependabot to the commits lists, helped reduce the
-content with very little information.</p>
-<p>We would strongly encourage projects to keep as much of the discussions
-on their main mailingslist. If it&rsquo;s a larger project and still the
-volume is so high that it&rsquo;s overwhelming people, think about directing
-some of the content to other lists.</p>
-<p>Simply directing all GitHub content to dedicated mailing lists or
-lists nobody reads doesn&rsquo;t help with keeping the community knowledge
-available. Even if it&rsquo;s &ldquo;on the list&rdquo; somewhere, it doesn&rsquo;t really
-serve the reasoning behind the &ldquo;If if didn&rsquo;t happen on the list,
-it didn&rsquo;t happen&rdquo;.</p>
+<p>For committers and PMC members looking to route GitHub, issue tracker, and CI notifications or customize email subject lines via <code>.asf.yaml</code>, see <a href="/committers/mailing-list-configuration.html">Mailing list configuration</a>.</p>
 <!--
 TODO:
 
-* Possibly split this page into a separate page about mailing list
-configuration
 * Discuss "standard" mailing list tags (ie [DISCUSS], [VOTE], and so on)
 -->
 
@@ -455,7 +308,7 @@ configuration
     </div>
   </main>
 
-  <footer class="page-footer bg-secondary mt-4 pt-3">
+  <footer class="page-footer mt-4 pt-3">
     <div class="container text-center text-md-left mb-3">
       <div class="row">
         <div class="col-md-6 mt-md-0 mt-3">

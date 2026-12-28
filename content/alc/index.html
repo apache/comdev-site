@@ -19,8 +19,8 @@ ALC is to the ASF what Google Developer Groups, Facebook Developer Circles, and 
   <title>Apache Community Development - Apache Local Community (ALC)</title>
 
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <link href="/css/main.css" rel="stylesheet" media="screen">
   <link href="/css/bootstrap.min.css" rel="stylesheet" media="screen">
+  <link href="/css/main.css" rel="stylesheet" media="screen">
   <link href="/_pagefind/pagefind-ui.css" rel="stylesheet">
   <style>
       .footer {
@@ -233,8 +233,8 @@ local, in-person complement to our global online communities.</p>
     </p>
     <button type="button" id="alc-map-load"
             style="cursor: pointer; padding: 0.5em 1.1em; font-size: 1em;
-                   border: 1px solid #888; border-radius: 4px;
-                   background: #4caf50; color: #fff;">
+                   border: 1px solid var(--asf-purple); border-radius: 4px;
+                   background: var(--asf-purple); color: #fff;">
       Load the map
     </button>
     <label style="margin-top: 0.9em; font-size: 0.85em; color: #555;">
@@ -336,7 +336,7 @@ local, in-person complement to our global online communities.</p>
     chapters.forEach(function (c) {
       
       
-      var color = c.dormant ? colors.dormant : (colors[c.status] || "#4caf50");
+      var color = c.dormant ? colors.dormant : (colors[c.status] || "#7c297d");
       var marker = L.marker([c.lat, c.lon], {
         icon: pinIcon(color), title: c.name, alt: c.name
       }).addTo(map);
@@ -484,7 +484,7 @@ and <a href="/alc/roles-and-responsibilities-in-managing-alc-initiative.html">ro
     </div>
   </main>
 
-  <footer class="page-footer bg-secondary mt-4 pt-3">
+  <footer class="page-footer mt-4 pt-3">
     <div class="container text-center text-md-left mb-3">
       <div class="row">
         <div class="col-md-6 mt-md-0 mt-3">

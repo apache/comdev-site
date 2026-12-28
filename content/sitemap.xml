@@ -648,7 +648,7 @@
     <lastmod>2026-12-26T23:23:50+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/communication.html</loc>
-    <lastmod>2026-11-14T10:58:14-04:00</lastmod>
+    <lastmod>2026-12-26T23:19:28+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/community.html</loc>
     <lastmod>2026-12-23T17:23:40+01:00</lastmod>
@@ -690,7 +690,7 @@
     <lastmod>2026-12-26T23:23:50+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/contributors/</loc>
-    <lastmod>2026-11-12T10:37:27-04:00</lastmod>
+    <lastmod>2026-12-26T23:19:28+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/contributor.html</loc>
     <lastmod>2026-11-14T14:10:25-04:00</lastmod>
@@ -720,13 +720,13 @@
     <lastmod>2026-11-10T18:08:10-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/etiquette.html</loc>
-    <lastmod>2026-11-14T10:58:14-04:00</lastmod>
+    <lastmod>2026-12-26T23:19:28+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/events.html</loc>
     <lastmod>2026-12-23T17:23:40+01:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/faq.html</loc>
-    <lastmod>2026-11-25T09:14:21-04:00</lastmod>
+    <lastmod>2026-12-26T23:19:28+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/companies/sponsor.html</loc>
     <lastmod>2026-12-23T17:23:40+01:00</lastmod>
@@ -753,13 +753,13 @@
     <lastmod>2026-11-09T14:52:19-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/gsoc/</loc>
-    <lastmod>2026-11-15T09:12:37-04:00</lastmod>
+    <lastmod>2026-12-26T14:14:39+00:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/governance.html</loc>
     <lastmod>2026-12-26T23:09:43+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/gsoc.html</loc>
-    <lastmod>2026-11-22T21:16:00+00:00</lastmod>
+    <lastmod>2026-12-26T14:14:39+00:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/gsoc/gsoc-admin-tasks.html</loc>
     <lastmod>2026-11-22T21:16:00+00:00</lastmod>
@@ -768,10 +768,10 @@
     <lastmod>2026-12-23T17:23:40+01:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/gsoc/guide-to-being-a-mentor.html</loc>
-    <lastmod>2026-11-15T15:08:32-04:00</lastmod>
+    <lastmod>2026-12-26T14:14:39+00:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/alc/guidelines-to-manage-an-alc-chapter.html</loc>
-    <lastmod>2026-11-12T14:23:14+00:00</lastmod>
+    <lastmod>2026-12-28T13:12:12-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/alc/alc-resources/guidelines-to-organise-alc-event.html</loc>
     <lastmod>2026-11-12T14:23:14+00:00</lastmod>
@@ -812,11 +812,14 @@
     <loc>https://community.apache.org/alc/chapters/shenzhen/events/luncheon-party-with-wu-sheng.html</loc>
     <lastmod>2026-11-12T14:23:14+00:00</lastmod>
   </url><url>
+    <loc>https://community.apache.org/committers/mailing-list-configuration.html</loc>
+    <lastmod>2026-12-26T23:19:28+08:00</lastmod>
+  </url><url>
     <loc>https://community.apache.org/contributors/mailing-lists.html</loc>
-    <lastmod>2026-11-14T10:58:14-04:00</lastmod>
+    <lastmod>2026-12-26T23:19:28+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/mailing-lists.html</loc>
-    <lastmod>2026-11-14T10:58:14-04:00</lastmod>
+    <lastmod>2026-12-26T23:19:28+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/maturity.html</loc>
     <lastmod>2026-11-09T10:43:36-04:00</lastmod>
@@ -831,7 +834,7 @@
     <lastmod>2026-11-16T16:41:13-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/mentoring.html</loc>
-    <lastmod>2026-12-16T20:23:47+05:30</lastmod>
+    <lastmod>2026-12-26T14:14:39+00:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/mentoring/committer.html</loc>
     <lastmod>2023-04-27T11:08:26+02:00</lastmod>
