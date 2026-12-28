@@ -4,7 +4,9 @@ wiki_source: https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=14
 wiki_last_modified: 2025-05-20
 ---
 
-## Adding a new member to ALC Chapter
+# Guidelines to manage an ALC Chapter
+
+## Adding a member to an ALC Chapter
 
 The ALC Chapter is responsible for adding new members to that ALC Chapters.  
   
