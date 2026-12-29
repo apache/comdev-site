@@ -51,7 +51,7 @@ Review the [overview of PMC
 responsibilities](https://community.apache.org/pmc/responsibilities.html)
 to understand best practices for governing your project. Two other key
 documents cover [maintaining project
-independence](https://apache.org/foundation/policies/conduct) and
+independence](/projectIndependence.html) and
 [protecting your project's
 trademarks](https://apache.org/foundation/marks/responsibility).
 
