@@ -34,7 +34,7 @@ PMC members may veto technical decisions, such as proposed patches, but
 must provide technical justification and engage in discussion to resolve
 their objections.
 
-For more information about voting procedures, see <a href="https://www.apache.org/foundation/voting.html" target="_blank">TApache voting process</a>.
+For more information about voting procedures, see the [decision-making guide](/committers/decisionMaking.html#voting) and the [ASF voting process](https://www.apache.org/foundation/voting.html).
 
 ## Protecting your brand
 

@@ -41,19 +41,19 @@ The [Contributor Ladder](https://community.apache.org/contributor-ladder.html) h
 If they accept, then:
 
 1. If they already have an Apache ID, grant appropriate commit privileges.
-   Use the Whimsy tool to update the roster via [Comitee Roster](https://whimsy.apache.org/roster/committee/) or
-   [PPMC Roster](https://whimsy.apache.org/roster/ppmc/)
+   Use the Whimsy tool to update the roster via [Committee Roster](https://whimsy.apache.org/roster/committee/) or
+   [PPMC Roster](https://whimsy.apache.org/roster/ppmc/).
 1. If they have already filed an ICLA, request creation of the committer account.
    If they need to change anything in a previously-filed ICLA, wait until the new ICLA is filed,
    then request the account.
-   1. Wait until root says it is done (via an email to the private@ list, with a subject of the form: `[NOTICE] Account created: name (id)`
+   1. Wait until root says it is done (via an email to the private@ list, with a subject of the form: `[NOTICE] Account created: name (id)`).
    1. PMC Chair updates LDAP group membership, which enables svn, gitbox and other access. If the committer uses GitHub, let them know that they are responsible for linking it to their ASF account.
    1. Add committer to the appropriate access groups for any services that your project uses, which are not tied to ASF LDAP.
-1. Notify the committer of completion. (Use the [committer welcome_template](/templates/committer-welcome.txt)
+1. Notify the committer of completion. (Use the [committer welcome template](/templates/committer-welcome.txt).)
 1. If the committer is also to be a PMC member, the PMC Chair or other PMC
-   members must [update the PMC roster](https://whimsy.apache.org/roster/committee/)
+   members must [update the PMC roster](https://whimsy.apache.org/roster/committee/).
    See [new PMC member](https://www.apache.org/dev/pmc.html#newpmcmember) for more details.
-1. Announce the new committer. (Use the [new committer announcement template](/templates/committer-announce.txt).
+1. Announce the new committer. (Use the [new committer announcement template](/templates/committer-announce.txt).)
 
 <span id="NewCommitter-Guidelinesforassessingnewcandidatesforcommittership"></span>
 ## Guidelines for assessing new candidates for committership
@@ -198,8 +198,8 @@ Let the Vote thread run for at least 72 hours (many projects use one week), and 
 ### Announcing results
 
 After a positive result, record the result on the PMC list with a `[RESULT][VOTE]` subject
-using either the [committer vote results template](/templates/committer-results.txt), or the
-or the [committer + PMC member vote results template](/templates/committer-pmc-results.txt) 
+using either the [committer vote results template](/templates/committer-results.txt) or the
+[committer + PMC member vote results template](/templates/committer-pmc-results.txt)
 for a committer and PMC member.
 
 Next, invite the candidate using the [committer invitation template](/templates/committer-invite.txt) 
