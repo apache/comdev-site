@@ -53,14 +53,23 @@ April had the most new committers (43), followed by November (41) and August (40
 
 Newly-established projects account for 228 of the year's 418 PMC members. The largest months were September (80) and February (63). New PMC members by project: Gluten (28), ResilientDB (25), Magpie (23), Auron (22), Polaris (21) and Livy (21).
 
-## Project birthdays
+## Monthly posts
 
-Birthday posts cover every month, January through December.
+| Month | Releases | Committers | PMC members | Birthdays |
+|---|---|---|---|---|
+| January | [Releases](/blog/2026_01_releases.html) | [Committers](/blog/2026_01_committers.html) | [PMC members](/blog/2026_01_pmc_members.html) | [Birthdays](/blog/2026_01_birthdays.html) |
+| February | [Releases](/blog/2026_02_releases.html) | [Committers](/blog/2026_02_committers.html) | [PMC members](/blog/2026_02_pmc_members.html) | [Birthdays](/blog/2026_02_birthdays.html) |
+| March | [Releases](/blog/2026_03_releases.html) | [Committers](/blog/2026_03_committers.html) | [PMC members](/blog/2026_03_pmc_members.html) | [Birthdays](/blog/2026_03_birthdays.html) |
+| April | [Releases](/blog/2026_04_releases.html) | [Committers](/blog/2026_04_committers.html) | [PMC members](/blog/2026_04_pmc_members.html) | [Birthdays](/blog/2026_04_birthdays.html) |
+| May | [Releases](/blog/2026_05_releases.html) | [Committers](/blog/2026_05_committers.html) | [PMC members](/blog/2026_05_pmc_members.html) | [Birthdays](/blog/2026_05_birthdays.html) |
+| June | [Releases](/blog/2026_06_releases.html) | [Committers](/blog/2026_06_committers.html) | [PMC members](/blog/2026_06_pmc_members.html) | [Birthdays](/blog/2026_06_birthdays.html) |
+| July | [Releases](/blog/2026_07_releases.html) | [Committers](/blog/2026_07_committers.html) | [PMC members](/blog/2026_07_pmc_members.html) | [Birthdays](/blog/2026_07_birthdays.html) |
+| August | [Releases](/blog/2026_08_releases.html) | [Committers](/blog/2026_08_committers.html) | [PMC members](/blog/2026_08_pmc_members.html) | [Birthdays](/blog/2026_08_birthdays.html) |
+| September | [Releases](/blog/2026_09_releases.html) | [Committers](/blog/2026_09_committers.html) | [PMC members](/blog/2026_09_pmc_members.html) | [Birthdays](/blog/2026_09_birthdays.html) |
+| October | [Releases](/blog/2026_10_releases.html) | [Committers](/blog/2026_10_committers.html) | [PMC members](/blog/2026_10_pmc_members.html) | [Birthdays](/blog/2026_10_birthdays.html) |
+| November | [Releases](/blog/2026_11_releases.html) | [Committers](/blog/2026_11_committers.html) | [PMC members](/blog/2026_11_pmc_members.html) | [Birthdays](/blog/2026_11_birthdays.html) |
+| December | [Releases](/blog/2026_12_releases.html) | [Committers](/blog/2026_12_committers.html) | [PMC members](/blog/2026_12_pmc_members.html) | [Birthdays](/blog/2026_12_birthdays.html) |
 
 ## Where the numbers come from
 
-Each monthly post is generated from the ASF's public data by `asf_activity.py` and `project_birthdays.py` in the comdev repository. The totals above add up the figures in those posts:
-
-- [Releases](/blog/2026_01_releases.html)
-- [Committers](/blog/2026_01_committers.html)
-- [PMC members](/blog/2026_01_pmc_members.html)
+Each monthly post is generated from the ASF's public data by `asf_activity.py` and `project_birthdays.py` in the comdev repository. The totals above add up the figures in the monthly posts.
