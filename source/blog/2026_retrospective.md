@@ -24,20 +24,22 @@ This is the year in review for the monthly community posts. It covers all of 202
 
 ## Month by month
 
-| Month | Releases | Projects releasing | New committers | New PMC members |
-|---|---|---|---|---|
-| January | 121 | 52 | 36 | 23 |
-| February | 170 | 60 | 21 | 63 |
-| March | 252 | 53 | 35 | 11 |
-| April | 267 | 63 | 43 | 14 |
-| May | 217 | 65 | 24 | 35 |
-| June | 238 | 61 | 36 | 37 |
-| July | 267 | 72 | 24 | 23 |
-| August | 215 | 60 | 40 | 38 |
-| September | 262 | 83 | 36 | 80 |
-| October | 166 | 69 | 29 | 16 |
-| November | 196 | 86 | 41 | 30 |
-| December | 193 | 79 | 26 | 48 |
+Each number links to that month's post.
+
+| Month | Releases | Projects releasing | New committers | New PMC members | Birthdays |
+|---|---|---|---|---|---|
+| January | [121](/blog/2026_01_releases.html) | 52 | [36](/blog/2026_01_committers.html) | [23](/blog/2026_01_pmc_members.html) | [Birthdays](/blog/2026_01_birthdays.html) |
+| February | [170](/blog/2026_02_releases.html) | 60 | [21](/blog/2026_02_committers.html) | [63](/blog/2026_02_pmc_members.html) | [Birthdays](/blog/2026_02_birthdays.html) |
+| March | [252](/blog/2026_03_releases.html) | 53 | [35](/blog/2026_03_committers.html) | [11](/blog/2026_03_pmc_members.html) | [Birthdays](/blog/2026_03_birthdays.html) |
+| April | [267](/blog/2026_04_releases.html) | 63 | [43](/blog/2026_04_committers.html) | [14](/blog/2026_04_pmc_members.html) | [Birthdays](/blog/2026_04_birthdays.html) |
+| May | [217](/blog/2026_05_releases.html) | 65 | [24](/blog/2026_05_committers.html) | [35](/blog/2026_05_pmc_members.html) | [Birthdays](/blog/2026_05_birthdays.html) |
+| June | [238](/blog/2026_06_releases.html) | 61 | [36](/blog/2026_06_committers.html) | [37](/blog/2026_06_pmc_members.html) | [Birthdays](/blog/2026_06_birthdays.html) |
+| July | [267](/blog/2026_07_releases.html) | 72 | [24](/blog/2026_07_committers.html) | [23](/blog/2026_07_pmc_members.html) | [Birthdays](/blog/2026_07_birthdays.html) |
+| August | [215](/blog/2026_08_releases.html) | 60 | [40](/blog/2026_08_committers.html) | [38](/blog/2026_08_pmc_members.html) | [Birthdays](/blog/2026_08_birthdays.html) |
+| September | [262](/blog/2026_09_releases.html) | 83 | [36](/blog/2026_09_committers.html) | [80](/blog/2026_09_pmc_members.html) | [Birthdays](/blog/2026_09_birthdays.html) |
+| October | [166](/blog/2026_10_releases.html) | 69 | [29](/blog/2026_10_committers.html) | [16](/blog/2026_10_pmc_members.html) | [Birthdays](/blog/2026_10_birthdays.html) |
+| November | [196](/blog/2026_11_releases.html) | 86 | [41](/blog/2026_11_committers.html) | [30](/blog/2026_11_pmc_members.html) | [Birthdays](/blog/2026_11_birthdays.html) |
+| December | [193](/blog/2026_12_releases.html) | 79 | [26](/blog/2026_12_committers.html) | [48](/blog/2026_12_pmc_members.html) | [Birthdays](/blog/2026_12_birthdays.html) |
 
 ## Releases
 
@@ -52,23 +54,6 @@ April had the most new committers (43), followed by November (41) and August (40
 ## PMC members
 
 Newly-established projects account for 228 of the year's 418 PMC members. The largest months were September (80) and February (63). New PMC members by project: Gluten (28), ResilientDB (25), Magpie (23), Auron (22), Polaris (21) and Livy (21).
-
-## Monthly posts
-
-| Month | Releases | Committers | PMC members | Birthdays |
-|---|---|---|---|---|
-| January | [Releases](/blog/2026_01_releases.html) | [Committers](/blog/2026_01_committers.html) | [PMC members](/blog/2026_01_pmc_members.html) | [Birthdays](/blog/2026_01_birthdays.html) |
-| February | [Releases](/blog/2026_02_releases.html) | [Committers](/blog/2026_02_committers.html) | [PMC members](/blog/2026_02_pmc_members.html) | [Birthdays](/blog/2026_02_birthdays.html) |
-| March | [Releases](/blog/2026_03_releases.html) | [Committers](/blog/2026_03_committers.html) | [PMC members](/blog/2026_03_pmc_members.html) | [Birthdays](/blog/2026_03_birthdays.html) |
-| April | [Releases](/blog/2026_04_releases.html) | [Committers](/blog/2026_04_committers.html) | [PMC members](/blog/2026_04_pmc_members.html) | [Birthdays](/blog/2026_04_birthdays.html) |
-| May | [Releases](/blog/2026_05_releases.html) | [Committers](/blog/2026_05_committers.html) | [PMC members](/blog/2026_05_pmc_members.html) | [Birthdays](/blog/2026_05_birthdays.html) |
-| June | [Releases](/blog/2026_06_releases.html) | [Committers](/blog/2026_06_committers.html) | [PMC members](/blog/2026_06_pmc_members.html) | [Birthdays](/blog/2026_06_birthdays.html) |
-| July | [Releases](/blog/2026_07_releases.html) | [Committers](/blog/2026_07_committers.html) | [PMC members](/blog/2026_07_pmc_members.html) | [Birthdays](/blog/2026_07_birthdays.html) |
-| August | [Releases](/blog/2026_08_releases.html) | [Committers](/blog/2026_08_committers.html) | [PMC members](/blog/2026_08_pmc_members.html) | [Birthdays](/blog/2026_08_birthdays.html) |
-| September | [Releases](/blog/2026_09_releases.html) | [Committers](/blog/2026_09_committers.html) | [PMC members](/blog/2026_09_pmc_members.html) | [Birthdays](/blog/2026_09_birthdays.html) |
-| October | [Releases](/blog/2026_10_releases.html) | [Committers](/blog/2026_10_committers.html) | [PMC members](/blog/2026_10_pmc_members.html) | [Birthdays](/blog/2026_10_birthdays.html) |
-| November | [Releases](/blog/2026_11_releases.html) | [Committers](/blog/2026_11_committers.html) | [PMC members](/blog/2026_11_pmc_members.html) | [Birthdays](/blog/2026_11_birthdays.html) |
-| December | [Releases](/blog/2026_12_releases.html) | [Committers](/blog/2026_12_committers.html) | [PMC members](/blog/2026_12_pmc_members.html) | [Birthdays](/blog/2026_12_birthdays.html) |
 
 ## Where the numbers come from
 
