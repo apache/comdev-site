@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+  <meta name="description" content="Apache Community Development">
+  <meta name="keywords" content="apache, apache community, community development, opensource">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" >
+  <meta property="og:url" content="https://community.apache.org/blog/2026_01_releases.html">
+	<meta property="og:site_name" content="ASF Community Development">
+	<meta property="og:title" content="ASF Releases, January 2026">
+	<meta property="og:description" content="Releases ¶ In January, 2026, 52 projects made 121 releases.
+AIRFLOW ¶ Airflow-3.1.6 — 2026-01-13 Airflow-CTL-0.1.1 — 2026-01-13 Airflow-Providers-2025-12-30 — 2026-01-02 Airflow-Providers-2026-01-13 — 2026-01-17 Airflow-Providers-2026-01-17 — 2026-01-21 Airflow-Python-Client-3.1.6 — 2026-01-22 ANSWER ¶ Answer-2.0.0 — 2026-01-29 ARROW ¶ Arrow-23.0.0 — 2026-01-13 Arrow-Adbc-22 — 2026-01-06 Arrow-Go-18.5.1 — 2026-01-26 Arrow-Julia-2.8.1 — 2026-01-13 Arrow-Object-Store-Rs-0.12.5 — 2026-01-19 Arrow-Object-Store-Rs-0.13.1 — 2026-01-19 Arrow-Rust-57.2.0 — 2026-01-11 ARTEMIS ¶ Artemis-2.50.0 — 2026-01-16 Artemis-Console-1.6.0 — 2026-01-28 ASTERIXDB ¶ AsterixDB-Jdbc-0.9.8.4 — 2026-01-29 BEAM ¶ Beam-2.71.0 — 2026-01-22 BOOKKEEPER ¶ BookKeeper-4.17.3 — 2026-01-13 BRPC ¶ bRPC-1.16.0 — 2026-01-18 CAMEL ¶ Camel-4.14.3 — 2026-01-01 Camel-4.14.4 — 2026-01-10 Camel-4.17.0 — 2026-01-12 Camel-Kamelets-4.14.4 — 2026-01-12 Camel-Kamelets-4.17.0 — 2026-01-14 Camel-Quarkus-3.20.4 — 2026-01-14 Camel-Quarkus-3.27.2 — 2026-01-05 Camel-Quarkus-3.31.0 — 2026-01-22 Camel-Upgrade-Recipes-4.17.0 — 2026-01-13 COMMONS ¶ Commons-BCEL-6.12.0 — 2026-01-22 Commons-Build-Plugin-1.16.1 — 2026-01-31 Commons-Codec-1.21.0 — 2026-01-29 Commons-Pool-2.13.1 — 2026-01-02 Commons-Release-Plugin-1.9.2 — 2026-01-31 DAFFODIL ¶ Daffodil-4.1.0 — 2026-01-28 Daffodil-Sbt-1.6.0 — 2026-01-28 DATAFUSION ¶ DataFusion-52.0.0 — 2026-01-12 DataFusion-52.1.0 — 2026-01-23 DataFusion-Ballista-51.0.0 — 2026-01-19 DataFusion-Comet-0.13.0 — 2026-01-29 DataFusion-Python-51.0.0 — 2026-01-09 DATASKETCHES ¶ DataSketches-Rust-0.2.0 — 2026-01-09 DOLPHINSCHEDULER ¶ DolphinScheduler-3.4.0 — 2026-01-14 DORIS ¶ Doris-4.0.3-rc03 — 2026-01-30 FESOD ¶ Fesod-2.0.0-incubating — 2026-01-14 Fesod-2.0.1-incubating — 2026-01-28 FLINK ¶ Flink-AWS-Connectors-5.1.0 — 2026-01-07 Flink-Shaded-21.0 — 2026-01-08 GERONIMO ¶ Geronimo-Xbean-4.30 — 2026-01-26 GRAILS ¶ Grails-Core-7.0.5 — 2026-01-08 Grails-Core-7.0.6 — 2026-01-22 Grails-Core-7.0.7 — 2026-01-29 Grails-Publish-0.0.4 — 2026-01-08 GROOVY ¶ Groovy-4.0.30 — 2026-01-19 Groovy-5.0.4 — 2026-01-19 HERTZBEAT ¶ HertzBeat-1.8.0 — 2026-01-31 ICEBERG ¶ Iceberg-Cpp-0.2.0 — 2026-01-22 Iceberg-Pyiceberg-0.11.0 — 2026-01-30 Iceberg-Rust-0.8.0 — 2026-01-12 INCUBATOR-BURR ¶ Burr-0.41.0-incubating — 2026-01-11 INCUBATOR-SEATA ¶ Seata-2.6.0-incubating — 2026-01-28 IOTDB ¶ IoTDB-1.3.6 — 2026-01-05 IoTDB-2.0.6 — 2026-01-20 JACKRABBIT ¶ Jackrabbit-2.22.3 — 2026-01-13 JENA ¶ Jena-6.0.0 — 2026-01-27 KUDU ¶ Kudu-1.18.1 — 2026-01-05 LIVY ¶ Livy-0.9.0-incubating — 2026-01-09 LOGGING ¶ log4cxx-1.6.1 — 2026-01-05 MAVEN ¶ Maven-Archiver-3.6.6 — 2026-01-26 Maven-Build-Cache-Extension-1.2.2 — 2026-01-27 Maven-JDeprScan-Plugin-3.0.0 — 2026-01-26 Maven-JDeps-Plugin-3.2.0 — 2026-01-26 Maven-JMod-Plugin-3.0.0 — 2026-01-26 Maven-Plugin-Testing-3.5.0 — 2026-01-10 Maven-Scripting-Plugin-3.1.0 — 2026-01-26 MINA ¶ SSHD-2.17.0 — 2026-01-21 SSHD-2.17.1 — 2026-01-22 NETBEANS ¶ NetBeans-Nbpackage-1.0 — 2026-01-22 NIFI ¶ NiFi-Api-2.6.0 — 2026-01-20 OFBIZ ¶ OFBiz-24.09.05 — 2026-01-20 ORC ¶ ORC-1.9.8 — 2026-01-05 ORC-2.0.7 — 2026-01-05 ORC-2.1.4 — 2026-01-06 ORC-2.2.2 — 2026-01-09 PEKKO ¶ Pekko-HTTP-2.0.0-m1 — 2026-01-20 Pekko-Persistence-JDBC-2.0.0-M1 — 2026-01-27 Pekko-gRPC-2.0.0-m1 — 2026-01-30 POLARIS ¶ Polaris-1.3.0-incubating — 2026-01-09 PULSAR ¶ Pulsar-Client-Cpp-4.0.1 — 2026-01-17 QPID ¶ Qpid-Jms-1.16.0 — 2026-01-20 Qpid-Jms-2.10.0 — 2026-01-20 Qpid-Proton-Dotnet-1.0.0 — 2026-01-16 Qpid-Protonj2-1.1.0 — 2026-01-12 SEDONA ¶ Sedona-1.8.1 — 2026-01-09 SIS ¶ Spatial-Information-System-1.6 — 2026-01-27 SKYWALKING ¶ SkyWalking-Banyandb-Helm-0.6.0-rc0 — 2026-01-14 SkyWalking-Banyandb-Helm-0.6.0-rc1 — 2026-01-24 SkyWalking-Banyandb-Helm-0.6.0-rc2 — 2026-01-27 SLING ¶ Sling-Feature-Launcher-Maven-Plugin-1.0.2 — 2026-01-13 Sling-Jaxp-Configurator-1.0.0 — 2026-01-30 SOLR ¶ Solr-9.10.1 — 2026-01-15 SPARK ¶ Spark-3.5.8 — 2026-01-12 Spark-4.1.1 — 2026-01-02 Spark-4.2.0-preview1 — 2026-01-06 Spark-Connect-Swift-0.5.0 — 2026-01-12 Spark-Kubernetes-Operator-0.7.0 — 2026-01-12 STORMCRAWLER ¶ StormCrawler-3.5.1 — 2026-01-17 SYNCOPE ¶ Syncope-3.0.16 — 2026-01-30 Syncope-4.0.4 — 2026-01-30 TOMCAT ¶ Jakarta-Tomcat-Native-1.3.4 — 2026-01-07 Jakarta-Tomcat-Native-1.3.5 — 2026-01-15 Jakarta-Tomcat-Native-2.0.12 — 2026-01-06 Tomcat-10.1.52 — 2026-01-23 Tomcat-11.0.18 — 2026-01-23 Tomcat-9.0.115 — 2026-01-21 Tomcat-Connectors-1.3.4 — 2026-01-07 Tomcat-Connectors-1.3.5 — 2026-01-15 Tomcat-Connectors-2.0.12 — 2026-01-06 TOMEE ¶ TomEE-10.1.4 — 2026-01-29 TVM ¶ TVM-Ffi-v0.1.8 — 2026-01-12 ZOOKEEPER ¶ ZooKeeper-3.8.6 — 2026-01-28">
+	<meta property="og:locale" content="en">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="blog">
+		<meta property="article:published_time" content="2026-02-01T00:00:00+00:00">
+		<meta property="article:modified_time" content="2026-12-31T10:16:47-05:00">
+		<meta property="article:tag" content="Blog">
+		<meta property="og:image" content="https://community.apache.org/images/project-logos.webp">
+
+
+  <title>Apache Community Development - ASF Releases, January 2026</title>
+
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <link href="/css/bootstrap.min.css" rel="stylesheet" media="screen">
+  <link href="/css/main.css" rel="stylesheet" media="screen">
+  <link href="/_pagefind/pagefind-ui.css" rel="stylesheet">
+  <style>
+      .footer {
+          text-align:center;
+          color:grey;
+          font-size:80%;
+          border-top: solid #ddd 1px;
+          margin-top:1em;
+      }
+      .navbar-brand img {
+          height: 50px;
+      }
+  </style>
+
+  
+<script>
+  var _paq = window._paq = window._paq || [];
+   
+  _paq.push(['disableCookies']);
+   
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://analytics.apache.org/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '36']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+
+
+  
+
+</head>
+
+<body>
+  <header class="navbar navbar-expand-lg navbar-dark bg-bright fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="/">
+    <img src="https://apache.org/img/asf_logo.png" alt="Apache Software Foundation">
+  </a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="mainNavbar">
+    <div class="container"> 
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Home
+            </a>
+            <div class="dropdown-menu" aria-labelledby="homeDropdown">
+              <a class="dropdown-item" href="/">Homepage</a>
+              <a class="dropdown-item" href="/tags/">Tags</a>
+              <a class="dropdown-item" href="/blog/">Blog</a>
+            </div>
+          </li>
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            About
+          </a>
+          <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <a class="dropdown-item" href="/about/">What We Do</a>
+            <a class="dropdown-item" href="/newbiefaq.html">Frequently Asked Questions</a>
+            <a class="dropdown-item" href="/projectIndependence.html">Apache Project Independence</a>
+            <a class="dropdown-item" href="/apache-way/apache-project-maturity-model.html">Apache Project Maturity Model</a>
+            <a class="dropdown-item" href="/contactpoints.html">Contact Points Within the ASF</a>
+            <a class="dropdown-item" href="https://whimsy.apache.org/board/minutes/Community_Development.html#2009-11-01">ComDev Original Board Resolution</a>
+            <a class="dropdown-item" href="https://whimsy.apache.org/board/minutes/Community_Development.html">ComDev Board Reports</a>
+            <a class="dropdown-item" href="/officehours/">Office hours</a>
+            <a class="dropdown-item" href="https://issues.apache.org/jira/projects/COMDEV">Community Development Jira</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item text-uppercase disabled" href="#">About Apache</a>
+            <a class="dropdown-item" href="https://www.apache.org/">The Apache Software Foundation</a>
+            <a class="dropdown-item" href="https://www.apache.org/foundation/sponsorship">Sponsor Apache</a>
+            <a class="dropdown-item" href="http://diversity.apache.org/">Diversity & Inclusion</a>
+             <a class="dropdown-item" href="/contributors/asf-volunteers.html">Mentors &amp; Speakers</a>
+            <a class="dropdown-item" href="https://www.apache.org/foundation/thanks">Thanks to our Sponsors</a>
+            <a class="dropdown-item" href="https://www.apache.org/licenses">License</a>
+            <a class="dropdown-item" href="https://www.apache.org/security">Security</a>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="contribDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Contributing
+          </a>
+          <div class="dropdown-menu" aria-labelledby="contribDropdown">
+            <a class="dropdown-item" href="/newcomers/why.html">Why Contribute?</a>
+            <a class="dropdown-item" href="/contributor-ladder.html">Contributor Ladder</a>
+            <a class="dropdown-item" href="/newcomers/">Getting Started at Apache</a>
+            <a class="dropdown-item" href="/contributors/">Contributing to projects</a>
+            <a class="dropdown-item" href="/committers/">Committers</a>
+            <a class="dropdown-item" href="/pmc/">PMC Members</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item text-uppercase disabled" href="#">Committer and PMC Information</a>
+            <a class="dropdown-item" href="https://www.apache.org/dev/">Technical Developer FAQs</a>
+            <a class="dropdown-item" href="/committers/decisionMaking.html">Decision Making</a>
+            <a class="dropdown-item" href="/committers/good-first-issues.html">Good First Issues</a>
+            <a class="dropdown-item" href="/pmc/community-growth.html">Recruiting New Contributors</a>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="gsocDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">GSoC</a>
+          <div class="dropdown-menu" aria-labelledby="gsocDropdown">
+            <a class="dropdown-item" href="/gsoc/">Google Summer Of Code Information</a>
+            <a class="dropdown-item" href="/gsoc/mentee-ranking-process.html">Mentee Ranking Process</a>
+            <a class="dropdown-item" href="/gsoc/experiences/">Past GSoC Experiences</a>
+            <a class="dropdown-item" href="/gsoc/guide-to-being-a-mentor.html">Guide to being a Mentor</a>
+            <a class="dropdown-item" href="/gsoc/use-the-comdev-gsoc-issue-tracker-for-gsoc-tasks.html">Using ComDev's Jira for GSoC Ideas</a>
+            <a class="dropdown-item" href="/gsoc/gsoc-admin-tasks.html">Tasks of a GSoC Admin at the ASF</a>
+            <a class="dropdown-item" href="https://issues.apache.org/jira/projects/GSOC">GSoC Jira</a>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="eventDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Events
+          </a>
+          <div class="dropdown-menu" aria-labelledby="eventDropdown">
+            <a class="dropdown-item" href="https://apachecon.com/">Community Over Code - (formerly ApacheCon)</a>
+            <a class="dropdown-item" href="https://events.apache.org/">Other Apache-related Events</a>
+            <a class="dropdown-item" href="/alc/">Local Communities (ALC)</a>
+            <a class="dropdown-item" href="https://www.apache.org/foundation/marks/events">Apache event branding policies</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item text-uppercase disabled" href="#">Conference Speakers</a>
+            <a class="dropdown-item" href="/speakers/">Speaker resources</a>
+            <a class="dropdown-item" href="/speakers/slides.html">Sample presentations</a>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="wgDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Working Groups
+          </a>
+          <div class="dropdown-menu" aria-labelledby="wgDropdown">
+            <a class="dropdown-item" href="/workinggroups/">Working Groups</a>
+            <a class="dropdown-item" href="https://github.com/apache/comdev-working-groups">Git repositories</a>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="conversDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Join the Conversation
+          </a>
+          <div class="dropdown-menu" aria-labelledby="conversDropdown">
+            <a class="dropdown-item" href="/blog/">Blog</a>
+            <a class="dropdown-item" href="https://x.com/TheASF">X (Formerly Twitter)</a>
+            <a class="dropdown-item" href="/lists.html">Mailing List</a>
+            <a class="dropdown-item" href="/officehours/">Office hours</a>
+            <a class="dropdown-item" href="/alc/">ALC: Apache Local Communities</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+    </div>
+  </header>
+
+  <main class="cd-main" id="content" role="main">
+    <div class="container">
+      
+      <hr>
+      <div id="search" style="max-width: 32rem; margin-bottom: 1rem;"></div>
+       
+<ul class="tags-list">
+  
+  <li>
+    <a href="https://community.apache.org/tags/blog.html">blog</a>
+  </li></ul>
+
+      
+	
+		<h2>ASF Releases, January 2026</h2>
+		<span class="published-info">Published on Sunday, Feb 1, 2026
+
+    
+    by Rich Bowen
+    
+</span>
+	
+	<br><br>
+	<h2 id="releases">Releases <a class="headerlink" title="Permalink" href="#releases">&para;</a></h2>
+<p>In January, 2026, 52 projects made 121 releases.</p>
+<h3 id="airflow">AIRFLOW <a class="headerlink" title="Permalink" href="#airflow">&para;</a></h3>
+<ul>
+<li>Airflow-3.1.6 — 2026-01-13</li>
+<li>Airflow-CTL-0.1.1 — 2026-01-13</li>
+<li>Airflow-Providers-2025-12-30 — 2026-01-02</li>
+<li>Airflow-Providers-2026-01-13 — 2026-01-17</li>
+<li>Airflow-Providers-2026-01-17 — 2026-01-21</li>
+<li>Airflow-Python-Client-3.1.6 — 2026-01-22</li>
+</ul>
+<h3 id="answer">ANSWER <a class="headerlink" title="Permalink" href="#answer">&para;</a></h3>
+<ul>
+<li>Answer-2.0.0 — 2026-01-29</li>
+</ul>
+<h3 id="arrow">ARROW <a class="headerlink" title="Permalink" href="#arrow">&para;</a></h3>
+<ul>
+<li>Arrow-23.0.0 — 2026-01-13</li>
+<li>Arrow-Adbc-22 — 2026-01-06</li>
+<li>Arrow-Go-18.5.1 — 2026-01-26</li>
+<li>Arrow-Julia-2.8.1 — 2026-01-13</li>
+<li>Arrow-Object-Store-Rs-0.12.5 — 2026-01-19</li>
+<li>Arrow-Object-Store-Rs-0.13.1 — 2026-01-19</li>
+<li>Arrow-Rust-57.2.0 — 2026-01-11</li>
+</ul>
+<h3 id="artemis">ARTEMIS <a class="headerlink" title="Permalink" href="#artemis">&para;</a></h3>
+<ul>
+<li>Artemis-2.50.0 — 2026-01-16</li>
+<li>Artemis-Console-1.6.0 — 2026-01-28</li>
+</ul>
+<h3 id="asterixdb">ASTERIXDB <a class="headerlink" title="Permalink" href="#asterixdb">&para;</a></h3>
+<ul>
+<li>AsterixDB-Jdbc-0.9.8.4 — 2026-01-29</li>
+</ul>
+<h3 id="beam">BEAM <a class="headerlink" title="Permalink" href="#beam">&para;</a></h3>
+<ul>
+<li>Beam-2.71.0 — 2026-01-22</li>
+</ul>
+<h3 id="bookkeeper">BOOKKEEPER <a class="headerlink" title="Permalink" href="#bookkeeper">&para;</a></h3>
+<ul>
+<li>BookKeeper-4.17.3 — 2026-01-13</li>
+</ul>
+<h3 id="brpc">BRPC <a class="headerlink" title="Permalink" href="#brpc">&para;</a></h3>
+<ul>
+<li>bRPC-1.16.0 — 2026-01-18</li>
+</ul>
+<h3 id="camel">CAMEL <a class="headerlink" title="Permalink" href="#camel">&para;</a></h3>
+<ul>
+<li>Camel-4.14.3 — 2026-01-01</li>
+<li>Camel-4.14.4 — 2026-01-10</li>
+<li>Camel-4.17.0 — 2026-01-12</li>
+<li>Camel-Kamelets-4.14.4 — 2026-01-12</li>
+<li>Camel-Kamelets-4.17.0 — 2026-01-14</li>
+<li>Camel-Quarkus-3.20.4 — 2026-01-14</li>
+<li>Camel-Quarkus-3.27.2 — 2026-01-05</li>
+<li>Camel-Quarkus-3.31.0 — 2026-01-22</li>
+<li>Camel-Upgrade-Recipes-4.17.0 — 2026-01-13</li>
+</ul>
+<h3 id="commons">COMMONS <a class="headerlink" title="Permalink" href="#commons">&para;</a></h3>
+<ul>
+<li>Commons-BCEL-6.12.0 — 2026-01-22</li>
+<li>Commons-Build-Plugin-1.16.1 — 2026-01-31</li>
+<li>Commons-Codec-1.21.0 — 2026-01-29</li>
+<li>Commons-Pool-2.13.1 — 2026-01-02</li>
+<li>Commons-Release-Plugin-1.9.2 — 2026-01-31</li>
+</ul>
+<h3 id="daffodil">DAFFODIL <a class="headerlink" title="Permalink" href="#daffodil">&para;</a></h3>
+<ul>
+<li>Daffodil-4.1.0 — 2026-01-28</li>
+<li>Daffodil-Sbt-1.6.0 — 2026-01-28</li>
+</ul>
+<h3 id="datafusion">DATAFUSION <a class="headerlink" title="Permalink" href="#datafusion">&para;</a></h3>
+<ul>
+<li>DataFusion-52.0.0 — 2026-01-12</li>
+<li>DataFusion-52.1.0 — 2026-01-23</li>
+<li>DataFusion-Ballista-51.0.0 — 2026-01-19</li>
+<li>DataFusion-Comet-0.13.0 — 2026-01-29</li>
+<li>DataFusion-Python-51.0.0 — 2026-01-09</li>
+</ul>
+<h3 id="datasketches">DATASKETCHES <a class="headerlink" title="Permalink" href="#datasketches">&para;</a></h3>
+<ul>
+<li>DataSketches-Rust-0.2.0 — 2026-01-09</li>
+</ul>
+<h3 id="dolphinscheduler">DOLPHINSCHEDULER <a class="headerlink" title="Permalink" href="#dolphinscheduler">&para;</a></h3>
+<ul>
+<li>DolphinScheduler-3.4.0 — 2026-01-14</li>
+</ul>
+<h3 id="doris">DORIS <a class="headerlink" title="Permalink" href="#doris">&para;</a></h3>
+<ul>
+<li>Doris-4.0.3-rc03 — 2026-01-30</li>
+</ul>
+<h3 id="fesod">FESOD <a class="headerlink" title="Permalink" href="#fesod">&para;</a></h3>
+<ul>
+<li>Fesod-2.0.0-incubating — 2026-01-14</li>
+<li>Fesod-2.0.1-incubating — 2026-01-28</li>
+</ul>
+<h3 id="flink">FLINK <a class="headerlink" title="Permalink" href="#flink">&para;</a></h3>
+<ul>
+<li>Flink-AWS-Connectors-5.1.0 — 2026-01-07</li>
+<li>Flink-Shaded-21.0 — 2026-01-08</li>
+</ul>
+<h3 id="geronimo">GERONIMO <a class="headerlink" title="Permalink" href="#geronimo">&para;</a></h3>
+<ul>
+<li>Geronimo-Xbean-4.30 — 2026-01-26</li>
+</ul>
+<h3 id="grails">GRAILS <a class="headerlink" title="Permalink" href="#grails">&para;</a></h3>
+<ul>
+<li>Grails-Core-7.0.5 — 2026-01-08</li>
+<li>Grails-Core-7.0.6 — 2026-01-22</li>
+<li>Grails-Core-7.0.7 — 2026-01-29</li>
+<li>Grails-Publish-0.0.4 — 2026-01-08</li>
+</ul>
+<h3 id="groovy">GROOVY <a class="headerlink" title="Permalink" href="#groovy">&para;</a></h3>
+<ul>
+<li>Groovy-4.0.30 — 2026-01-19</li>
+<li>Groovy-5.0.4 — 2026-01-19</li>
+</ul>
+<h3 id="hertzbeat">HERTZBEAT <a class="headerlink" title="Permalink" href="#hertzbeat">&para;</a></h3>
+<ul>
+<li>HertzBeat-1.8.0 — 2026-01-31</li>
+</ul>
+<h3 id="iceberg">ICEBERG <a class="headerlink" title="Permalink" href="#iceberg">&para;</a></h3>
+<ul>
+<li>Iceberg-Cpp-0.2.0 — 2026-01-22</li>
+<li>Iceberg-Pyiceberg-0.11.0 — 2026-01-30</li>
+<li>Iceberg-Rust-0.8.0 — 2026-01-12</li>
+</ul>
+<h3 id="incubator-burr">INCUBATOR-BURR <a class="headerlink" title="Permalink" href="#incubator-burr">&para;</a></h3>
+<ul>
+<li>Burr-0.41.0-incubating — 2026-01-11</li>
+</ul>
+<h3 id="incubator-seata">INCUBATOR-SEATA <a class="headerlink" title="Permalink" href="#incubator-seata">&para;</a></h3>
+<ul>
+<li>Seata-2.6.0-incubating — 2026-01-28</li>
+</ul>
+<h3 id="iotdb">IOTDB <a class="headerlink" title="Permalink" href="#iotdb">&para;</a></h3>
+<ul>
+<li>IoTDB-1.3.6 — 2026-01-05</li>
+<li>IoTDB-2.0.6 — 2026-01-20</li>
+</ul>
+<h3 id="jackrabbit">JACKRABBIT <a class="headerlink" title="Permalink" href="#jackrabbit">&para;</a></h3>
+<ul>
+<li>Jackrabbit-2.22.3 — 2026-01-13</li>
+</ul>
+<h3 id="jena">JENA <a class="headerlink" title="Permalink" href="#jena">&para;</a></h3>
+<ul>
+<li>Jena-6.0.0 — 2026-01-27</li>
+</ul>
+<h3 id="kudu">KUDU <a class="headerlink" title="Permalink" href="#kudu">&para;</a></h3>
+<ul>
+<li>Kudu-1.18.1 — 2026-01-05</li>
+</ul>
+<h3 id="livy">LIVY <a class="headerlink" title="Permalink" href="#livy">&para;</a></h3>
+<ul>
+<li>Livy-0.9.0-incubating — 2026-01-09</li>
+</ul>
+<h3 id="logging">LOGGING <a class="headerlink" title="Permalink" href="#logging">&para;</a></h3>
+<ul>
+<li>log4cxx-1.6.1 — 2026-01-05</li>
+</ul>
+<h3 id="maven">MAVEN <a class="headerlink" title="Permalink" href="#maven">&para;</a></h3>
+<ul>
+<li>Maven-Archiver-3.6.6 — 2026-01-26</li>
+<li>Maven-Build-Cache-Extension-1.2.2 — 2026-01-27</li>
+<li>Maven-JDeprScan-Plugin-3.0.0 — 2026-01-26</li>
+<li>Maven-JDeps-Plugin-3.2.0 — 2026-01-26</li>
+<li>Maven-JMod-Plugin-3.0.0 — 2026-01-26</li>
+<li>Maven-Plugin-Testing-3.5.0 — 2026-01-10</li>
+<li>Maven-Scripting-Plugin-3.1.0 — 2026-01-26</li>
+</ul>
+<h3 id="mina">MINA <a class="headerlink" title="Permalink" href="#mina">&para;</a></h3>
+<ul>
+<li>SSHD-2.17.0 — 2026-01-21</li>
+<li>SSHD-2.17.1 — 2026-01-22</li>
+</ul>
+<h3 id="netbeans">NETBEANS <a class="headerlink" title="Permalink" href="#netbeans">&para;</a></h3>
+<ul>
+<li>NetBeans-Nbpackage-1.0 — 2026-01-22</li>
+</ul>
+<h3 id="nifi">NIFI <a class="headerlink" title="Permalink" href="#nifi">&para;</a></h3>
+<ul>
+<li>NiFi-Api-2.6.0 — 2026-01-20</li>
+</ul>
+<h3 id="ofbiz">OFBIZ <a class="headerlink" title="Permalink" href="#ofbiz">&para;</a></h3>
+<ul>
+<li>OFBiz-24.09.05 — 2026-01-20</li>
+</ul>
+<h3 id="orc">ORC <a class="headerlink" title="Permalink" href="#orc">&para;</a></h3>
+<ul>
+<li>ORC-1.9.8 — 2026-01-05</li>
+<li>ORC-2.0.7 — 2026-01-05</li>
+<li>ORC-2.1.4 — 2026-01-06</li>
+<li>ORC-2.2.2 — 2026-01-09</li>
+</ul>
+<h3 id="pekko">PEKKO <a class="headerlink" title="Permalink" href="#pekko">&para;</a></h3>
+<ul>
+<li>Pekko-HTTP-2.0.0-m1 — 2026-01-20</li>
+<li>Pekko-Persistence-JDBC-2.0.0-M1 — 2026-01-27</li>
+<li>Pekko-gRPC-2.0.0-m1 — 2026-01-30</li>
+</ul>
+<h3 id="polaris">POLARIS <a class="headerlink" title="Permalink" href="#polaris">&para;</a></h3>
+<ul>
+<li>Polaris-1.3.0-incubating — 2026-01-09</li>
+</ul>
+<h3 id="pulsar">PULSAR <a class="headerlink" title="Permalink" href="#pulsar">&para;</a></h3>
+<ul>
+<li>Pulsar-Client-Cpp-4.0.1 — 2026-01-17</li>
+</ul>
+<h3 id="qpid">QPID <a class="headerlink" title="Permalink" href="#qpid">&para;</a></h3>
+<ul>
+<li>Qpid-Jms-1.16.0 — 2026-01-20</li>
+<li>Qpid-Jms-2.10.0 — 2026-01-20</li>
+<li>Qpid-Proton-Dotnet-1.0.0 — 2026-01-16</li>
+<li>Qpid-Protonj2-1.1.0 — 2026-01-12</li>
+</ul>
+<h3 id="sedona">SEDONA <a class="headerlink" title="Permalink" href="#sedona">&para;</a></h3>
+<ul>
+<li>Sedona-1.8.1 — 2026-01-09</li>
+</ul>
+<h3 id="sis">SIS <a class="headerlink" title="Permalink" href="#sis">&para;</a></h3>
+<ul>
+<li>Spatial-Information-System-1.6 — 2026-01-27</li>
+</ul>
+<h3 id="skywalking">SKYWALKING <a class="headerlink" title="Permalink" href="#skywalking">&para;</a></h3>
+<ul>
+<li>SkyWalking-Banyandb-Helm-0.6.0-rc0 — 2026-01-14</li>
+<li>SkyWalking-Banyandb-Helm-0.6.0-rc1 — 2026-01-24</li>
+<li>SkyWalking-Banyandb-Helm-0.6.0-rc2 — 2026-01-27</li>
+</ul>
+<h3 id="sling">SLING <a class="headerlink" title="Permalink" href="#sling">&para;</a></h3>
+<ul>
+<li>Sling-Feature-Launcher-Maven-Plugin-1.0.2 — 2026-01-13</li>
+<li>Sling-Jaxp-Configurator-1.0.0 — 2026-01-30</li>
+</ul>
+<h3 id="solr">SOLR <a class="headerlink" title="Permalink" href="#solr">&para;</a></h3>
+<ul>
+<li>Solr-9.10.1 — 2026-01-15</li>
+</ul>
+<h3 id="spark">SPARK <a class="headerlink" title="Permalink" href="#spark">&para;</a></h3>
+<ul>
+<li>Spark-3.5.8 — 2026-01-12</li>
+<li>Spark-4.1.1 — 2026-01-02</li>
+<li>Spark-4.2.0-preview1 — 2026-01-06</li>
+<li>Spark-Connect-Swift-0.5.0 — 2026-01-12</li>
+<li>Spark-Kubernetes-Operator-0.7.0 — 2026-01-12</li>
+</ul>
+<h3 id="stormcrawler">STORMCRAWLER <a class="headerlink" title="Permalink" href="#stormcrawler">&para;</a></h3>
+<ul>
+<li>StormCrawler-3.5.1 — 2026-01-17</li>
+</ul>
+<h3 id="syncope">SYNCOPE <a class="headerlink" title="Permalink" href="#syncope">&para;</a></h3>
+<ul>
+<li>Syncope-3.0.16 — 2026-01-30</li>
+<li>Syncope-4.0.4 — 2026-01-30</li>
+</ul>
+<h3 id="tomcat">TOMCAT <a class="headerlink" title="Permalink" href="#tomcat">&para;</a></h3>
+<ul>
+<li>Jakarta-Tomcat-Native-1.3.4 — 2026-01-07</li>
+<li>Jakarta-Tomcat-Native-1.3.5 — 2026-01-15</li>
+<li>Jakarta-Tomcat-Native-2.0.12 — 2026-01-06</li>
+<li>Tomcat-10.1.52 — 2026-01-23</li>
+<li>Tomcat-11.0.18 — 2026-01-23</li>
+<li>Tomcat-9.0.115 — 2026-01-21</li>
+<li>Tomcat-Connectors-1.3.4 — 2026-01-07</li>
+<li>Tomcat-Connectors-1.3.5 — 2026-01-15</li>
+<li>Tomcat-Connectors-2.0.12 — 2026-01-06</li>
+</ul>
+<h3 id="tomee">TOMEE <a class="headerlink" title="Permalink" href="#tomee">&para;</a></h3>
+<ul>
+<li>TomEE-10.1.4 — 2026-01-29</li>
+</ul>
+<h3 id="tvm">TVM <a class="headerlink" title="Permalink" href="#tvm">&para;</a></h3>
+<ul>
+<li>TVM-Ffi-v0.1.8 — 2026-01-12</li>
+</ul>
+<h3 id="zookeeper">ZOOKEEPER <a class="headerlink" title="Permalink" href="#zookeeper">&para;</a></h3>
+<ul>
+<li>ZooKeeper-3.8.6 — 2026-01-28</li>
+</ul>
+
+
+    </div>
+  </main>
+
+  <footer class="page-footer mt-4 pt-3">
+    <div class="container text-center text-md-left mb-3">
+      <div class="row">
+        <div class="col-md-6 mt-md-0 mt-3">
+          <h5 class="text-uppercase">Trademarks</h5>
+          <p>
+            Apache&reg;, the names of Apache projects, and the Apache logo are
+            <a href="https://www.apache.org/foundation/marks/list/">registered trademarks or trademarks</a> of the Apache
+            Software Foundation in the United States and/or other countries.
+          </p>
+        </div>
+
+        <hr class="clearfix w-100 d-md-none pb-3">
+
+        <div class="col-md-6 mb-md-0 mb-3">
+          <h5 class="text-uppercase">Website sources</h5>
+          <p>
+  This website is generated from the <a href="https://github.com/apache/comdev-site">comdev-site repository</a>
+  
+    <br>
+    Source of this page:
+      <a href="https://github.com/apache/comdev-site/blob/main/source/blog/2026_01_releases.md" title="Source of this page">
+        blog/2026_01_releases.md
+      </a>
+  
+</p>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-copyright text-center py-3">
+      <em>Copyright &copy; 2026, <a href="https://www.apache.org/">the Apache Software Foundation</a>. Licensed under the
+      <a rel="license" href="https://www.apache.org/licenses/LICENSE-2.0">Apache License, Version 2.0</a></em>
+      <br/>
+      <span class="small">
+        <a href="https://www.apache.org/">Foundation</a> |
+        <a href="https://www.apache.org/events/current-event.html">Events</a> |
+        <a href="https://www.apache.org/licenses/">License</a> |
+        <a href="https://www.apache.org/security/">Security</a> |
+        <a href="https://www.apache.org/foundation/sponsorship.html">Sponsorship</a> |
+        <a href="https://www.apache.org/foundation/thanks.html">Thanks</a> |
+        <a href="https://privacy.apache.org/policies/privacy-policy-public.html">Privacy</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="/js/jquery.min.js"></script>
+  <script src="/js/bootstrap.min.js"></script>
+  <script src="/_pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    new PagefindUI({ element: "#search" });
+  });
+ </script>
+</body>
+</html>
