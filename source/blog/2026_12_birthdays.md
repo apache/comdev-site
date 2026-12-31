@@ -9,6 +9,26 @@ tags: ["blog"]
 
 The following Apache projects are celebrating their birthdays in December.
 
+## Apache Asyncband (0 years)
+
+**Established:** 2026-12
+
+**Description:** The mission of Apache Asyncband is the creation and maintenance of software related to a runtime-agnostic library providing essential synchronization primitives for asynchronous Rust programming
+
+**Project Homepage:** https://asyncband.apache.org
+
+---
+
+## Apache Frontrange (0 years)
+
+**Established:** 2026-12
+
+**Description:** The mission of Apache Frontrange is the creation and maintenance of software related to AI model construction and tooling
+
+**Project Homepage:** https://frontrange.apache.org
+
+---
+
 ## Apache Answer (2 years)
 
 **Established:** 2024-12
