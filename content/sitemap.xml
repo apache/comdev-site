@@ -2,14 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://community.apache.org/blog/2026_retrospective.html</loc>
+    <loc>https://community.apache.org/blog/2026_12_releases.html</loc>
     <lastmod>2026-12-31T10:16:47-05:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/blog.html</loc>
+    <lastmod>2026-12-31T13:56:06-05:00</lastmod>
+  </url><url>
+    <loc>https://community.apache.org/blog/2026_12_committers.html</loc>
+    <lastmod>2026-12-31T10:16:47-05:00</lastmod>
+  </url><url>
+    <loc>https://community.apache.org/blog/2026_12_pmc_members.html</loc>
     <lastmod>2026-12-31T10:16:47-05:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/index.html</loc>
-    <lastmod>2026-12-31T10:16:47-05:00</lastmod>
+    <lastmod>2027-01-01T04:30:59+08:00</lastmod>
+  </url><url>
+    <loc>https://community.apache.org/blog/2026_retrospective.html</loc>
+    <lastmod>2026-12-31T13:56:06-05:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/blog/2026_12_birthdays.html</loc>
     <lastmod>2026-12-31T10:16:47-05:00</lastmod>
@@ -663,7 +672,7 @@
     <lastmod>2026-12-26T23:23:50+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/committers.html</loc>
-    <lastmod>2026-12-29T10:18:56+08:00</lastmod>
+    <lastmod>2027-01-01T04:30:59+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/communication.html</loc>
     <lastmod>2026-12-26T23:19:28+08:00</lastmod>
@@ -729,7 +738,7 @@
     <lastmod>2026-11-09T14:52:19-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/election.html</loc>
-    <lastmod>2026-12-26T23:23:50+08:00</lastmod>
+    <lastmod>2027-01-01T04:30:59+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/companies/employ.html</loc>
     <lastmod>2026-11-10T18:08:10-04:00</lastmod>
@@ -852,13 +861,13 @@
     <lastmod>2026-11-16T16:41:13-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/mentoring.html</loc>
-    <lastmod>2026-12-26T14:14:39+00:00</lastmod>
+    <lastmod>2027-01-01T04:30:59+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/mentoring/committer.html</loc>
-    <lastmod>2023-04-27T11:08:26+02:00</lastmod>
+    <lastmod>2027-01-01T04:30:59+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/mentoring/pmc.html</loc>
-    <lastmod>2023-04-27T11:08:26+02:00</lastmod>
+    <lastmod>2027-01-01T04:30:59+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/mentoring/mentor.html</loc>
     <lastmod>2026-12-16T20:23:47+05:30</lastmod>
@@ -867,7 +876,7 @@
     <lastmod>2026-12-16T20:22:06+05:30</lastmod>
   </url><url>
     <loc>https://community.apache.org/pmc/new-member.html</loc>
-    <lastmod>2026-11-21T14:27:36-04:00</lastmod>
+    <lastmod>2027-01-01T04:30:59+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/newcomers.html</loc>
     <lastmod>2026-12-16T20:22:06+05:30</lastmod>
@@ -915,7 +924,7 @@
     <lastmod>2026-11-16T16:39:55-04:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/tags/pmc.html</loc>
-    <lastmod>2026-12-29T10:18:56+08:00</lastmod>
+    <lastmod>2027-01-01T04:30:59+08:00</lastmod>
   </url><url>
     <loc>https://community.apache.org/pmc/chair.html</loc>
     <lastmod>2026-11-21T14:26:08-04:00</lastmod>
